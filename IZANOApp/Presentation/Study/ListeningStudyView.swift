@@ -239,7 +239,7 @@ struct ListeningStudyView: View {
     }
 }
 
-final class JapaneseSpeechSynthesizer: NSObject, AVSpeechSynthesizerDelegate {
+final class JapaneseSpeechSynthesizer: NSObject, AVSpeechSynthesizerDelegate, @unchecked Sendable {
     private let synthesizer = AVSpeechSynthesizer()
     private var completionHandler: (() -> Void)?
     private var sequenceTexts: [String] = []

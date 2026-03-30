@@ -159,11 +159,13 @@ struct PomodoroView: View {
             isRunning = false
         } else {
             isRunning = true
-            timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { _ in
-                if timeRemaining > 0 {
-                    timeRemaining -= 1
-                } else {
-                    completePhase()
+            timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [self] _ in
+                Task { @MainActor in
+                    if timeRemaining > 0 {
+                        timeRemaining -= 1
+                    } else {
+                        completePhase()
+                    }
                 }
             }
         }
