@@ -1,0 +1,7634 @@
+[
+  {
+    "id": "srs_001",
+    "front": "はい",
+    "back": "sim",
+    "reading": "はい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_001_01"
+  },
+  {
+    "id": "srs_002",
+    "front": "いいえ",
+    "back": "não",
+    "reading": "いいえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_001_02"
+  },
+  {
+    "id": "srs_003",
+    "front": "わかります",
+    "back": "entendo / compreendo",
+    "reading": "わかります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_001_03"
+  },
+  {
+    "id": "srs_004",
+    "front": "わかりません",
+    "back": "não entendo",
+    "reading": "わかりません",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_001_04"
+  },
+  {
+    "id": "srs_005",
+    "front": "か",
+    "back": "marcador de pergunta",
+    "reading": "か",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_001_05"
+  },
+  {
+    "id": "srs_006",
+    "front": "わたし",
+    "back": "eu",
+    "reading": "わたし",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_002_01"
+  },
+  {
+    "id": "srs_007",
+    "front": "は",
+    "back": "partícula de tópico",
+    "reading": "は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_002_02"
+  },
+  {
+    "id": "srs_008",
+    "front": "です",
+    "back": "cópula polida (ser/estar)",
+    "reading": "です",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_002_03"
+  },
+  {
+    "id": "srs_009",
+    "front": "ブラジル",
+    "back": "Brasil",
+    "reading": "ブラジル",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_002_04"
+  },
+  {
+    "id": "srs_010",
+    "front": "じん",
+    "back": "pessoa de... (nacionalidade)",
+    "reading": "じん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_002_05"
+  },
+  {
+    "id": "srs_011",
+    "front": "これ",
+    "back": "isto (perto de mim)",
+    "reading": "これ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_01"
+  },
+  {
+    "id": "srs_012",
+    "front": "それ",
+    "back": "isso (perto de você)",
+    "reading": "それ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_02"
+  },
+  {
+    "id": "srs_013",
+    "front": "あれ",
+    "back": "aquilo (distante)",
+    "reading": "あれ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_03"
+  },
+  {
+    "id": "srs_014",
+    "front": "ほん",
+    "back": "livro",
+    "reading": "ほん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_04"
+  },
+  {
+    "id": "srs_015",
+    "front": "ノート",
+    "back": "caderno",
+    "reading": "ノート",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_05"
+  },
+  {
+    "id": "srs_016",
+    "front": "かばん",
+    "back": "bolsa / mochila",
+    "reading": "かばん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_003_06"
+  },
+  {
+    "id": "srs_017",
+    "front": "だれ",
+    "back": "quem",
+    "reading": "だれ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_006_01"
+  },
+  {
+    "id": "srs_018",
+    "front": "おとこ",
+    "back": "homem / masculino",
+    "reading": "おとこ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_006_02"
+  },
+  {
+    "id": "srs_019",
+    "front": "おんな",
+    "back": "mulher / feminino",
+    "reading": "おんな",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_006_03"
+  },
+  {
+    "id": "srs_020",
+    "front": "の",
+    "back": "de / pertencente a",
+    "reading": "の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_007_01"
+  },
+  {
+    "id": "srs_021",
+    "front": "あなた",
+    "back": "você",
+    "reading": "あなた",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_007_02"
+  },
+  {
+    "id": "srs_022",
+    "front": "ここ",
+    "back": "aqui",
+    "reading": "ここ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_008_01"
+  },
+  {
+    "id": "srs_023",
+    "front": "そこ",
+    "back": "aí",
+    "reading": "そこ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_008_02"
+  },
+  {
+    "id": "srs_024",
+    "front": "あそこ",
+    "back": "lá",
+    "reading": "あそこ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_008_03"
+  },
+  {
+    "id": "srs_025",
+    "front": "ひとつ",
+    "back": "um (contador)",
+    "reading": "ひとつ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_009_01"
+  },
+  {
+    "id": "srs_026",
+    "front": "ふたつ",
+    "back": "dois (contador)",
+    "reading": "ふたつ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_009_02"
+  },
+  {
+    "id": "srs_027",
+    "front": "きょう",
+    "back": "hoje",
+    "reading": "きょう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_010_01"
+  },
+  {
+    "id": "srs_028",
+    "front": "あした",
+    "back": "amanhã",
+    "reading": "あした",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_010_02"
+  },
+  {
+    "id": "srs_029",
+    "front": "きのう",
+    "back": "ontem",
+    "reading": "きのう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_010_03"
+  },
+  {
+    "id": "srs_030",
+    "front": "いま",
+    "back": "agora",
+    "reading": "いま",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_010_04"
+  },
+  {
+    "id": "srs_031",
+    "front": "たべる",
+    "back": "comer",
+    "reading": "たべる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_011_01"
+  },
+  {
+    "id": "srs_032",
+    "front": "いく",
+    "back": "ir",
+    "reading": "いく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_011_02"
+  },
+  {
+    "id": "srs_033",
+    "front": "みる",
+    "back": "ver / olhar",
+    "reading": "みる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_011_03"
+  },
+  {
+    "id": "srs_034",
+    "front": "する",
+    "back": "fazer",
+    "reading": "する",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_011_04"
+  },
+  {
+    "id": "srs_035",
+    "front": "コーヒー",
+    "back": "café",
+    "reading": "コーヒー",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_013_01"
+  },
+  {
+    "id": "srs_036",
+    "front": "パン",
+    "back": "pão",
+    "reading": "パン",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_013_02"
+  },
+  {
+    "id": "srs_037",
+    "front": "テレビ",
+    "back": "televisão",
+    "reading": "テレビ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_013_03"
+  },
+  {
+    "id": "srs_038",
+    "front": "がいこう",
+    "back": "mau / desconfortável",
+    "reading": "がいこう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_016_01"
+  },
+  {
+    "id": "srs_039",
+    "front": "きます",
+    "back": "vir (polido)",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_016_02"
+  },
+  {
+    "id": "srs_040",
+    "front": "きます",
+    "back": "vestir (roupa)",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_016_03"
+  },
+  {
+    "id": "srs_041",
+    "front": "たいへんな",
+    "back": "difícil / penoso",
+    "reading": "たいへんな",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_016_04"
+  },
+  {
+    "id": "srs_042",
+    "front": "かぞく",
+    "back": "família",
+    "reading": "かぞく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_017_01"
+  },
+  {
+    "id": "srs_043",
+    "front": "おとうさん",
+    "back": "pai (forma polida)",
+    "reading": "おとうさん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_017_02"
+  },
+  {
+    "id": "srs_044",
+    "front": "おかあさん",
+    "back": "mãe (forma polida)",
+    "reading": "おかあさん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_017_03"
+  },
+  {
+    "id": "srs_045",
+    "front": "きょうだい",
+    "back": "irmãos",
+    "reading": "きょうだい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_017_04"
+  },
+  {
+    "id": "srs_046",
+    "front": "がっこう",
+    "back": "escola",
+    "reading": "がっこう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_018_01"
+  },
+  {
+    "id": "srs_047",
+    "front": "かいしゃ",
+    "back": "empresa",
+    "reading": "かいしゃ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_018_02"
+  },
+  {
+    "id": "srs_048",
+    "front": "ぎんこう",
+    "back": "banco",
+    "reading": "ぎんこう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_018_03"
+  },
+  {
+    "id": "srs_049",
+    "front": "びょういん",
+    "back": "hospital",
+    "reading": "びょういん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_018_04"
+  },
+  {
+    "id": "srs_050",
+    "front": "ほん",
+    "back": "livro",
+    "reading": "ほん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_019_01"
+  },
+  {
+    "id": "srs_051",
+    "front": "かさ",
+    "back": "guarda-chuva",
+    "reading": "かさ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_019_02"
+  },
+  {
+    "id": "srs_052",
+    "front": "かわ",
+    "back": "rio",
+    "reading": "かわ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_019_03"
+  },
+  {
+    "id": "srs_053",
+    "front": "やま",
+    "back": "montanha",
+    "reading": "やま",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_019_04"
+  },
+  {
+    "id": "srs_054",
+    "front": "たべる",
+    "back": "comer",
+    "reading": "たべる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_020_01"
+  },
+  {
+    "id": "srs_055",
+    "front": "のむ",
+    "back": "beber",
+    "reading": "のむ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_020_02"
+  },
+  {
+    "id": "srs_056",
+    "front": "みる",
+    "back": "ver",
+    "reading": "みる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_020_03"
+  },
+  {
+    "id": "srs_057",
+    "front": "きく",
+    "back": "ouvir",
+    "reading": "きく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_020_04"
+  },
+  {
+    "id": "srs_058",
+    "front": "じかん",
+    "back": "tempo (horário)",
+    "reading": "じかん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_021_01"
+  },
+  {
+    "id": "srs_059",
+    "front": "ねん",
+    "back": "ano",
+    "reading": "ねん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_021_02"
+  },
+  {
+    "id": "srs_060",
+    "front": "つき",
+    "back": "lua / mês",
+    "reading": "つき",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_021_03"
+  },
+  {
+    "id": "srs_061",
+    "front": "にちようび",
+    "back": "domingo",
+    "reading": "にちようび",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_021_04"
+  },
+  {
+    "id": "srs_062",
+    "front": "はい",
+    "back": "sim",
+    "reading": "はい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_022_01"
+  },
+  {
+    "id": "srs_063",
+    "front": "いいえ",
+    "back": "não",
+    "reading": "いいえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_022_02"
+  },
+  {
+    "id": "srs_064",
+    "front": "すみません",
+    "back": "desculpe",
+    "reading": "すみません",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_022_03"
+  },
+  {
+    "id": "srs_065",
+    "front": "ありがとうございます",
+    "back": "obrigado",
+    "reading": "ありがとうございます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_022_04"
+  },
+  {
+    "id": "srs_066",
+    "front": "ひだり",
+    "back": "esquerda",
+    "reading": "ひだり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_023_01"
+  },
+  {
+    "id": "srs_067",
+    "front": "みぎ",
+    "back": "direita",
+    "reading": "みぎ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_023_02"
+  },
+  {
+    "id": "srs_068",
+    "front": "まえ",
+    "back": "frente",
+    "reading": "まえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_023_03"
+  },
+  {
+    "id": "srs_069",
+    "front": "うしろ",
+    "back": "atrás",
+    "reading": "うしろ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_023_04"
+  },
+  {
+    "id": "srs_070",
+    "front": "えき",
+    "back": "estação",
+    "reading": "えき",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_024_01"
+  },
+  {
+    "id": "srs_071",
+    "front": "みせ",
+    "back": "loja",
+    "reading": "みせ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_024_02"
+  },
+  {
+    "id": "srs_072",
+    "front": "いえ",
+    "back": "casa",
+    "reading": "いえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_024_03"
+  },
+  {
+    "id": "srs_073",
+    "front": "へや",
+    "back": "cômodo",
+    "reading": "へや",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_024_04"
+  },
+  {
+    "id": "srs_074",
+    "front": "まいにち",
+    "back": "todos os dias",
+    "reading": "まいにち",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_025_01"
+  },
+  {
+    "id": "srs_075",
+    "front": "あさ",
+    "back": "manhã",
+    "reading": "あさ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_025_02"
+  },
+  {
+    "id": "srs_076",
+    "front": "よる",
+    "back": "noite",
+    "reading": "よる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_025_03"
+  },
+  {
+    "id": "srs_077",
+    "front": "ふゆ",
+    "back": "inverno",
+    "reading": "ふゆ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_025_04"
+  },
+  {
+    "id": "srs_078",
+    "front": "なに",
+    "back": "o quê",
+    "reading": "なに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_026_01"
+  },
+  {
+    "id": "srs_079",
+    "front": "どこ",
+    "back": "onde",
+    "reading": "どこ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_026_02"
+  },
+  {
+    "id": "srs_080",
+    "front": "いつ",
+    "back": "quando",
+    "reading": "いつ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_026_03"
+  },
+  {
+    "id": "srs_081",
+    "front": "なぜ",
+    "back": "por quê",
+    "reading": "なぜ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_026_04"
+  },
+  {
+    "id": "srs_082",
+    "front": "すき",
+    "back": "gostar de",
+    "reading": "すき",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_027_01"
+  },
+  {
+    "id": "srs_083",
+    "front": "きらい",
+    "back": "não gostar",
+    "reading": "きらい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_027_02"
+  },
+  {
+    "id": "srs_084",
+    "front": "おもしろい",
+    "back": "interessante",
+    "reading": "おもしろい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_027_03"
+  },
+  {
+    "id": "srs_085",
+    "front": "たかい",
+    "back": "caro / alto",
+    "reading": "たかい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_027_04"
+  },
+  {
+    "id": "srs_086",
+    "front": "ください",
+    "back": "por favor (pedido)",
+    "reading": "ください",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_028_01"
+  },
+  {
+    "id": "srs_087",
+    "front": "お願いします",
+    "back": "por favor (formal)",
+    "reading": "おねがいします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_028_02"
+  },
+  {
+    "id": "srs_088",
+    "front": "ください",
+    "back": "me dê",
+    "reading": "ください",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_028_03"
+  },
+  {
+    "id": "srs_089",
+    "front": "みましょう",
+    "back": "vamos ver",
+    "reading": "みましょう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_028_04"
+  },
+  {
+    "id": "srs_090",
+    "front": "ほん",
+    "back": "livro",
+    "reading": "ほん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_029_01"
+  },
+  {
+    "id": "srs_091",
+    "front": "ざっし",
+    "back": "revista",
+    "reading": "ざっし",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_029_02"
+  },
+  {
+    "id": "srs_092",
+    "front": "しんぶん",
+    "back": "jornal",
+    "reading": "しんぶん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_029_03"
+  },
+  {
+    "id": "srs_093",
+    "front": "かんじ",
+    "back": "kanji / caráter chinês",
+    "reading": "かんじ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_029_04"
+  },
+  {
+    "id": "srs_094",
+    "front": "ならいます",
+    "back": "aprender",
+    "reading": "ならいます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_030_01"
+  },
+  {
+    "id": "srs_095",
+    "front": "ならいます",
+    "back": "estudar / aprender",
+    "reading": "ならいます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_030_02"
+  },
+  {
+    "id": "srs_096",
+    "front": "べんきょうします",
+    "back": "estudar",
+    "reading": "べんきょうします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_030_03"
+  },
+  {
+    "id": "srs_097",
+    "front": "おぼえます",
+    "back": "lembrar / memorizar",
+    "reading": "おぼえます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_030_04"
+  },
+  {
+    "id": "srs_098",
+    "front": "きます",
+    "back": "vir",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_031_01"
+  },
+  {
+    "id": "srs_099",
+    "front": "かえります",
+    "back": "voltar para casa",
+    "reading": "かえります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_031_02"
+  },
+  {
+    "id": "srs_100",
+    "front": "がいこく",
+    "back": "estrangeiro / exterior",
+    "reading": "がいこく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_031_03"
+  },
+  {
+    "id": "srs_101",
+    "front": "とり",
+    "back": "pássaro",
+    "reading": "とり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_031_04"
+  },
+  {
+    "id": "srs_102",
+    "front": "たべもの",
+    "back": "comida",
+    "reading": "たべもの",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_032_01"
+  },
+  {
+    "id": "srs_103",
+    "front": "のみもの",
+    "back": "bebida",
+    "reading": "のみもの",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_032_02"
+  },
+  {
+    "id": "srs_104",
+    "front": "ごはん",
+    "back": "arroz / refeição",
+    "reading": "ごはん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_032_03"
+  },
+  {
+    "id": "srs_105",
+    "front": "みず",
+    "back": "água",
+    "reading": "みず",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_032_04"
+  },
+  {
+    "id": "srs_106",
+    "front": "はしります",
+    "back": "correr",
+    "reading": "はしります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_033_01"
+  },
+  {
+    "id": "srs_107",
+    "front": "あるきます",
+    "back": "caminhar",
+    "reading": "あるきます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_033_02"
+  },
+  {
+    "id": "srs_108",
+    "front": "とびます",
+    "back": "pular / voar",
+    "reading": "とびます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_033_03"
+  },
+  {
+    "id": "srs_109",
+    "front": "すわります",
+    "back": "sentar",
+    "reading": "すわります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_033_04"
+  },
+  {
+    "id": "srs_110",
+    "front": "おおきい",
+    "back": "grande",
+    "reading": "おおきい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_034_01"
+  },
+  {
+    "id": "srs_111",
+    "front": "ちいさい",
+    "back": "pequeno",
+    "reading": "ちいさい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_034_02"
+  },
+  {
+    "id": "srs_112",
+    "front": "きれいな",
+    "back": "bonito / limpo",
+    "reading": "きれいな",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_034_03"
+  },
+  {
+    "id": "srs_113",
+    "front": "しゅんзе",
+    "back": "bonito / elegante",
+    "reading": "しゅんзе",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_034_04"
+  },
+  {
+    "id": "srs_114",
+    "front": "しろい",
+    "back": "branco",
+    "reading": "しろい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_035_01"
+  },
+  {
+    "id": "srs_115",
+    "front": "くろい",
+    "back": "preto",
+    "reading": "くろい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_035_02"
+  },
+  {
+    "id": "srs_116",
+    "front": "あかい",
+    "back": "vermelho",
+    "reading": "あかい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_035_03"
+  },
+  {
+    "id": "srs_117",
+    "front": "あおい",
+    "back": "azul",
+    "reading": "あおい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_035_04"
+  },
+  {
+    "id": "srs_118",
+    "front": "たいへんな",
+    "back": "difícil",
+    "reading": "たいへんな",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_036_01"
+  },
+  {
+    "id": "srs_119",
+    "front": "かなしい",
+    "back": "triste",
+    "reading": "かなしい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_036_02"
+  },
+  {
+    "id": "srs_120",
+    "front": "おもしろい",
+    "back": "divertido",
+    "reading": "おもしろい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_036_03"
+  },
+  {
+    "id": "srs_121",
+    "front": "つながり",
+    "back": "conexão / vínculo",
+    "reading": "つながり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_036_04"
+  },
+  {
+    "id": "srs_122",
+    "front": "がくせい",
+    "back": "estudante",
+    "reading": "がくせい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_037_01"
+  },
+  {
+    "id": "srs_123",
+    "front": "せんせい",
+    "back": "professor",
+    "reading": "せんせい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_037_02"
+  },
+  {
+    "id": "srs_124",
+    "front": "ともだち",
+    "back": "amigo",
+    "reading": "ともだち",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_037_03"
+  },
+  {
+    "id": "srs_125",
+    "front": "ひと",
+    "back": "pessoa",
+    "reading": "ひと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_037_04"
+  },
+  {
+    "id": "srs_126",
+    "front": "みます",
+    "back": "ver (polido)",
+    "reading": "みます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_038_01"
+  },
+  {
+    "id": "srs_127",
+    "front": "ききます",
+    "back": "ouvir / perguntar (polido)",
+    "reading": "ききます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_038_02"
+  },
+  {
+    "id": "srs_128",
+    "front": "かきます",
+    "back": "escrever",
+    "reading": "かきます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_038_03"
+  },
+  {
+    "id": "srs_129",
+    "front": "よみます",
+    "back": "ler (polido)",
+    "reading": "よみます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_038_04"
+  },
+  {
+    "id": "srs_130",
+    "front": "はなします",
+    "back": "falar / conversar",
+    "reading": "はなします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_039_01"
+  },
+  {
+    "id": "srs_131",
+    "front": "みせします",
+    "back": "mostrar",
+    "reading": "みせします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_039_02"
+  },
+  {
+    "id": "srs_132",
+    "front": "あんないします",
+    "back": "guiar / orientar",
+    "reading": "あんないします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_039_03"
+  },
+  {
+    "id": "srs_133",
+    "front": "そうこします",
+    "back": "operar / trabalhar",
+    "reading": "そうこします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_039_04"
+  },
+  {
+    "id": "srs_134",
+    "front": "えいご",
+    "back": "inglês",
+    "reading": "えいご",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_040_01"
+  },
+  {
+    "id": "srs_135",
+    "front": "にほんご",
+    "back": "japonês",
+    "reading": "にほんご",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_040_02"
+  },
+  {
+    "id": "srs_136",
+    "front": " 中文",
+    "back": "chinês",
+    "reading": " 中文",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_040_03"
+  },
+  {
+    "id": "srs_137",
+    "front": "はつおん",
+    "back": "pronúncia",
+    "reading": "はつおん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_040_04"
+  },
+  {
+    "id": "srs_138",
+    "front": "へや",
+    "back": "cômodo",
+    "reading": "へや",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_041_01"
+  },
+  {
+    "id": "srs_139",
+    "front": "いくら",
+    "back": "quanto (preço)",
+    "reading": "いくら",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_041_02"
+  },
+  {
+    "id": "srs_140",
+    "front": "おかね",
+    "back": "dinheiro",
+    "reading": "おかね",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_041_03"
+  },
+  {
+    "id": "srs_141",
+    "front": "やすい",
+    "back": "barato",
+    "reading": "やすい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_041_04"
+  },
+  {
+    "id": "srs_142",
+    "front": "きめて",
+    "back": "decidir",
+    "reading": "きめて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_042_01"
+  },
+  {
+    "id": "srs_143",
+    "front": "かかります",
+    "back": "levar tempo / custar",
+    "reading": "かかります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_042_02"
+  },
+  {
+    "id": "srs_144",
+    "front": "かかります",
+    "back": "ficar doente",
+    "reading": "かかります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_042_03"
+  },
+  {
+    "id": "srs_145",
+    "front": "なおします",
+    "back": "consertar / corrigir",
+    "reading": "なおします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_042_04"
+  },
+  {
+    "id": "srs_146",
+    "front": "うたいます",
+    "back": "cantar",
+    "reading": "うたいます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_043_01"
+  },
+  {
+    "id": "srs_147",
+    "front": "おどります",
+    "back": "dançar",
+    "reading": "おどります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_043_02"
+  },
+  {
+    "id": "srs_148",
+    "front": "あそびます",
+    "back": "brincar",
+    "reading": "あそびます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_043_03"
+  },
+  {
+    "id": "srs_149",
+    "front": "きます",
+    "back": "vestir",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_043_04"
+  },
+  {
+    "id": "srs_150",
+    "front": "あげます",
+    "back": "dar (para cima)",
+    "reading": "あげます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_044_01"
+  },
+  {
+    "id": "srs_151",
+    "front": "もらいます",
+    "back": "receber",
+    "reading": "もらいます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_044_02"
+  },
+  {
+    "id": "srs_152",
+    "front": "かします",
+    "back": "emprestar",
+    "reading": "かします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_044_03"
+  },
+  {
+    "id": "srs_153",
+    "front": "かります",
+    "back": "emprestado (pegar)",
+    "reading": "かります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_044_04"
+  },
+  {
+    "id": "srs_154",
+    "front": "うた",
+    "back": "canção",
+    "reading": "うた",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_045_01"
+  },
+  {
+    "id": "srs_155",
+    "front": "おんがく",
+    "back": "música",
+    "reading": "おんがく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_045_02"
+  },
+  {
+    "id": "srs_156",
+    "front": "えいが",
+    "back": "filme",
+    "reading": "えいが",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_045_03"
+  },
+  {
+    "id": "srs_157",
+    "front": "きます",
+    "back": "chegar / vir",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_045_04"
+  },
+  {
+    "id": "srs_158",
+    "front": "きます",
+    "back": "vestir (roupa)",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_046_01"
+  },
+  {
+    "id": "srs_159",
+    "front": "ぬぎます",
+    "back": "tirar (roupa)",
+    "reading": "ぬぎます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_046_02"
+  },
+  {
+    "id": "srs_160",
+    "front": "きます",
+    "back": "calçar",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_046_03"
+  },
+  {
+    "id": "srs_161",
+    "front": "はきます",
+    "back": "calçar (calças/sapatos)",
+    "reading": "はきます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_046_04"
+  },
+  {
+    "id": "srs_162",
+    "front": "きました",
+    "back": "veio (passado)",
+    "reading": "きました",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_047_01"
+  },
+  {
+    "id": "srs_163",
+    "front": "たべました",
+    "back": "comeu",
+    "reading": "たべました",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_047_02"
+  },
+  {
+    "id": "srs_164",
+    "front": "のみました",
+    "back": "bebeu",
+    "reading": "のみました",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_047_03"
+  },
+  {
+    "id": "srs_165",
+    "front": "きました",
+    "back": "vestiu",
+    "reading": "きました",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_047_04"
+  },
+  {
+    "id": "srs_166",
+    "front": "あした",
+    "back": "amanhã",
+    "reading": "あした",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_048_01"
+  },
+  {
+    "id": "srs_167",
+    "front": "あさって",
+    "back": "depois de amanhã",
+    "reading": "あさって",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_048_02"
+  },
+  {
+    "id": "srs_168",
+    "front": "きのう",
+    "back": "ontem",
+    "reading": "きのう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_048_03"
+  },
+  {
+    "id": "srs_169",
+    "front": "おととい",
+    "back": "anteontem",
+    "reading": "おととい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_048_04"
+  },
+  {
+    "id": "srs_170",
+    "front": "やま",
+    "back": "montanha",
+    "reading": "やま",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_049_01"
+  },
+  {
+    "id": "srs_171",
+    "front": "うみ",
+    "back": "mar",
+    "reading": "うみ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_049_02"
+  },
+  {
+    "id": "srs_172",
+    "front": "かわ",
+    "back": "rio",
+    "reading": "かわ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_049_03"
+  },
+  {
+    "id": "srs_173",
+    "front": "はな",
+    "back": "flor",
+    "reading": "はな",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_049_04"
+  },
+  {
+    "id": "srs_174",
+    "front": "きます",
+    "back": "venir (polido)",
+    "reading": "きます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_050_01"
+  },
+  {
+    "id": "srs_175",
+    "front": "いきます",
+    "back": "ir (polido)",
+    "reading": "いきます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_050_02"
+  },
+  {
+    "id": "srs_176",
+    "front": "かえります",
+    "back": "voltar (polido)",
+    "reading": "かえります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_050_03"
+  },
+  {
+    "id": "srs_177",
+    "front": "あそびます",
+    "back": "brincar / visitar (polito)",
+    "reading": "あそびます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_050_04"
+  },
+  {
+    "id": "srs_178",
+    "front": "できます",
+    "back": "poder fazer / conseguir",
+    "reading": "できます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_051_01"
+  },
+  {
+    "id": "srs_179",
+    "front": "ききたいです",
+    "back": "quero saber / quero ouvir",
+    "reading": "ききたいです",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_052_02"
+  },
+  {
+    "id": "srs_180",
+    "front": "看一看",
+    "back": "dar uma olhada",
+    "reading": "看一看",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_053_03"
+  },
+  {
+    "id": "srs_181",
+    "front": "说说",
+    "back": "falar / mencionar",
+    "reading": "说说",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_054_04"
+  },
+  {
+    "id": "srs_182",
+    "front": "因為",
+    "back": "porque",
+    "reading": "因為",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_055_05"
+  },
+  {
+    "id": "srs_183",
+    "front": "улицы",
+    "back": "rua",
+    "reading": "улицы",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_056_06"
+  },
+  {
+    "id": "srs_184",
+    "front": "びょうき",
+    "back": "doença",
+    "reading": "びょうき",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_057_07"
+  },
+  {
+    "id": "srs_185",
+    "front": "びょういん",
+    "back": "hospital",
+    "reading": "びょういん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_058_08"
+  },
+  {
+    "id": "srs_186",
+    "front": "がいこく",
+    "back": "estrangeiro",
+    "reading": "がいこく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_059_09"
+  },
+  {
+    "id": "srs_187",
+    "front": "がいこくじん",
+    "back": "estrangeiro",
+    "reading": "がいこくじん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_060_10"
+  },
+  {
+    "id": "srs_188",
+    "front": "つうがく",
+    "back": "transporte",
+    "reading": "つうがく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_061_11"
+  },
+  {
+    "id": "srs_189",
+    "front": "つぎ",
+    "back": "próximo/seguinte",
+    "reading": "つぎ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_062_12"
+  },
+  {
+    "id": "srs_190",
+    "front": "つぎの",
+    "back": "o próximo",
+    "reading": "つぎの",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_063_13"
+  },
+  {
+    "id": "srs_191",
+    "front": "すでに",
+    "back": "já",
+    "reading": "すでに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_064_14"
+  },
+  {
+    "id": "srs_192",
+    "front": "すぐ",
+    "back": "imediatamente",
+    "reading": "すぐ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_065_15"
+  },
+  {
+    "id": "srs_193",
+    "front": "まえに",
+    "back": "antes de",
+    "reading": "まえに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_066_16"
+  },
+  {
+    "id": "srs_194",
+    "front": "あとで",
+    "back": "depois de",
+    "reading": "あとで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_067_17"
+  },
+  {
+    "id": "srs_195",
+    "front": "しばらく",
+    "back": "por enquanto",
+    "reading": "しばらく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_068_18"
+  },
+  {
+    "id": "srs_196",
+    "front": "おそらく",
+    "back": "provavelmente",
+    "reading": "おそらく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_069_19"
+  },
+  {
+    "id": "srs_197",
+    "front": "しかし",
+    "back": "mas",
+    "reading": "しかし",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_070_20"
+  },
+  {
+    "id": "srs_198",
+    "front": "でも",
+    "back": "mas",
+    "reading": "でも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_071_21"
+  },
+  {
+    "id": "srs_199",
+    "front": "それが",
+    "back": "mas / contudo",
+    "reading": "それが",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_072_22"
+  },
+  {
+    "id": "srs_200",
+    "front": "なお",
+    "back": "além disso",
+    "reading": "なお",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_073_23"
+  },
+  {
+    "id": "srs_201",
+    "front": "したがって",
+    "back": "portanto",
+    "reading": "したがって",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_074_24"
+  },
+  {
+    "id": "srs_202",
+    "front": "しかし",
+    "back": "contudo",
+    "reading": "しかし",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_075_25"
+  },
+  {
+    "id": "srs_203",
+    "front": "あたり",
+    "back": "em torno de",
+    "reading": "あたり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_076_26"
+  },
+  {
+    "id": "srs_204",
+    "front": "どおり",
+    "back": "conforme",
+    "reading": "どおり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_077_27"
+  },
+  {
+    "id": "srs_205",
+    "front": "istant",
+    "back": "embora",
+    "reading": "istant",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_078_28"
+  },
+  {
+    "id": "srs_206",
+    "front": "ように",
+    "back": "para que / de modo que",
+    "reading": "ように",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_079_29"
+  },
+  {
+    "id": "srs_207",
+    "front": "ために",
+    "back": "para / por causa de",
+    "reading": "ために",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_080_30"
+  },
+  {
+    "id": "srs_208",
+    "front": " 关于",
+    "back": "sobre / a respeito de",
+    "reading": " 关于",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_081_31"
+  },
+  {
+    "id": "srs_209",
+    "front": "に関して",
+    "back": "a respeito de",
+    "reading": "に関して",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_082_32"
+  },
+  {
+    "id": "srs_210",
+    "front": "に反して",
+    "back": "ao contrário de",
+    "reading": "に反して",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_083_33"
+  },
+  {
+    "id": "srs_211",
+    "front": "にわたって",
+    "back": "através de / durante",
+    "reading": "にわたって",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_084_34"
+  },
+  {
+    "id": "srs_212",
+    "front": "pital",
+    "back": "importante",
+    "reading": "pital",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_085_35"
+  },
+  {
+    "id": "srs_213",
+    "front": "不安全",
+    "back": "inseguro",
+    "reading": "不安全",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_086_36"
+  },
+  {
+    "id": "srs_214",
+    "front": "可能",
+    "back": "possível",
+    "reading": "可能",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_087_37"
+  },
+  {
+    "id": "srs_215",
+    "front": "必要",
+    "back": "necessário",
+    "reading": "必要",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_088_38"
+  },
+  {
+    "id": "srs_216",
+    "front": "問題",
+    "back": "problema",
+    "reading": "問題",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_089_39"
+  },
+  {
+    "id": "srs_217",
+    "front": "方法",
+    "back": "método/maneiro",
+    "reading": "方法",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_090_40"
+  },
+  {
+    "id": "srs_218",
+    "front": "場合",
+    "back": "caso/situação",
+    "reading": "場合",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_091_41"
+  },
+  {
+    "id": "srs_219",
+    "front": "関係",
+    "back": "relação",
+    "reading": "関係",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_092_42"
+  },
+  {
+    "id": "srs_220",
+    "front": "説明",
+    "back": "explicação",
+    "reading": "説明",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_093_43"
+  },
+  {
+    "id": "srs_221",
+    "front": "興味",
+    "back": "interesse",
+    "reading": "興味",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_094_44"
+  },
+  {
+    "id": "srs_222",
+    "front": "経験",
+    "back": "experiência",
+    "reading": "経験",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_095_45"
+  },
+  {
+    "id": "srs_223",
+    "front": "準備",
+    "back": "preparação",
+    "reading": "準備",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_096_46"
+  },
+  {
+    "id": "srs_224",
+    "front": "習慣",
+    "back": "costume",
+    "reading": "習慣",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_097_47"
+  },
+  {
+    "id": "srs_225",
+    "front": "差別",
+    "back": "diferença",
+    "reading": "差別",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_098_48"
+  },
+  {
+    "id": "srs_226",
+    "front": "意味",
+    "back": "significado",
+    "reading": "意味",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_099_49"
+  },
+  {
+    "id": "srs_227",
+    "front": "練習",
+    "back": "prática/exercício",
+    "reading": "練習",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_100_50"
+  },
+  {
+    "id": "srs_228",
+    "front": "努力",
+    "back": "esforço",
+    "reading": "努力",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_101_51"
+  },
+  {
+    "id": "srs_229",
+    "front": "成功",
+    "back": "sucesso",
+    "reading": "成功",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_102_52"
+  },
+  {
+    "id": "srs_230",
+    "front": "失敗",
+    "back": "fracasso",
+    "reading": "失敗",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_103_53"
+  },
+  {
+    "id": "srs_231",
+    "front": "調査",
+    "back": "investigação/pesquisa",
+    "reading": "調査",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_104_54"
+  },
+  {
+    "id": "srs_232",
+    "front": "報告",
+    "back": "relatório",
+    "reading": "報告",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_105_55"
+  },
+  {
+    "id": "srs_233",
+    "front": "約束",
+    "back": "promessa/encontro",
+    "reading": "約束",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_106_56"
+  },
+  {
+    "id": "srs_234",
+    "front": "準備",
+    "back": "preparação",
+    "reading": "準備",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_107_57"
+  },
+  {
+    "id": "srs_235",
+    "front": "説明",
+    "back": "explicação",
+    "reading": "説明",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_108_58"
+  },
+  {
+    "id": "srs_236",
+    "front": "avis",
+    "back": "aviso",
+    "reading": "avis",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_109_59"
+  },
+  {
+    "id": "srs_237",
+    "front": "連絡",
+    "back": "contato",
+    "reading": "連絡",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_110_60"
+  },
+  {
+    "id": "srs_238",
+    "front": "約束",
+    "back": "promessa",
+    "reading": "約束",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_111_61"
+  },
+  {
+    "id": "srs_239",
+    "front": "迷惑",
+    "back": "incômodo",
+    "reading": "迷惑",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_112_62"
+  },
+  {
+    "id": "srs_240",
+    "front": "結構",
+    "back": "bastante/bom",
+    "reading": "結構",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_113_63"
+  },
+  {
+    "id": "srs_241",
+    "front": "複雑",
+    "back": "complexo",
+    "reading": "複雑",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_114_64"
+  },
+  {
+    "id": "srs_242",
+    "front": " simple",
+    "back": "simples",
+    "reading": " simple",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_115_65"
+  },
+  {
+    "id": "srs_243",
+    "front": " special",
+    "back": "especial",
+    "reading": " special",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_116_66"
+  },
+  {
+    "id": "srs_244",
+    "front": "強い",
+    "back": "forte",
+    "reading": "強い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_117_67"
+  },
+  {
+    "id": "srs_245",
+    "front": "弱い",
+    "back": "fraco",
+    "reading": "弱い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_118_68"
+  },
+  {
+    "id": "srs_246",
+    "front": "軽い",
+    "back": "leve",
+    "reading": "軽い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_119_69"
+  },
+  {
+    "id": "srs_247",
+    "front": "重い",
+    "back": "pesado",
+    "reading": "重い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_120_70"
+  },
+  {
+    "id": "srs_248",
+    "front": "速い",
+    "back": "rápido",
+    "reading": "速い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_121_71"
+  },
+  {
+    "id": "srs_249",
+    "front": "遅い",
+    "back": "lento",
+    "reading": "遅い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_122_72"
+  },
+  {
+    "id": "srs_250",
+    "front": " 易い",
+    "back": "fácil",
+    "reading": " 易い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_123_73"
+  },
+  {
+    "id": "srs_251",
+    "front": "難い",
+    "back": "difícil",
+    "reading": "難い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_124_74"
+  },
+  {
+    "id": "srs_252",
+    "front": "面白い",
+    "back": "interessante",
+    "reading": "面白い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_125_75"
+  },
+  {
+    "id": "srs_253",
+    "front": "つまらない",
+    "back": "chato",
+    "reading": "つまらない",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_126_76"
+  },
+  {
+    "id": "srs_254",
+    "front": "恐ろしい",
+    "back": "terrível",
+    "reading": "恐ろしい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_127_77"
+  },
+  {
+    "id": "srs_255",
+    "front": "懐かしい",
+    "back": "nostálgico",
+    "reading": "懐かしい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_128_78"
+  },
+  {
+    "id": "srs_256",
+    "front": "可惜",
+    "back": "lastimável",
+    "reading": "可惜",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_129_79"
+  },
+  {
+    "id": "srs_257",
+    "front": "結構です",
+    "back": "não precisa",
+    "reading": "結構です",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_130_80"
+  },
+  {
+    "id": "srs_258",
+    "front": "有什么关系",
+    "back": "qual o problema?",
+    "reading": "有什么关系",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_131_81"
+  },
+  {
+    "id": "srs_259",
+    "front": "どういうこと",
+    "back": "o que isso significa?",
+    "reading": "どういうこと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_132_82"
+  },
+  {
+    "id": "srs_260",
+    "front": "ということです",
+    "back": "quer dizer que...",
+    "reading": "ということです",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_133_83"
+  },
+  {
+    "id": "srs_261",
+    "front": "そういうこと",
+    "back": "isso mesmo",
+    "reading": "そういうこと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_134_84"
+  },
+  {
+    "id": "srs_262",
+    "front": "にもかかわらず",
+    "back": "apesar de",
+    "reading": "にもかかわらず",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_135_01"
+  },
+  {
+    "id": "srs_263",
+    "front": "にもかかわらず",
+    "back": "não obstante",
+    "reading": "にもかかわらず",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_136_02"
+  },
+  {
+    "id": "srs_264",
+    "front": "に関しては",
+    "back": "no que diz respeito a",
+    "reading": "に関しては",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_137_03"
+  },
+  {
+    "id": "srs_265",
+    "front": "にわたって",
+    "back": "através de / durante",
+    "reading": "にわたって",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_138_04"
+  },
+  {
+    "id": "srs_266",
+    "front": " Villal",
+    "back": "ao invés de",
+    "reading": " Villal",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_139_05"
+  },
+  {
+    "id": "srs_267",
+    "front": "しだいで",
+    "back": "dependendo de",
+    "reading": "しだいで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_140_06"
+  },
+  {
+    "id": "srs_268",
+    "front": "しだいです",
+    "back": "depende",
+    "reading": "しだいです",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_141_07"
+  },
+  {
+    "id": "srs_269",
+    "front": " Verb",
+    "back": "é que...",
+    "reading": " Verb",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_142_08"
+  },
+  {
+    "id": "srs_270",
+    "front": " Verb",
+    "back": "será que...",
+    "reading": " Verb",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_143_09"
+  },
+  {
+    "id": "srs_271",
+    "front": " Verb",
+    "back": "será que?",
+    "reading": " Verb",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_144_10"
+  },
+  {
+    "id": "srs_272",
+    "front": " Verb",
+    "back": "não é que...",
+    "reading": " Verb",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_145_11"
+  },
+  {
+    "id": "srs_273",
+    "front": "tendência",
+    "back": "tendência",
+    "reading": "tendência",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_146_12"
+  },
+  {
+    "id": "srs_274",
+    "front": "傾向",
+    "back": "tendência",
+    "reading": "傾向",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_147_13"
+  },
+  {
+    "id": "srs_275",
+    "front": "若干",
+    "back": "algum tanto",
+    "reading": "若干",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_148_14"
+  },
+  {
+    "id": "srs_276",
+    "front": "既に",
+    "back": "já",
+    "reading": "既に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_149_15"
+  },
+  {
+    "id": "srs_277",
+    "front": "一旦",
+    "back": "uma vez",
+    "reading": "一旦",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_150_16"
+  },
+  {
+    "id": "srs_278",
+    "front": "一律",
+    "back": "uniformemente",
+    "reading": "一律",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_151_17"
+  },
+  {
+    "id": "srs_279",
+    "front": "単に",
+    "back": "simplesmente",
+    "reading": "単に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_152_18"
+  },
+  {
+    "id": "srs_280",
+    "front": "寧ろ",
+    "back": "antes / preferencialmente",
+    "reading": "寧ろ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_153_19"
+  },
+  {
+    "id": "srs_281",
+    "front": "折に",
+    "back": "quando / na ocasião",
+    "reading": "折に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_154_20"
+  },
+  {
+    "id": "srs_282",
+    "front": "折は",
+    "back": "na hora de",
+    "reading": "折は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_155_21"
+  },
+  {
+    "id": "srs_283",
+    "front": "際",
+    "back": "ocasião",
+    "reading": "際",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_156_22"
+  },
+  {
+    "id": "srs_284",
+    "front": "際は",
+    "back": "na ocasião de",
+    "reading": "際は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_157_23"
+  },
+  {
+    "id": "srs_285",
+    "front": "たびに",
+    "back": "cada vez que",
+    "reading": "たびに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_158_24"
+  },
+  {
+    "id": "srs_286",
+    "front": "たびに",
+    "back": "sempre que",
+    "reading": "たびに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_159_25"
+  },
+  {
+    "id": "srs_287",
+    "front": "結果",
+    "back": "resultado",
+    "reading": "結果",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_160_26"
+  },
+  {
+    "id": "srs_288",
+    "front": "結果として",
+    "back": "como resultado",
+    "reading": "結果として",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_161_27"
+  },
+  {
+    "id": "srs_289",
+    "front": "ために",
+    "back": "para / com o objetivo de",
+    "reading": "ために",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_162_28"
+  },
+  {
+    "id": "srs_290",
+    "front": "无缘",
+    "back": "sem razão",
+    "reading": "无缘",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_163_29"
+  },
+  {
+    "id": "srs_291",
+    "front": "无缘无故",
+    "back": "sem motivo",
+    "reading": "无缘无故",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_164_30"
+  },
+  {
+    "id": "srs_292",
+    "front": "突然",
+    "back": "de repente",
+    "reading": "突然",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_165_31"
+  },
+  {
+    "id": "srs_293",
+    "front": "突然です",
+    "back": "é súbito",
+    "reading": "突然です",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_166_32"
+  },
+  {
+    "id": "srs_294",
+    "front": "当面",
+    "back": "por enquanto",
+    "reading": "当面",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_167_33"
+  },
+  {
+    "id": "srs_295",
+    "front": "当面は",
+    "back": "por enquanto",
+    "reading": "当面は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_168_34"
+  },
+  {
+    "id": "srs_296",
+    "front": "結局",
+    "back": "no final / em última análise",
+    "reading": "結局",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_169_35"
+  },
+  {
+    "id": "srs_297",
+    "front": "少なくとも",
+    "back": "pelo menos",
+    "reading": "少なくとも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_170_36"
+  },
+  {
+    "id": "srs_298",
+    "front": "少なくとも",
+    "back": "no mínimo",
+    "reading": "少なくとも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_171_37"
+  },
+  {
+    "id": "srs_299",
+    "front": "最大限度",
+    "back": "no máximo",
+    "reading": "最大限度",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_172_38"
+  },
+  {
+    "id": "srs_300",
+    "front": "必ず",
+    "back": "certamente",
+    "reading": "必ず",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_173_39"
+  },
+  {
+    "id": "srs_301",
+    "front": "必ずしも",
+    "back": "nem sempre",
+    "reading": "必ずしも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_174_40"
+  },
+  {
+    "id": "srs_302",
+    "front": "大概",
+    "back": "geralmente",
+    "reading": "大概",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_175_41"
+  },
+  {
+    "id": "srs_303",
+    "front": " 普通",
+    "back": "normalmente",
+    "reading": " 普通",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_176_42"
+  },
+  {
+    "id": "srs_304",
+    "front": "通常",
+    "back": "habitualmente",
+    "reading": "通常",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_177_43"
+  },
+  {
+    "id": "srs_305",
+    "front": "尤其",
+    "back": "especialmente",
+    "reading": "尤其",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_178_44"
+  },
+  {
+    "id": "srs_306",
+    "front": "特に",
+    "back": "particularmente",
+    "reading": "特に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_179_45"
+  },
+  {
+    "id": "srs_307",
+    "front": "極めて",
+    "back": "extremamente",
+    "reading": "極めて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_180_46"
+  },
+  {
+    "id": "srs_308",
+    "front": "大幅に",
+    "back": "grandemente",
+    "reading": "大幅に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_181_47"
+  },
+  {
+    "id": "srs_309",
+    "front": "大幅に",
+    "back": "significativamente",
+    "reading": "大幅に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_182_48"
+  },
+  {
+    "id": "srs_310",
+    "front": "徐々に",
+    "back": "gradualmente",
+    "reading": "徐々に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_183_49"
+  },
+  {
+    "id": "srs_311",
+    "front": "急激に",
+    "back": "repentinamente",
+    "reading": "急激に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_184_50"
+  },
+  {
+    "id": "srs_312",
+    "front": "劇的に",
+    "back": "drasticamente",
+    "reading": "劇的に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_185_51"
+  },
+  {
+    "id": "srs_313",
+    "front": "明確に",
+    "back": "claramente",
+    "reading": "明確に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_186_52"
+  },
+  {
+    "id": "srs_314",
+    "front": "曖昧に",
+    "back": "vagarosamente",
+    "reading": "曖昧に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_187_53"
+  },
+  {
+    "id": "srs_315",
+    "front": "詳細に",
+    "back": "em detalhes",
+    "reading": "詳細に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_188_54"
+  },
+  {
+    "id": "srs_316",
+    "front": "大まかに",
+    "back": "em linhas gerais",
+    "reading": "大まかに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_189_55"
+  },
+  {
+    "id": "srs_317",
+    "front": "単純に",
+    "back": "simplesmente",
+    "reading": "単純に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_190_56"
+  },
+  {
+    "id": "srs_318",
+    "front": "機械的に",
+    "back": "mecanicamente",
+    "reading": "機械的に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_191_57"
+  },
+  {
+    "id": "srs_319",
+    "front": "無意識に",
+    "back": "inconscientemente",
+    "reading": "無意識に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_192_58"
+  },
+  {
+    "id": "srs_320",
+    "front": "意識的に",
+    "back": "conscientemente",
+    "reading": "意識的に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_193_59"
+  },
+  {
+    "id": "srs_321",
+    "front": "当然",
+    "back": "naturalmente",
+    "reading": "当然",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_194_60"
+  },
+  {
+    "id": "srs_322",
+    "front": "偶然",
+    "back": "por acaso",
+    "reading": "偶然",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_195_61"
+  },
+  {
+    "id": "srs_323",
+    "front": "決して",
+    "back": "nunca",
+    "reading": "決して",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_196_62"
+  },
+  {
+    "id": "srs_324",
+    "front": "絶対に",
+    "back": "absolutamente",
+    "reading": "絶対に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_197_63"
+  },
+  {
+    "id": "srs_325",
+    "front": "絶対に",
+    "back": "definitivamente",
+    "reading": "絶対に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_198_64"
+  },
+  {
+    "id": "srs_326",
+    "front": "実際に",
+    "back": "na prática",
+    "reading": "実際に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_199_65"
+  },
+  {
+    "id": "srs_327",
+    "front": "事実上",
+    "back": "de fato",
+    "reading": "事実上",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_200_66"
+  },
+  {
+    "id": "srs_328",
+    "front": "原則として",
+    "back": "em princípio",
+    "reading": "原則として",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_201_67"
+  },
+  {
+    "id": "srs_329",
+    "front": "結局",
+    "back": "no fim",
+    "reading": "結局",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_202_68"
+  },
+  {
+    "id": "srs_330",
+    "front": "大概",
+    "back": "geralmente",
+    "reading": "大概",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_203_69"
+  },
+  {
+    "id": "srs_331",
+    "front": "常に",
+    "back": "sempre",
+    "reading": "常に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_204_70"
+  },
+  {
+    "id": "srs_332",
+    "front": "常に",
+    "back": "constantemente",
+    "reading": "常に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_205_71"
+  },
+  {
+    "id": "srs_333",
+    "front": "常に",
+    "back": "invariavelmente",
+    "reading": "常に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_206_72"
+  },
+  {
+    "id": "srs_334",
+    "front": "永久に",
+    "back": "eternamente",
+    "reading": "永久に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_207_73"
+  },
+  {
+    "id": "srs_335",
+    "front": "暫くの間",
+    "back": "por um tempo",
+    "reading": "暫くの間",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_208_74"
+  },
+  {
+    "id": "srs_336",
+    "front": "暫くの間",
+    "back": "por enquanto",
+    "reading": "暫くの間",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_209_75"
+  },
+  {
+    "id": "srs_337",
+    "front": "今後の",
+    "back": "futuro",
+    "reading": "今後の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_210_76"
+  },
+  {
+    "id": "srs_338",
+    "front": "今後の",
+    "back": "a partir de agora",
+    "reading": "今後の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_211_77"
+  },
+  {
+    "id": "srs_339",
+    "front": "今後の計画",
+    "back": "plano futuro",
+    "reading": "今後の計画",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_212_78"
+  },
+  {
+    "id": "srs_340",
+    "front": "現在の",
+    "back": "atual",
+    "reading": "現在の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_213_79"
+  },
+  {
+    "id": "srs_341",
+    "front": "現状",
+    "back": "situação atual",
+    "reading": "現状",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_214_80"
+  },
+  {
+    "id": "srs_342",
+    "front": "現状では",
+    "back": "na situação atual",
+    "reading": "現状では",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_215_81"
+  },
+  {
+    "id": "srs_343",
+    "front": "現状維持",
+    "back": "manutenção do status quo",
+    "reading": "現状維持",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_216_82"
+  },
+  {
+    "id": "srs_344",
+    "front": "従来",
+    "back": "até então",
+    "reading": "従来",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_217_83"
+  },
+  {
+    "id": "srs_345",
+    "front": "従来の",
+    "back": "convencional",
+    "reading": "従来の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_218_84"
+  },
+  {
+    "id": "srs_346",
+    "front": "従来通り",
+    "back": "como de costume",
+    "reading": "従来通り",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_219_85"
+  },
+  {
+    "id": "srs_347",
+    "front": "従来とおり",
+    "back": "como antes",
+    "reading": "従来とおり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_220_86"
+  },
+  {
+    "id": "srs_348",
+    "front": "依然として",
+    "back": "ainda assim",
+    "reading": "依然として",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_221_87"
+  },
+  {
+    "id": "srs_349",
+    "front": "依然",
+    "back": "ainda",
+    "reading": "依然",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_222_88"
+  },
+  {
+    "id": "srs_350",
+    "front": "今でも",
+    "back": "até hoje",
+    "reading": "今でも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_223_89"
+  },
+  {
+    "id": "srs_351",
+    "front": "このみで",
+    "back": "só com isso",
+    "reading": "このみで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_224_90"
+  },
+  {
+    "id": "srs_352",
+    "front": "だけで",
+    "back": "só com isso",
+    "reading": "だけで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_225_91"
+  },
+  {
+    "id": "srs_353",
+    "front": "わけではなく",
+    "back": "não apenas",
+    "reading": "わけではなく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_226_92"
+  },
+  {
+    "id": "srs_354",
+    "front": "elial",
+    "back": "assim como",
+    "reading": "elial",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_227_93"
+  },
+  {
+    "id": "srs_355",
+    "front": "のみで",
+    "back": "somente",
+    "reading": "のみで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_228_94"
+  },
+  {
+    "id": "srs_356",
+    "front": "のみならず",
+    "back": "não apenas",
+    "reading": "のみならず",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_229_95"
+  },
+  {
+    "id": "srs_357",
+    "front": "だけでなく",
+    "back": "não só... mas também",
+    "reading": "だけでなく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_230_96"
+  },
+  {
+    "id": "srs_358",
+    "front": "elsh",
+    "back": "incluindo",
+    "reading": "elsh",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_231_97"
+  },
+  {
+    "id": "srs_359",
+    "front": "elsh",
+    "back": "além de",
+    "reading": "elsh",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_232_98"
+  },
+  {
+    "id": "srs_360",
+    "front": "elsh",
+    "back": "inclusive",
+    "reading": "elsh",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_233_99"
+  },
+  {
+    "id": "srs_361",
+    "front": "elsh",
+    "back": "sem exceção",
+    "reading": "elsh",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_234_100"
+  },
+  {
+    "id": "srs_362",
+    "front": "elsh",
+    "back": "incluindo",
+    "reading": "elsh",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_235_101"
+  },
+  {
+    "id": "srs_363",
+    "front": "あめ",
+    "back": "chuva",
+    "reading": "あめ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_236_01"
+  },
+  {
+    "id": "srs_364",
+    "front": "かみ",
+    "back": "papel",
+    "reading": "かみ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_237_02"
+  },
+  {
+    "id": "srs_365",
+    "front": "ほん",
+    "back": "livro",
+    "reading": "ほん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_238_03"
+  },
+  {
+    "id": "srs_366",
+    "front": "です",
+    "back": "ser/estar",
+    "reading": "です",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_239_04"
+  },
+  {
+    "id": "srs_367",
+    "front": "あ",
+    "back": "a (hiragana)",
+    "reading": "あ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_240_01"
+  },
+  {
+    "id": "srs_368",
+    "front": "い",
+    "back": "i (hiragana)",
+    "reading": "い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_241_02"
+  },
+  {
+    "id": "srs_369",
+    "front": "う",
+    "back": "u (hiragana)",
+    "reading": "う",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_242_03"
+  },
+  {
+    "id": "srs_370",
+    "front": "え",
+    "back": "e (hiragana)",
+    "reading": "え",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_243_04"
+  },
+  {
+    "id": "srs_371",
+    "front": "お",
+    "back": "o (hiragana)",
+    "reading": "お",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_244_05"
+  },
+  {
+    "id": "srs_372",
+    "front": "いえ",
+    "back": "casa",
+    "reading": "いえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_245_01"
+  },
+  {
+    "id": "srs_373",
+    "front": "がっこう",
+    "back": "escola",
+    "reading": "がっこう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_246_02"
+  },
+  {
+    "id": "srs_374",
+    "front": "えき",
+    "back": "estação",
+    "reading": "えき",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_247_03"
+  },
+  {
+    "id": "srs_375",
+    "front": "みせ",
+    "back": "loja",
+    "reading": "みせ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_248_04"
+  },
+  {
+    "id": "srs_376",
+    "front": "つくえ",
+    "back": "mesa",
+    "reading": "つくえ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_249_01"
+  },
+  {
+    "id": "srs_377",
+    "front": "イス",
+    "back": "cadeira",
+    "reading": "イス",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_250_02"
+  },
+  {
+    "id": "srs_378",
+    "front": "どちら",
+    "back": "qual direção",
+    "reading": "どちら",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_251_03"
+  },
+  {
+    "id": "srs_379",
+    "front": "こちら",
+    "back": "esta direção",
+    "reading": "こちら",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_252_04"
+  },
+  {
+    "id": "srs_380",
+    "front": "たかい",
+    "back": "caro/alto",
+    "reading": "たかい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_253_01"
+  },
+  {
+    "id": "srs_381",
+    "front": "やすい",
+    "back": "barato/fácil",
+    "reading": "やすい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_254_02"
+  },
+  {
+    "id": "srs_382",
+    "front": "おおきい",
+    "back": "grande",
+    "reading": "おおきい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_255_03"
+  },
+  {
+    "id": "srs_383",
+    "front": "ちいさい",
+    "back": "pequeno",
+    "reading": "ちいさい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_256_04"
+  },
+  {
+    "id": "srs_384",
+    "front": "しずか",
+    "back": "silencioso",
+    "reading": "しずか",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_257_01"
+  },
+  {
+    "id": "srs_385",
+    "front": "にぎやか",
+    "back": "animado",
+    "reading": "にぎやか",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_258_02"
+  },
+  {
+    "id": "srs_386",
+    "front": "きれい",
+    "back": "bonito/limpo",
+    "reading": "きれい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_259_03"
+  },
+  {
+    "id": "srs_387",
+    "front": "不方便",
+    "back": "inconveniente",
+    "reading": "不方便",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_260_04"
+  },
+  {
+    "id": "srs_388",
+    "front": "データ",
+    "back": "dado",
+    "reading": "データ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_261_01"
+  },
+  {
+    "id": "srs_389",
+    "front": "メール",
+    "back": "e-mail",
+    "reading": "メール",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_262_02"
+  },
+  {
+    "id": "srs_390",
+    "front": "ページ",
+    "back": "página",
+    "reading": "ページ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_263_03"
+  },
+  {
+    "id": "srs_391",
+    "front": "ゲーム",
+    "back": "jogo",
+    "reading": "ゲーム",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_264_04"
+  },
+  {
+    "id": "srs_392",
+    "front": "でも",
+    "back": "mas/também",
+    "reading": "でも",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_265_01"
+  },
+  {
+    "id": "srs_393",
+    "front": "とても",
+    "back": "muito",
+    "reading": "とても",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_266_02"
+  },
+  {
+    "id": "srs_394",
+    "front": "すごく",
+    "back": "extremamente",
+    "reading": "すごく",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_267_03"
+  },
+  {
+    "id": "srs_395",
+    "front": "ちょっと",
+    "back": "um pouco",
+    "reading": "ちょっと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_268_04"
+  },
+  {
+    "id": "srs_396",
+    "front": "まとめ",
+    "back": "resumo",
+    "reading": "まとめ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_269_01"
+  },
+  {
+    "id": "srs_397",
+    "front": "確認",
+    "back": "confirmação",
+    "reading": "確認",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_270_02"
+  },
+  {
+    "id": "srs_398",
+    "front": "終わり",
+    "back": "fim",
+    "reading": "終わり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_271_03"
+  },
+  {
+    "id": "srs_399",
+    "front": "助けて",
+    "back": "ajude-me",
+    "reading": "助けて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_272_01"
+  },
+  {
+    "id": "srs_400",
+    "front": "お願いします",
+    "back": "por favor",
+    "reading": "お願いします",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_273_02"
+  },
+  {
+    "id": "srs_401",
+    "front": "わかりました",
+    "back": "entendi",
+    "reading": "わかりました",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_274_03"
+  },
+  {
+    "id": "srs_402",
+    "front": "読んで",
+    "back": "leia",
+    "reading": "読んで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_275_01"
+  },
+  {
+    "id": "srs_403",
+    "front": "書いて",
+    "back": "escreva",
+    "reading": "書いて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_276_02"
+  },
+  {
+    "id": "srs_404",
+    "front": "聞いて",
+    "back": "ouça",
+    "reading": "聞いて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_277_03"
+  },
+  {
+    "id": "srs_405",
+    "front": "見て",
+    "back": "veja",
+    "reading": "見て",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_278_04"
+  },
+  {
+    "id": "srs_406",
+    "front": "できます",
+    "back": "posso fazer",
+    "reading": "できます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_279_01"
+  },
+  {
+    "id": "srs_407",
+    "front": "見えます",
+    "back": "posso ver",
+    "reading": "見えます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_280_02"
+  },
+  {
+    "id": "srs_408",
+    "front": "聞けます",
+    "back": "posso ouvir",
+    "reading": "聞けます",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_281_03"
+  },
+  {
+    "id": "srs_409",
+    "front": "行かなきゃ",
+    "back": "tenho que ir",
+    "reading": "行かなきゃ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_282_01"
+  },
+  {
+    "id": "srs_410",
+    "front": "食べないと",
+    "back": "tenho que comer",
+    "reading": "食べないと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_283_02"
+  },
+  {
+    "id": "srs_411",
+    "front": "仕事は",
+    "back": "o trabalho",
+    "reading": "仕事は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_284_03"
+  },
+  {
+    "id": "srs_412",
+    "front": "たい",
+    "back": "quero fazer",
+    "reading": "たい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_285_01"
+  },
+  {
+    "id": "srs_413",
+    "front": "려고",
+    "back": "pretendo",
+    "reading": "려고",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_286_02"
+  },
+  {
+    "id": "srs_414",
+    "front": "予定",
+    "back": "plano",
+    "reading": "予定",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_287_03"
+  },
+  {
+    "id": "srs_415",
+    "front": "あげて",
+    "back": "dar",
+    "reading": "あげて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_288_01"
+  },
+  {
+    "id": "srs_416",
+    "front": "もらって",
+    "back": "receber",
+    "reading": "もらって",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_289_02"
+  },
+  {
+    "id": "srs_417",
+    "front": "くれて",
+    "back": "me dar",
+    "reading": "くれて",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_290_03"
+  },
+  {
+    "id": "srs_418",
+    "front": "、台所",
+    "back": "cozinha",
+    "reading": "、台所",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_291_01"
+  },
+  {
+    "id": "srs_419",
+    "front": "寝室",
+    "back": "quarto",
+    "reading": "寝室",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_292_02"
+  },
+  {
+    "id": "srs_420",
+    "front": "トイレ",
+    "back": "banheiro",
+    "reading": "トイレ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_293_03"
+  },
+  {
+    "id": "srs_421",
+    "front": "家電",
+    "back": "eletrodomésticos",
+    "reading": "家電",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_294_04"
+  },
+  {
+    "id": "srs_422",
+    "front": "道",
+    "back": "rua",
+    "reading": "道",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_295_01"
+  },
+  {
+    "id": "srs_423",
+    "front": "交差点",
+    "back": "cruzamento",
+    "reading": "交差点",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_296_02"
+  },
+  {
+    "id": "srs_424",
+    "front": "病院",
+    "back": "hospital",
+    "reading": "病院",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_297_03"
+  },
+  {
+    "id": "srs_425",
+    "front": "銀行",
+    "back": "banco",
+    "reading": "銀行",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_298_04"
+  },
+  {
+    "id": "srs_426",
+    "front": "禁止",
+    "back": "proibido",
+    "reading": "禁止",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_299_01"
+  },
+  {
+    "id": "srs_427",
+    "front": "利用可能",
+    "back": "disponível",
+    "reading": "利用可能",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_300_02"
+  },
+  {
+    "id": "srs_428",
+    "front": "営業時間",
+    "back": "horário de funcionamento",
+    "reading": "営業時間",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_301_03"
+  },
+  {
+    "id": "srs_429",
+    "front": "買い物",
+    "back": "compras",
+    "reading": "買い物",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_302_01"
+  },
+  {
+    "id": "srs_430",
+    "front": "支払い",
+    "back": "pagamento",
+    "reading": "支払い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_303_02"
+  },
+  {
+    "id": "srs_431",
+    "front": "領収書",
+    "back": "recibo",
+    "reading": "領収書",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_304_03"
+  },
+  {
+    "id": "srs_432",
+    "front": "更高",
+    "back": "mais alto",
+    "reading": "更高",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_305_01"
+  },
+  {
+    "id": "srs_433",
+    "front": "更低",
+    "back": "mais baixo",
+    "reading": "更低",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_306_02"
+  },
+  {
+    "id": "srs_434",
+    "front": "更好",
+    "back": "melhor",
+    "reading": "更好",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_307_03"
+  },
+  {
+    "id": "srs_435",
+    "front": "更差",
+    "back": "pior",
+    "reading": "更差",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_308_04"
+  },
+  {
+    "id": "srs_436",
+    "front": "故障",
+    "back": "problema",
+    "reading": "故障",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_309_01"
+  },
+  {
+    "id": "srs_437",
+    "front": "修理",
+    "back": "reparo",
+    "reading": "修理",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_310_02"
+  },
+  {
+    "id": "srs_438",
+    "front": "遅れ",
+    "back": "atraso",
+    "reading": "遅れ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_311_03"
+  },
+  {
+    "id": "srs_439",
+    "front": "嬉しい",
+    "back": "feliz",
+    "reading": "嬉しい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_312_01"
+  },
+  {
+    "id": "srs_440",
+    "front": "悲しい",
+    "back": "triste",
+    "reading": "悲しい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_313_02"
+  },
+  {
+    "id": "srs_441",
+    "front": "面白い",
+    "back": "interessante",
+    "reading": "面白い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_314_03"
+  },
+  {
+    "id": "srs_442",
+    "front": " потому",
+    "back": "porque",
+    "reading": " потому",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_315_01"
+  },
+  {
+    "id": "srs_443",
+    "front": "そのため",
+    "back": "para isso",
+    "reading": "そのため",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_316_02"
+  },
+  {
+    "id": "srs_444",
+    "front": "理由で",
+    "back": "por motivo de",
+    "reading": "理由で",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_317_03"
+  },
+  {
+    "id": "srs_445",
+    "front": "先生",
+    "back": "professor",
+    "reading": "先生",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_318_01"
+  },
+  {
+    "id": "srs_446",
+    "front": "生徒",
+    "back": "aluno",
+    "reading": "生徒",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_319_02"
+  },
+  {
+    "id": "srs_447",
+    "front": "教室",
+    "back": "sala de aula",
+    "reading": "教室",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_320_03"
+  },
+  {
+    "id": "srs_448",
+    "front": "知らない人",
+    "back": "desconhecido",
+    "reading": "知らない人",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_321_01"
+  },
+  {
+    "id": "srs_449",
+    "front": "四人",
+    "back": "quatro pessoas",
+    "reading": "四人",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_322_02"
+  },
+  {
+    "id": "srs_450",
+    "front": "皆さん",
+    "back": "todos",
+    "reading": "皆さん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_323_03"
+  },
+  {
+    "id": "srs_451",
+    "front": "朝",
+    "back": "manhã",
+    "reading": "朝",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_324_01"
+  },
+  {
+    "id": "srs_452",
+    "front": "昼",
+    "back": "tarde (meio-dia)",
+    "reading": "昼",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_325_02"
+  },
+  {
+    "id": "srs_453",
+    "front": "夜",
+    "back": "noite",
+    "reading": "夜",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_326_03"
+  },
+  {
+    "id": "srs_454",
+    "front": "新しい",
+    "back": "novo",
+    "reading": "新しい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_327_01"
+  },
+  {
+    "id": "srs_455",
+    "front": "古い",
+    "back": "velho",
+    "reading": "古い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_328_02"
+  },
+  {
+    "id": "srs_456",
+    "front": "難しい",
+    "back": "difícil",
+    "reading": "難しい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_329_03"
+  },
+  {
+    "id": "srs_457",
+    "front": "新聞",
+    "back": "jornal",
+    "reading": "新聞",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_330_01"
+  },
+  {
+    "id": "srs_458",
+    "front": "雑誌",
+    "back": "revista",
+    "reading": "雑誌",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_331_02"
+  },
+  {
+    "id": "srs_459",
+    "front": "本",
+    "back": "livro",
+    "reading": "本",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_332_03"
+  },
+  {
+    "id": "srs_460",
+    "front": "復習",
+    "back": "revisão",
+    "reading": "復習",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_333_01"
+  },
+  {
+    "id": "srs_461",
+    "front": "練習",
+    "back": "prática",
+    "reading": "練習",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_334_02"
+  },
+  {
+    "id": "srs_462",
+    "front": "確認",
+    "back": "confirmação",
+    "reading": "確認",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_335_03"
+  },
+  {
+    "id": "srs_463",
+    "front": "今まで",
+    "back": "até agora",
+    "reading": "今まで",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_336_01"
+  },
+  {
+    "id": "srs_464",
+    "front": "昔",
+    "back": "antigamente",
+    "reading": "昔",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_337_02"
+  },
+  {
+    "id": "srs_465",
+    "front": "ストーリー",
+    "back": "história",
+    "reading": "ストーリー",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_338_03"
+  },
+  {
+    "id": "srs_466",
+    "front": "明日",
+    "back": "amanhã",
+    "reading": "明日",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_339_01"
+  },
+  {
+    "id": "srs_467",
+    "front": "来週",
+    "back": "próxima semana",
+    "reading": "来週",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_340_02"
+  },
+  {
+    "id": "srs_468",
+    "front": "来年",
+    "back": "próximo ano",
+    "reading": "来年",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_341_03"
+  },
+  {
+    "id": "srs_469",
+    "front": "もう一度",
+    "back": "mais uma vez",
+    "reading": "もう一度",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_342_01"
+  },
+  {
+    "id": "srs_470",
+    "front": "はどうですか",
+    "back": "que tal",
+    "reading": "はどうですか",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_343_02"
+  },
+  {
+    "id": "srs_471",
+    "front": "理解",
+    "back": "compreensão",
+    "reading": "理解",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_344_03"
+  },
+  {
+    "id": "srs_472",
+    "front": "自信",
+    "back": "confiança",
+    "reading": "自信",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_345_01"
+  },
+  {
+    "id": "srs_473",
+    "front": "努力",
+    "back": "esforço",
+    "reading": "努力",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_346_02"
+  },
+  {
+    "id": "srs_474",
+    "front": "进步",
+    "back": "progresso",
+    "reading": "进步",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_347_03"
+  },
+  {
+    "id": "srs_475",
+    "front": "達成",
+    "back": "conquista",
+    "reading": "達成",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_348_01"
+  },
+  {
+    "id": "srs_476",
+    "front": "卒業",
+    "back": "formatura",
+    "reading": "卒業",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_349_02"
+  },
+  {
+    "id": "srs_477",
+    "front": "終了",
+    "back": "término",
+    "reading": "終了",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_350_03"
+  },
+  {
+    "id": "srs_478",
+    "front": "vocab_102_1",
+    "back": "vocabulário",
+    "reading": "vocab_102_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_351_01"
+  },
+  {
+    "id": "srs_479",
+    "front": "vocab_102_2",
+    "back": "vocabulário",
+    "reading": "vocab_102_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_352_02"
+  },
+  {
+    "id": "srs_480",
+    "front": "vocab_102_3",
+    "back": "vocabulário",
+    "reading": "vocab_102_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_353_03"
+  },
+  {
+    "id": "srs_481",
+    "front": "vocab_102_4",
+    "back": "vocabulário",
+    "reading": "vocab_102_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_354_04"
+  },
+  {
+    "id": "srs_482",
+    "front": "vocab_103_1",
+    "back": "vocabulário",
+    "reading": "vocab_103_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_355_01"
+  },
+  {
+    "id": "srs_483",
+    "front": "vocab_103_2",
+    "back": "vocabulário",
+    "reading": "vocab_103_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_356_02"
+  },
+  {
+    "id": "srs_484",
+    "front": "vocab_103_3",
+    "back": "vocabulário",
+    "reading": "vocab_103_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_357_03"
+  },
+  {
+    "id": "srs_485",
+    "front": "vocab_103_4",
+    "back": "vocabulário",
+    "reading": "vocab_103_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_358_04"
+  },
+  {
+    "id": "srs_486",
+    "front": "vocab_104_1",
+    "back": "vocabulário",
+    "reading": "vocab_104_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_359_01"
+  },
+  {
+    "id": "srs_487",
+    "front": "vocab_104_2",
+    "back": "vocabulário",
+    "reading": "vocab_104_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_360_02"
+  },
+  {
+    "id": "srs_488",
+    "front": "vocab_104_3",
+    "back": "vocabulário",
+    "reading": "vocab_104_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_361_03"
+  },
+  {
+    "id": "srs_489",
+    "front": "vocab_104_4",
+    "back": "vocabulário",
+    "reading": "vocab_104_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_362_04"
+  },
+  {
+    "id": "srs_490",
+    "front": "vocab_105_1",
+    "back": "vocabulário",
+    "reading": "vocab_105_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_363_01"
+  },
+  {
+    "id": "srs_491",
+    "front": "vocab_105_2",
+    "back": "vocabulário",
+    "reading": "vocab_105_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_364_02"
+  },
+  {
+    "id": "srs_492",
+    "front": "vocab_105_3",
+    "back": "vocabulário",
+    "reading": "vocab_105_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_365_03"
+  },
+  {
+    "id": "srs_493",
+    "front": "vocab_105_4",
+    "back": "vocabulário",
+    "reading": "vocab_105_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_366_04"
+  },
+  {
+    "id": "srs_494",
+    "front": "vocab_106_1",
+    "back": "vocabulário",
+    "reading": "vocab_106_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_367_01"
+  },
+  {
+    "id": "srs_495",
+    "front": "vocab_106_2",
+    "back": "vocabulário",
+    "reading": "vocab_106_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_368_02"
+  },
+  {
+    "id": "srs_496",
+    "front": "vocab_106_3",
+    "back": "vocabulário",
+    "reading": "vocab_106_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_369_03"
+  },
+  {
+    "id": "srs_497",
+    "front": "vocab_106_4",
+    "back": "vocabulário",
+    "reading": "vocab_106_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_370_04"
+  },
+  {
+    "id": "srs_498",
+    "front": "vocab_107_1",
+    "back": "vocabulário",
+    "reading": "vocab_107_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_371_01"
+  },
+  {
+    "id": "srs_499",
+    "front": "vocab_107_2",
+    "back": "vocabulário",
+    "reading": "vocab_107_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_372_02"
+  },
+  {
+    "id": "srs_500",
+    "front": "vocab_107_3",
+    "back": "vocabulário",
+    "reading": "vocab_107_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_373_03"
+  },
+  {
+    "id": "srs_501",
+    "front": "vocab_107_4",
+    "back": "vocabulário",
+    "reading": "vocab_107_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_374_04"
+  },
+  {
+    "id": "srs_502",
+    "front": "vocab_108_1",
+    "back": "vocabulário",
+    "reading": "vocab_108_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_375_01"
+  },
+  {
+    "id": "srs_503",
+    "front": "vocab_108_2",
+    "back": "vocabulário",
+    "reading": "vocab_108_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_376_02"
+  },
+  {
+    "id": "srs_504",
+    "front": "vocab_108_3",
+    "back": "vocabulário",
+    "reading": "vocab_108_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_377_03"
+  },
+  {
+    "id": "srs_505",
+    "front": "vocab_108_4",
+    "back": "vocabulário",
+    "reading": "vocab_108_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_378_04"
+  },
+  {
+    "id": "srs_506",
+    "front": "vocab_109_1",
+    "back": "vocabulário",
+    "reading": "vocab_109_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_379_01"
+  },
+  {
+    "id": "srs_507",
+    "front": "vocab_109_2",
+    "back": "vocabulário",
+    "reading": "vocab_109_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_380_02"
+  },
+  {
+    "id": "srs_508",
+    "front": "vocab_109_3",
+    "back": "vocabulário",
+    "reading": "vocab_109_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_381_03"
+  },
+  {
+    "id": "srs_509",
+    "front": "vocab_109_4",
+    "back": "vocabulário",
+    "reading": "vocab_109_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_382_04"
+  },
+  {
+    "id": "srs_510",
+    "front": "vocab_110_1",
+    "back": "vocabulário",
+    "reading": "vocab_110_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_383_01"
+  },
+  {
+    "id": "srs_511",
+    "front": "vocab_110_2",
+    "back": "vocabulário",
+    "reading": "vocab_110_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_384_02"
+  },
+  {
+    "id": "srs_512",
+    "front": "vocab_110_3",
+    "back": "vocabulário",
+    "reading": "vocab_110_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_385_03"
+  },
+  {
+    "id": "srs_513",
+    "front": "vocab_110_4",
+    "back": "vocabulário",
+    "reading": "vocab_110_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_386_04"
+  },
+  {
+    "id": "srs_514",
+    "front": "vocab_111_1",
+    "back": "vocabulário",
+    "reading": "vocab_111_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_387_01"
+  },
+  {
+    "id": "srs_515",
+    "front": "vocab_111_2",
+    "back": "vocabulário",
+    "reading": "vocab_111_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_388_02"
+  },
+  {
+    "id": "srs_516",
+    "front": "vocab_111_3",
+    "back": "vocabulário",
+    "reading": "vocab_111_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_389_03"
+  },
+  {
+    "id": "srs_517",
+    "front": "vocab_111_4",
+    "back": "vocabulário",
+    "reading": "vocab_111_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_390_04"
+  },
+  {
+    "id": "srs_518",
+    "front": "vocab_112_1",
+    "back": "vocabulário",
+    "reading": "vocab_112_1",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_391_01"
+  },
+  {
+    "id": "srs_519",
+    "front": "vocab_112_2",
+    "back": "vocabulário",
+    "reading": "vocab_112_2",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_392_02"
+  },
+  {
+    "id": "srs_520",
+    "front": "vocab_112_3",
+    "back": "vocabulário",
+    "reading": "vocab_112_3",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_393_03"
+  },
+  {
+    "id": "srs_521",
+    "front": "vocab_112_4",
+    "back": "vocabulário",
+    "reading": "vocab_112_4",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_394_04"
+  },
+  {
+    "id": "srs_522",
+    "front": "あのう",
+    "back": "bem...",
+    "reading": "あのう",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_395_01"
+  },
+  {
+    "id": "srs_523",
+    "front": "えーと",
+    "back": "bem...",
+    "reading": "えーと",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_396_02"
+  },
+  {
+    "id": "srs_524",
+    "front": "なるほど",
+    "back": "entao...",
+    "reading": "なるほど",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_397_03"
+  },
+  {
+    "id": "srs_525",
+    "front": "確かに",
+    "back": "com certeza",
+    "reading": "確かに",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_398_04"
+  },
+  {
+    "id": "srs_526",
+    "front": "友達",
+    "back": "amigo",
+    "reading": "友達",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_399_01"
+  },
+  {
+    "id": "srs_527",
+    "front": "同僚",
+    "back": "colega",
+    "reading": "同僚",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_400_02"
+  },
+  {
+    "id": "srs_528",
+    "front": "店长",
+    "back": "chefe de loja",
+    "reading": "店长",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_401_03"
+  },
+  {
+    "id": "srs_529",
+    "front": "客人",
+    "back": "cliente",
+    "reading": "客人",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_402_04"
+  },
+  {
+    "id": "srs_530",
+    "front": "笑い话",
+    "back": "historia engraçada",
+    "reading": "笑い话",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_403_01"
+  },
+  {
+    "id": "srs_531",
+    "front": "経験谈",
+    "back": "conta de experiencia",
+    "reading": "経験谈",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_404_02"
+  },
+  {
+    "id": "srs_532",
+    "front": "雰囲",
+    "back": "ambiente",
+    "reading": "雰囲",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_405_03"
+  },
+  {
+    "id": "srs_533",
+    "front": "仕事",
+    "back": "trabalho",
+    "reading": "仕事",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_406_01"
+  },
+  {
+    "id": "srs_534",
+    "front": "就職",
+    "back": "emprego",
+    "reading": "就職",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_407_02"
+  },
+  {
+    "id": "srs_535",
+    "front": "留学",
+    "back": "estudo no exterior",
+    "reading": "留学",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_408_03"
+  },
+  {
+    "id": "srs_536",
+    "front": "夢",
+    "back": "sonho",
+    "reading": "夢",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_409_04"
+  },
+  {
+    "id": "srs_537",
+    "front": "喧嘩",
+    "back": "briga",
+    "reading": "喧嘩",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_410_01"
+  },
+  {
+    "id": "srs_538",
+    "front": "謝る",
+    "back": "pedir desculpas",
+    "reading": "謝る",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_411_02"
+  },
+  {
+    "id": "srs_539",
+    "front": "許す",
+    "back": "perdoar",
+    "reading": "許す",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_412_03"
+  },
+  {
+    "id": "srs_540",
+    "front": "雰囲",
+    "back": "inconveniencia",
+    "reading": "雰囲",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_413_01"
+  },
+  {
+    "id": "srs_541",
+    "front": "恐れ入ります",
+    "back": "desculpe",
+    "reading": "恐れ入ります",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_414_02"
+  },
+  {
+    "id": "srs_542",
+    "front": "お忙しいとこ",
+    "back": "vc ocupado",
+    "reading": "お忙しいとこ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_415_03"
+  },
+  {
+    "id": "srs_543",
+    "front": "新聞記事",
+    "back": "artigo de jornal",
+    "reading": "新聞記事",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_416_01"
+  },
+  {
+    "id": "srs_544",
+    "front": "小説",
+    "back": "romance",
+    "reading": "小説",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_417_02"
+  },
+  {
+    "id": "srs_545",
+    "front": "エッセイ",
+    "back": "ensaio",
+    "reading": "エッセイ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_418_03"
+  },
+  {
+    "id": "srs_546",
+    "front": "表現",
+    "back": "expressao",
+    "reading": "表現",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_419_01"
+  },
+  {
+    "id": "srs_547",
+    "front": "言い回し",
+    "back": "modo de dizer",
+    "reading": "言い回し",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_420_02"
+  },
+  {
+    "id": "srs_548",
+    "front": "語彙",
+    "back": "vocabulario",
+    "reading": "語彙",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_421_03"
+  },
+  {
+    "id": "srs_549",
+    "front": "ジョーク",
+    "back": "piada",
+    "reading": "ジョーク",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_422_01"
+  },
+  {
+    "id": "srs_550",
+    "front": "ユーモア",
+    "back": "humor",
+    "reading": "ユーモア",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_423_02"
+  },
+  {
+    "id": "srs_551",
+    "front": "皮肉",
+    "back": "ironia",
+    "reading": "皮肉",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_424_03"
+  },
+  {
+    "id": "srs_552",
+    "front": "悔しい",
+    "back": "frustrante",
+    "reading": "悔しい",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_425_01"
+  },
+  {
+    "id": "srs_553",
+    "front": "悔恨",
+    "back": "arrependimento",
+    "reading": "悔恨",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_426_02"
+  },
+  {
+    "id": "srs_554",
+    "front": "悔やむ",
+    "back": "lamentar",
+    "reading": "悔やむ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_427_03"
+  },
+  {
+    "id": "srs_555",
+    "front": "曖昧",
+    "back": "vago",
+    "reading": "曖昧",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_428_01"
+  },
+  {
+    "id": "srs_556",
+    "front": "ぼんやり",
+    "back": "vagarosamente",
+    "reading": "ぼんやり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_429_02"
+  },
+  {
+    "id": "srs_557",
+    "front": "省略",
+    "back": "omissao",
+    "reading": "省略",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_430_03"
+  },
+  {
+    "id": "srs_558",
+    "front": "早口",
+    "back": "fala rapida",
+    "reading": "早口",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_431_01"
+  },
+  {
+    "id": "srs_559",
+    "front": "聞き取り",
+    "back": "compreensao oral",
+    "reading": "聞き取り",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_432_02"
+  },
+  {
+    "id": "srs_560",
+    "front": "流れ",
+    "back": "fluxo",
+    "reading": "流れ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_433_03"
+  },
+  {
+    "id": "srs_561",
+    "front": "発表",
+    "back": "apresentacao",
+    "reading": "発表",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_434_01"
+  },
+  {
+    "id": "srs_562",
+    "front": "演讲",
+    "back": "discurso",
+    "reading": "演讲",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_435_02"
+  },
+  {
+    "id": "srs_563",
+    "front": "説明",
+    "back": "explicacao",
+    "reading": "説明",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_436_03"
+  },
+  {
+    "id": "srs_564",
+    "front": "登場人物",
+    "back": "personagem",
+    "reading": "登場人物",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_437_01"
+  },
+  {
+    "id": "srs_565",
+    "front": "心情",
+    "back": "sentimento",
+    "reading": "心情",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_438_02"
+  },
+  {
+    "id": "srs_566",
+    "front": "行動",
+    "back": "acao",
+    "reading": "行動",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_439_03"
+  },
+  {
+    "id": "srs_567",
+    "front": "読み方式的",
+    "back": "maneira de ler",
+    "reading": "読み方式的",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_440_01"
+  },
+  {
+    "id": "srs_568",
+    "front": "速読",
+    "back": "leitura rapida",
+    "reading": "速読",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_441_02"
+  },
+  {
+    "id": "srs_569",
+    "front": "精読",
+    "back": "leitura detalhada",
+    "reading": "精読",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_442_03"
+  },
+  {
+    "id": "srs_570",
+    "front": "対応",
+    "back": "resposta",
+    "reading": "対応",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_443_01"
+  },
+  {
+    "id": "srs_571",
+    "front": "対処",
+    "back": "lidar com",
+    "reading": "対処",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_444_02"
+  },
+  {
+    "id": "srs_572",
+    "front": "対応策",
+    "back": "medida",
+    "reading": "対応策",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_445_03"
+  },
+  {
+    "id": "srs_573",
+    "front": "タメ口",
+    "back": "linguagem informal",
+    "reading": "タメ口",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_446_01"
+  },
+  {
+    "id": "srs_574",
+    "front": "敬語",
+    "back": "linguagem honorifica",
+    "reading": "敬語",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_447_02"
+  },
+  {
+    "id": "srs_575",
+    "front": "ビジネス敬語",
+    "back": "business honorific",
+    "reading": "ビジネス敬語",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_448_03"
+  },
+  {
+    "id": "srs_576",
+    "front": "会話力",
+    "back": "habilidade conversacional",
+    "reading": "会話力",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_449_01"
+  },
+  {
+    "id": "srs_577",
+    "front": "コミュニケーション",
+    "back": "comunicacao",
+    "reading": "コミュニケーション",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_450_02"
+  },
+  {
+    "id": "srs_578",
+    "front": "成長",
+    "back": "crescimento",
+    "reading": "成長",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_451_01"
+  },
+  {
+    "id": "srs_579",
+    "front": "変化",
+    "back": "mudanca",
+    "reading": "変化",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_452_02"
+  },
+  {
+    "id": "srs_580",
+    "front": "出会い",
+    "back": "encontro",
+    "reading": "出会い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_453_03"
+  },
+  {
+    "id": "srs_581",
+    "front": " 반대",
+    "back": "oposicao",
+    "reading": " 반대",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_454_01"
+  },
+  {
+    "id": "srs_582",
+    "front": "贊成",
+    "back": "concordancia",
+    "reading": "贊成",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_455_02"
+  },
+  {
+    "id": "srs_583",
+    "front": "議論",
+    "back": "debate",
+    "reading": "議論",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_456_03"
+  },
+  {
+    "id": "srs_584",
+    "front": "社会問題",
+    "back": "problema social",
+    "reading": "社会問題",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_457_01"
+  },
+  {
+    "id": "srs_585",
+    "front": "文化的",
+    "back": "cultural",
+    "reading": "文化的",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_458_02"
+  },
+  {
+    "id": "srs_586",
+    "front": "習慣",
+    "back": "costume",
+    "reading": "習慣",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_459_03"
+  },
+  {
+    "id": "srs_587",
+    "front": "原文",
+    "back": "texto original",
+    "reading": "原文",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_460_01"
+  },
+  {
+    "id": "srs_588",
+    "front": "翻訳",
+    "back": "traducao",
+    "reading": "翻訳",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_461_02"
+  },
+  {
+    "id": "srs_589",
+    "front": "要約",
+    "back": "resumo",
+    "reading": "要約",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_462_03"
+  },
+  {
+    "id": "srs_590",
+    "front": "自己修正",
+    "back": "autocorrecao",
+    "reading": "自己修正",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_463_01"
+  },
+  {
+    "id": "srs_591",
+    "front": "mistake",
+    "back": "erro",
+    "reading": "mistake",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_464_02"
+  },
+  {
+    "id": "srs_592",
+    "front": "直し",
+    "back": "correcao",
+    "reading": "直し",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_465_03"
+  },
+  {
+    "id": "srs_593",
+    "front": "許容",
+    "back": "tolerancia",
+    "reading": "許容",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_466_01"
+  },
+  {
+    "id": "srs_594",
+    "front": " ошибка",
+    "back": "erro",
+    "reading": " ошибка",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_467_02"
+  },
+  {
+    "id": "srs_595",
+    "front": "受け入れる",
+    "back": "aceitar",
+    "reading": "受け入れる",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_468_03"
+  },
+  {
+    "id": "srs_596",
+    "front": "ノイズ",
+    "back": "ruido",
+    "reading": "ノイズ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_469_01"
+  },
+  {
+    "id": "srs_597",
+    "front": "聞き漏らし",
+    "back": "perder informacao",
+    "reading": "聞き漏らし",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_470_02"
+  },
+  {
+    "id": "srs_598",
+    "front": "雰囲気",
+    "back": "atmosfera",
+    "reading": "雰囲気",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_471_03"
+  },
+  {
+    "id": "srs_599",
+    "front": "作文",
+    "back": "redacao",
+    "reading": "作文",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_472_01"
+  },
+  {
+    "id": "srs_600",
+    "front": "日記",
+    "back": "diario",
+    "reading": "日記",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_473_02"
+  },
+  {
+    "id": "srs_601",
+    "front": "メール",
+    "back": "e-mail",
+    "reading": "メール",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_474_03"
+  },
+  {
+    "id": "srs_602",
+    "front": "まとめ",
+    "back": "sintese",
+    "reading": "まとめ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_475_01"
+  },
+  {
+    "id": "srs_603",
+    "front": "復習",
+    "back": "revisao",
+    "reading": "復習",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_476_02"
+  },
+  {
+    "id": "srs_604",
+    "front": "完成度",
+    "back": "completude",
+    "reading": "完成度",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_477_03"
+  },
+  {
+    "id": "srs_605",
+    "front": "卒業",
+    "back": "formatura",
+    "reading": "卒業",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_478_01"
+  },
+  {
+    "id": "srs_606",
+    "front": " итог",
+    "back": "resultado",
+    "reading": " итог",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_479_02"
+  },
+  {
+    "id": "srs_607",
+    "front": "達成",
+    "back": "conquista",
+    "reading": "達成",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_480_03"
+  },
+  {
+    "id": "srs_608",
+    "front": "深い話",
+    "back": "conversa profunda",
+    "reading": "深い話",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_481_01"
+  },
+  {
+    "id": "srs_609",
+    "front": "本音",
+    "back": "verdadeiro sentimento",
+    "reading": "本音",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_482_02"
+  },
+  {
+    "id": "srs_610",
+    "front": "打ち明け",
+    "back": "confissao",
+    "reading": "打ち明け",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_483_03"
+  },
+  {
+    "id": "srs_611",
+    "front": "暗黙の了解",
+    "back": "entendimento tacito",
+    "reading": "暗黙の了解",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_484_01"
+  },
+  {
+    "id": "srs_612",
+    "front": "雰囲気を読む",
+    "back": "ler atmosfera",
+    "reading": "雰囲気を読む",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_485_02"
+  },
+  {
+    "id": "srs_613",
+    "front": "速読術",
+    "back": "tecnica de leitura rapida",
+    "reading": "速読術",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_486_01"
+  },
+  {
+    "id": "srs_614",
+    "front": "拾い読み",
+    "back": "leitura seletiva",
+    "reading": "拾い読み",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_487_02"
+  },
+  {
+    "id": "srs_615",
+    "front": "長話",
+    "back": "conversa longa",
+    "reading": "長話",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_488_01"
+  },
+  {
+    "id": "srs_616",
+    "front": "続く",
+    "back": "continuar falando",
+    "reading": "続く",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_489_02"
+  },
+  {
+    "id": "srs_617",
+    "front": "聞き上手",
+    "back": "bom ouvinte",
+    "reading": "聞き上手",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_490_03"
+  },
+  {
+    "id": "srs_618",
+    "front": "振り返り",
+    "back": "reflexao",
+    "reading": "振り返り",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_491_01"
+  },
+  {
+    "id": "srs_619",
+    "front": "自己分析",
+    "back": "autoanalise",
+    "reading": "自己分析",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_492_02"
+  },
+  {
+    "id": "srs_620",
+    "front": "振り返る",
+    "back": "olhar para tras",
+    "reading": "振り返る",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_493_03"
+  },
+  {
+    "id": "srs_621",
+    "front": "言語",
+    "back": "lingua",
+    "reading": "言語",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_494_01"
+  },
+  {
+    "id": "srs_622",
+    "front": "文化的背景",
+    "back": "contexto cultural",
+    "reading": "文化的背景",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_495_02"
+  },
+  {
+    "id": "srs_623",
+    "front": "視点",
+    "back": "perspectiva",
+    "reading": "視点",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_496_03"
+  },
+  {
+    "id": "srs_624",
+    "front": "シミュレーション",
+    "back": "simulacao",
+    "reading": "シミュレーション",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_497_01"
+  },
+  {
+    "id": "srs_625",
+    "front": "演じ",
+    "back": "atuar",
+    "reading": "演じ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_498_02"
+  },
+  {
+    "id": "srs_626",
+    "front": "ロールプレイ",
+    "back": "role play",
+    "reading": "ロールプレイ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_499_03"
+  },
+  {
+    "id": "srs_627",
+    "front": "自主学習",
+    "back": "estudo autonomo",
+    "reading": "自主学習",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_500_01"
+  },
+  {
+    "id": "srs_628",
+    "front": "勉強法",
+    "back": "metodo de estudo",
+    "reading": "勉強法",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_501_02"
+  },
+  {
+    "id": "srs_629",
+    "front": "習慣化",
+    "back": "criar habito",
+    "reading": "習慣化",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_502_03"
+  },
+  {
+    "id": "srs_630",
+    "front": " итог",
+    "back": "resultado final",
+    "reading": " итог",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_503_01"
+  },
+  {
+    "id": "srs_631",
+    "front": "評価",
+    "back": "avaliacao",
+    "reading": "評価",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_504_02"
+  },
+  {
+    "id": "srs_632",
+    "front": "卒業テスト",
+    "back": "teste final",
+    "reading": "卒業テスト",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_505_03"
+  },
+  {
+    "id": "srs_633",
+    "front": "終わり",
+    "back": "fim",
+    "reading": "終わり",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_506_01"
+  },
+  {
+    "id": "srs_634",
+    "front": "スタート",
+    "back": "inicio",
+    "reading": "スタート",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_507_02"
+  },
+  {
+    "id": "srs_635",
+    "front": "新たな挑戦",
+    "back": "novo desafio",
+    "reading": "新たな挑戦",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_508_03"
+  },
+  {
+    "id": "srs_636",
+    "front": "あ",
+    "back": "a",
+    "reading": "あ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_509_01"
+  },
+  {
+    "id": "srs_637",
+    "front": "い",
+    "back": "i",
+    "reading": "い",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_510_02"
+  },
+  {
+    "id": "srs_638",
+    "front": "う",
+    "back": "u",
+    "reading": "う",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_511_03"
+  },
+  {
+    "id": "srs_639",
+    "front": "え",
+    "back": "e",
+    "reading": "え",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_512_04"
+  },
+  {
+    "id": "srs_640",
+    "front": "お",
+    "back": "o",
+    "reading": "お",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_513_05"
+  },
+  {
+    "id": "srs_641",
+    "front": "か",
+    "back": "ka",
+    "reading": "か",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_514_06"
+  },
+  {
+    "id": "srs_642",
+    "front": "き",
+    "back": "ki",
+    "reading": "き",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_515_07"
+  },
+  {
+    "id": "srs_643",
+    "front": "く",
+    "back": "ku",
+    "reading": "く",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_516_08"
+  },
+  {
+    "id": "srs_644",
+    "front": "け",
+    "back": "ke",
+    "reading": "け",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_517_09"
+  },
+  {
+    "id": "srs_645",
+    "front": "こ",
+    "back": "ko",
+    "reading": "こ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_518_10"
+  },
+  {
+    "id": "srs_646",
+    "front": "さ",
+    "back": "sa",
+    "reading": "さ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_519_11"
+  },
+  {
+    "id": "srs_647",
+    "front": "し",
+    "back": "shi",
+    "reading": "し",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_520_12"
+  },
+  {
+    "id": "srs_648",
+    "front": "す",
+    "back": "su",
+    "reading": "す",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_521_13"
+  },
+  {
+    "id": "srs_649",
+    "front": "せ",
+    "back": "se",
+    "reading": "せ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_522_14"
+  },
+  {
+    "id": "srs_650",
+    "front": "そ",
+    "back": "so",
+    "reading": "そ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_523_15"
+  },
+  {
+    "id": "srs_651",
+    "front": "た",
+    "back": "ta",
+    "reading": "た",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_524_16"
+  },
+  {
+    "id": "srs_652",
+    "front": "ち",
+    "back": "chi",
+    "reading": "ち",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_525_17"
+  },
+  {
+    "id": "srs_653",
+    "front": "つ",
+    "back": "tsu",
+    "reading": "つ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_526_18"
+  },
+  {
+    "id": "srs_654",
+    "front": "て",
+    "back": "te",
+    "reading": "て",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_527_19"
+  },
+  {
+    "id": "srs_655",
+    "front": "と",
+    "back": "to",
+    "reading": "と",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_528_20"
+  },
+  {
+    "id": "srs_656",
+    "front": "な",
+    "back": "na",
+    "reading": "な",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_529_21"
+  },
+  {
+    "id": "srs_657",
+    "front": "に",
+    "back": "ni",
+    "reading": "に",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_530_22"
+  },
+  {
+    "id": "srs_658",
+    "front": "ぬ",
+    "back": "nu",
+    "reading": "ぬ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_531_23"
+  },
+  {
+    "id": "srs_659",
+    "front": "ね",
+    "back": "ne",
+    "reading": "ね",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_532_24"
+  },
+  {
+    "id": "srs_660",
+    "front": "の",
+    "back": "no",
+    "reading": "の",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_533_25"
+  },
+  {
+    "id": "srs_661",
+    "front": "は",
+    "back": "ha",
+    "reading": "は",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_534_26"
+  },
+  {
+    "id": "srs_662",
+    "front": "ひ",
+    "back": "hi",
+    "reading": "ひ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_535_27"
+  },
+  {
+    "id": "srs_663",
+    "front": "ふ",
+    "back": "fu",
+    "reading": "ふ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_536_28"
+  },
+  {
+    "id": "srs_664",
+    "front": "へ",
+    "back": "he",
+    "reading": "へ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_537_29"
+  },
+  {
+    "id": "srs_665",
+    "front": "ほ",
+    "back": "ho",
+    "reading": "ほ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_538_30"
+  },
+  {
+    "id": "srs_666",
+    "front": "ま",
+    "back": "ma",
+    "reading": "ま",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_539_31"
+  },
+  {
+    "id": "srs_667",
+    "front": "み",
+    "back": "mi",
+    "reading": "み",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_540_32"
+  },
+  {
+    "id": "srs_668",
+    "front": "む",
+    "back": "mu",
+    "reading": "む",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_541_33"
+  },
+  {
+    "id": "srs_669",
+    "front": "め",
+    "back": "me",
+    "reading": "め",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_542_34"
+  },
+  {
+    "id": "srs_670",
+    "front": "も",
+    "back": "mo",
+    "reading": "も",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_543_35"
+  },
+  {
+    "id": "srs_671",
+    "front": "や",
+    "back": "ya",
+    "reading": "や",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_544_36"
+  },
+  {
+    "id": "srs_672",
+    "front": "ゆ",
+    "back": "yu",
+    "reading": "ゆ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_545_37"
+  },
+  {
+    "id": "srs_673",
+    "front": "よ",
+    "back": "yo",
+    "reading": "よ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_546_38"
+  },
+  {
+    "id": "srs_674",
+    "front": "ら",
+    "back": "ra",
+    "reading": "ら",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_547_39"
+  },
+  {
+    "id": "srs_675",
+    "front": "り",
+    "back": "ri",
+    "reading": "り",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_548_40"
+  },
+  {
+    "id": "srs_676",
+    "front": "る",
+    "back": "ru",
+    "reading": "る",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_549_41"
+  },
+  {
+    "id": "srs_677",
+    "front": "れ",
+    "back": "re",
+    "reading": "れ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_550_42"
+  },
+  {
+    "id": "srs_678",
+    "front": "ろ",
+    "back": "ro",
+    "reading": "ろ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_551_43"
+  },
+  {
+    "id": "srs_679",
+    "front": "わ",
+    "back": "wa",
+    "reading": "わ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_552_44"
+  },
+  {
+    "id": "srs_680",
+    "front": "を",
+    "back": "wo",
+    "reading": "を",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_553_45"
+  },
+  {
+    "id": "srs_681",
+    "front": "ん",
+    "back": "n",
+    "reading": "ん",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_554_46"
+  },
+  {
+    "id": "srs_682",
+    "front": "ア",
+    "back": "a",
+    "reading": "ア",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_555_01"
+  },
+  {
+    "id": "srs_683",
+    "front": "イ",
+    "back": "i",
+    "reading": "イ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_556_02"
+  },
+  {
+    "id": "srs_684",
+    "front": "ウ",
+    "back": "u",
+    "reading": "ウ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_557_03"
+  },
+  {
+    "id": "srs_685",
+    "front": "エ",
+    "back": "e",
+    "reading": "エ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_558_04"
+  },
+  {
+    "id": "srs_686",
+    "front": "オ",
+    "back": "o",
+    "reading": "オ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_559_05"
+  },
+  {
+    "id": "srs_687",
+    "front": "カ",
+    "back": "ka",
+    "reading": "カ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_560_06"
+  },
+  {
+    "id": "srs_688",
+    "front": "キ",
+    "back": "ki",
+    "reading": "キ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_561_07"
+  },
+  {
+    "id": "srs_689",
+    "front": "ク",
+    "back": "ku",
+    "reading": "ク",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_562_08"
+  },
+  {
+    "id": "srs_690",
+    "front": "ケ",
+    "back": "ke",
+    "reading": "ケ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_563_09"
+  },
+  {
+    "id": "srs_691",
+    "front": "コ",
+    "back": "ko",
+    "reading": "コ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_564_10"
+  },
+  {
+    "id": "srs_692",
+    "front": "サ",
+    "back": "sa",
+    "reading": "サ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_565_11"
+  },
+  {
+    "id": "srs_693",
+    "front": "シ",
+    "back": "shi",
+    "reading": "シ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_566_12"
+  },
+  {
+    "id": "srs_694",
+    "front": "ス",
+    "back": "su",
+    "reading": "ス",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_567_13"
+  },
+  {
+    "id": "srs_695",
+    "front": "セ",
+    "back": "se",
+    "reading": "セ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_568_14"
+  },
+  {
+    "id": "srs_696",
+    "front": "ソ",
+    "back": "so",
+    "reading": "ソ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_569_15"
+  },
+  {
+    "id": "srs_697",
+    "front": "タ",
+    "back": "ta",
+    "reading": "タ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_570_16"
+  },
+  {
+    "id": "srs_698",
+    "front": "チ",
+    "back": "chi",
+    "reading": "チ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_571_17"
+  },
+  {
+    "id": "srs_699",
+    "front": "ツ",
+    "back": "tsu",
+    "reading": "ツ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_572_18"
+  },
+  {
+    "id": "srs_700",
+    "front": "テ",
+    "back": "te",
+    "reading": "テ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_573_19"
+  },
+  {
+    "id": "srs_701",
+    "front": "ト",
+    "back": "to",
+    "reading": "ト",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_574_20"
+  },
+  {
+    "id": "srs_702",
+    "front": "ナ",
+    "back": "na",
+    "reading": "ナ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_575_21"
+  },
+  {
+    "id": "srs_703",
+    "front": "ニ",
+    "back": "ni",
+    "reading": "ニ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_576_22"
+  },
+  {
+    "id": "srs_704",
+    "front": "ヌ",
+    "back": "nu",
+    "reading": "ヌ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_577_23"
+  },
+  {
+    "id": "srs_705",
+    "front": "ネ",
+    "back": "ne",
+    "reading": "ネ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_578_24"
+  },
+  {
+    "id": "srs_706",
+    "front": "ノ",
+    "back": "no",
+    "reading": "ノ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_579_25"
+  },
+  {
+    "id": "srs_707",
+    "front": "ハ",
+    "back": "ha",
+    "reading": "ハ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_580_26"
+  },
+  {
+    "id": "srs_708",
+    "front": "ヒ",
+    "back": "hi",
+    "reading": "ヒ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_581_27"
+  },
+  {
+    "id": "srs_709",
+    "front": "フ",
+    "back": "fu",
+    "reading": "フ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_582_28"
+  },
+  {
+    "id": "srs_710",
+    "front": "ヘ",
+    "back": "he",
+    "reading": "ヘ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_583_29"
+  },
+  {
+    "id": "srs_711",
+    "front": "ホ",
+    "back": "ho",
+    "reading": "ホ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_584_30"
+  },
+  {
+    "id": "srs_712",
+    "front": "マ",
+    "back": "ma",
+    "reading": "マ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_585_31"
+  },
+  {
+    "id": "srs_713",
+    "front": "ミ",
+    "back": "mi",
+    "reading": "ミ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_586_32"
+  },
+  {
+    "id": "srs_714",
+    "front": "ム",
+    "back": "mu",
+    "reading": "ム",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_587_33"
+  },
+  {
+    "id": "srs_715",
+    "front": "メ",
+    "back": "me",
+    "reading": "メ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_588_34"
+  },
+  {
+    "id": "srs_716",
+    "front": "モ",
+    "back": "mo",
+    "reading": "モ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_589_35"
+  },
+  {
+    "id": "srs_717",
+    "front": "ヤ",
+    "back": "ya",
+    "reading": "ヤ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_590_36"
+  },
+  {
+    "id": "srs_718",
+    "front": "ユ",
+    "back": "yu",
+    "reading": "ユ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_591_37"
+  },
+  {
+    "id": "srs_719",
+    "front": "ヨ",
+    "back": "yo",
+    "reading": "ヨ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_592_38"
+  },
+  {
+    "id": "srs_720",
+    "front": "ラ",
+    "back": "ra",
+    "reading": "ラ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_593_39"
+  },
+  {
+    "id": "srs_721",
+    "front": "リ",
+    "back": "ri",
+    "reading": "リ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_594_40"
+  },
+  {
+    "id": "srs_722",
+    "front": "ル",
+    "back": "ru",
+    "reading": "ル",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_595_41"
+  },
+  {
+    "id": "srs_723",
+    "front": "レ",
+    "back": "re",
+    "reading": "レ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_596_42"
+  },
+  {
+    "id": "srs_724",
+    "front": "ロ",
+    "back": "ro",
+    "reading": "ロ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_597_43"
+  },
+  {
+    "id": "srs_725",
+    "front": "ワ",
+    "back": "wa",
+    "reading": "ワ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_598_44"
+  },
+  {
+    "id": "srs_726",
+    "front": "ヲ",
+    "back": "wo",
+    "reading": "ヲ",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_599_45"
+  },
+  {
+    "id": "srs_727",
+    "front": "ン",
+    "back": "n",
+    "reading": "ン",
+    "sourceType": "vocabulary",
+    "sourceID": "vocab_600_46"
+  },
+  {
+    "id": "srs_728",
+    "front": "一",
+    "back": "um, 1",
+    "reading": "イチ, イツ/ひとつ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_001"
+  },
+  {
+    "id": "srs_729",
+    "front": "二",
+    "back": "dois, 2",
+    "reading": "ニ, ジ/ふたつ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_002"
+  },
+  {
+    "id": "srs_730",
+    "front": "三",
+    "back": "três, 3",
+    "reading": "サン/みつ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_003"
+  },
+  {
+    "id": "srs_731",
+    "front": "四",
+    "back": "quatro, 4",
+    "reading": "シ/よつ, よん",
+    "sourceType": "kanji",
+    "sourceID": "kanji_004"
+  },
+  {
+    "id": "srs_732",
+    "front": "五",
+    "back": "cinco, 5",
+    "reading": "ゴ/いつつ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_005"
+  },
+  {
+    "id": "srs_733",
+    "front": "六",
+    "back": "seis, 6",
+    "reading": "ロク/むつ, むい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_006"
+  },
+  {
+    "id": "srs_734",
+    "front": "七",
+    "back": "sete, 7",
+    "reading": "シチ/ななつ, の",
+    "sourceType": "kanji",
+    "sourceID": "kanji_007"
+  },
+  {
+    "id": "srs_735",
+    "front": "八",
+    "back": "oito, 8",
+    "reading": "ハチ/やっつ, よう",
+    "sourceType": "kanji",
+    "sourceID": "kanji_008"
+  },
+  {
+    "id": "srs_736",
+    "front": "九",
+    "back": "nove, 9",
+    "reading": "キュウ, ク/ここのつ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_009"
+  },
+  {
+    "id": "srs_737",
+    "front": "十",
+    "back": "dez, 10",
+    "reading": "ジュウ, ジッ/とお",
+    "sourceType": "kanji",
+    "sourceID": "kanji_010"
+  },
+  {
+    "id": "srs_738",
+    "front": "百",
+    "back": "cem, 100",
+    "reading": "ヒャク, ビャク/もも",
+    "sourceType": "kanji",
+    "sourceID": "kanji_011"
+  },
+  {
+    "id": "srs_739",
+    "front": "千",
+    "back": "mil, 1000",
+    "reading": "セン/ち",
+    "sourceType": "kanji",
+    "sourceID": "kanji_012"
+  },
+  {
+    "id": "srs_740",
+    "front": "万",
+    "back": "dez mil, 10.000",
+    "reading": "マン, バン",
+    "sourceType": "kanji",
+    "sourceID": "kanji_013"
+  },
+  {
+    "id": "srs_741",
+    "front": "左",
+    "back": "esquerda",
+    "reading": "サ/ひだり",
+    "sourceType": "kanji",
+    "sourceID": "kanji_014"
+  },
+  {
+    "id": "srs_742",
+    "front": "右",
+    "back": "direita",
+    "reading": "ウ, ユウ/みぎ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_015"
+  },
+  {
+    "id": "srs_743",
+    "front": "前",
+    "back": "frente, antes, anterior",
+    "reading": "ゼン/まえ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_016"
+  },
+  {
+    "id": "srs_744",
+    "front": "後",
+    "back": "depois, atrás, posterior",
+    "reading": "ゴ, コウ/あと, うしろ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_017"
+  },
+  {
+    "id": "srs_745",
+    "front": "上",
+    "back": "cima, acima, sobre",
+    "reading": "ジョウ, ショウ/うえ, あげます",
+    "sourceType": "kanji",
+    "sourceID": "kanji_018"
+  },
+  {
+    "id": "srs_746",
+    "front": "下",
+    "back": "baixo, abaixo, sob",
+    "reading": "カ, ゲ/した, さげます",
+    "sourceType": "kanji",
+    "sourceID": "kanji_019"
+  },
+  {
+    "id": "srs_747",
+    "front": "中",
+    "back": "meio, dentro, centro",
+    "reading": "チュウ/なか",
+    "sourceType": "kanji",
+    "sourceID": "kanji_020"
+  },
+  {
+    "id": "srs_748",
+    "front": "外",
+    "back": "fora, externo",
+    "reading": "ガイ, ゲ/そと, はずれます",
+    "sourceType": "kanji",
+    "sourceID": "kanji_021"
+  },
+  {
+    "id": "srs_749",
+    "front": "間",
+    "back": "entre, intervalo, tempo",
+    "reading": "カン, ケン/あいだ, ま",
+    "sourceType": "kanji",
+    "sourceID": "kanji_022"
+  },
+  {
+    "id": "srs_750",
+    "front": "東",
+    "back": "leste, este",
+    "reading": "トウ/ひがし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_023"
+  },
+  {
+    "id": "srs_751",
+    "front": "西",
+    "back": "oeste, ocidente",
+    "reading": "sei/にし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_024"
+  },
+  {
+    "id": "srs_752",
+    "front": "南",
+    "back": "sul",
+    "reading": "ナン, ナ/みなみ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_025"
+  },
+  {
+    "id": "srs_753",
+    "front": "北",
+    "back": "norte",
+    "reading": "ホク/きた",
+    "sourceType": "kanji",
+    "sourceID": "kanji_026"
+  },
+  {
+    "id": "srs_754",
+    "front": "日",
+    "back": "dia, sol, Japão",
+    "reading": "ジツ, ニチ/ひ, か",
+    "sourceType": "kanji",
+    "sourceID": "kanji_027"
+  },
+  {
+    "id": "srs_755",
+    "front": "月",
+    "back": "lua, mês",
+    "reading": "ゲツ, ガツ/つき",
+    "sourceType": "kanji",
+    "sourceID": "kanji_028"
+  },
+  {
+    "id": "srs_756",
+    "front": "年",
+    "back": "ano",
+    "reading": "ネン/とし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_029"
+  },
+  {
+    "id": "srs_757",
+    "front": "週",
+    "back": "semana",
+    "reading": "シュウ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_030"
+  },
+  {
+    "id": "srs_758",
+    "front": "分",
+    "back": "minuto, parte, entender",
+    "reading": "ブン, フン, ブ/わける, わかる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_031"
+  },
+  {
+    "id": "srs_759",
+    "front": "時",
+    "back": "hora, tempo",
+    "reading": "ジ/とき",
+    "sourceType": "kanji",
+    "sourceID": "kanji_032"
+  },
+  {
+    "id": "srs_760",
+    "front": "今",
+    "back": "agora, este",
+    "reading": "コン, キン/いま",
+    "sourceType": "kanji",
+    "sourceID": "kanji_033"
+  },
+  {
+    "id": "srs_761",
+    "front": "先",
+    "back": "antes, anterior, futuro",
+    "reading": "セン/さき",
+    "sourceType": "kanji",
+    "sourceID": "kanji_034"
+  },
+  {
+    "id": "srs_762",
+    "front": "人",
+    "back": "pessoa, homem",
+    "reading": "ジン, ニン/ひと",
+    "sourceType": "kanji",
+    "sourceID": "kanji_035"
+  },
+  {
+    "id": "srs_763",
+    "front": "子",
+    "back": "criança, filho",
+    "reading": "シ, ス/こ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_036"
+  },
+  {
+    "id": "srs_764",
+    "front": "男",
+    "back": "homem, masculino",
+    "reading": "ダン, ナン/おとこ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_037"
+  },
+  {
+    "id": "srs_765",
+    "front": "女",
+    "back": "mulher, feminino",
+    "reading": "ジョ, ニョ/おんな",
+    "sourceType": "kanji",
+    "sourceID": "kanji_038"
+  },
+  {
+    "id": "srs_766",
+    "front": "父",
+    "back": "pai",
+    "reading": "フ/ちち",
+    "sourceType": "kanji",
+    "sourceID": "kanji_039"
+  },
+  {
+    "id": "srs_767",
+    "front": "母",
+    "back": "mãe",
+    "reading": "ボ/はは",
+    "sourceType": "kanji",
+    "sourceID": "kanji_040"
+  },
+  {
+    "id": "srs_768",
+    "front": "友",
+    "back": "amigo",
+    "reading": "ユウ/とも",
+    "sourceType": "kanji",
+    "sourceID": "kanji_041"
+  },
+  {
+    "id": "srs_769",
+    "front": "名",
+    "back": "nome",
+    "reading": "メイ, ミョウ/な",
+    "sourceType": "kanji",
+    "sourceID": "kanji_042"
+  },
+  {
+    "id": "srs_770",
+    "front": "私",
+    "back": "eu, particular",
+    "reading": "シ/わたし, わたくし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_043"
+  },
+  {
+    "id": "srs_771",
+    "front": "何",
+    "back": "o quê, que, qual",
+    "reading": "カ/なに, なん",
+    "sourceType": "kanji",
+    "sourceID": "kanji_044"
+  },
+  {
+    "id": "srs_772",
+    "front": "山",
+    "back": "montanha",
+    "reading": "サン, セン/やま",
+    "sourceType": "kanji",
+    "sourceID": "kanji_045"
+  },
+  {
+    "id": "srs_773",
+    "front": "川",
+    "back": "rio",
+    "reading": "セン/かわ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_046"
+  },
+  {
+    "id": "srs_774",
+    "front": "水",
+    "back": "água",
+    "reading": "スイ/みず",
+    "sourceType": "kanji",
+    "sourceID": "kanji_047"
+  },
+  {
+    "id": "srs_775",
+    "front": "火",
+    "back": "fogo",
+    "reading": "カ/ひ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_048"
+  },
+  {
+    "id": "srs_776",
+    "front": "木",
+    "back": "árvore, madeira",
+    "reading": "ボク, モク/き",
+    "sourceType": "kanji",
+    "sourceID": "kanji_049"
+  },
+  {
+    "id": "srs_777",
+    "front": "金",
+    "back": "ouro, dinheiro, metal",
+    "reading": "キン, コン/かね",
+    "sourceType": "kanji",
+    "sourceID": "kanji_050"
+  },
+  {
+    "id": "srs_778",
+    "front": "天",
+    "back": "céu, paraíso",
+    "reading": "テン/あめ, あま",
+    "sourceType": "kanji",
+    "sourceID": "kanji_051"
+  },
+  {
+    "id": "srs_779",
+    "front": "雨",
+    "back": "chuva",
+    "reading": "ウ/あめ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_052"
+  },
+  {
+    "id": "srs_780",
+    "front": "風",
+    "back": "vento",
+    "reading": "フウ/かぜ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_053"
+  },
+  {
+    "id": "srs_781",
+    "front": "空",
+    "back": "céu, vazio",
+    "reading": "クウ/そら, あ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_054"
+  },
+  {
+    "id": "srs_782",
+    "front": "入",
+    "back": "entrar, entrada",
+    "reading": "ニュウ, ジュ/はいる, いれる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_055"
+  },
+  {
+    "id": "srs_783",
+    "front": "出",
+    "back": "sair, saída",
+    "reading": "シュツ, スイ/でる, だします",
+    "sourceType": "kanji",
+    "sourceID": "kanji_056"
+  },
+  {
+    "id": "srs_784",
+    "front": "書",
+    "back": "escrever",
+    "reading": "ショ/かく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_057"
+  },
+  {
+    "id": "srs_785",
+    "front": "読",
+    "back": "ler",
+    "reading": "ドク, トク, ド/よむ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_058"
+  },
+  {
+    "id": "srs_786",
+    "front": "見",
+    "back": "ver, olhar",
+    "reading": "ケン/みる, みえる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_059"
+  },
+  {
+    "id": "srs_787",
+    "front": "聞",
+    "back": "ouvir, perguntar",
+    "reading": "ブン, モン/きく, きこえる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_060"
+  },
+  {
+    "id": "srs_788",
+    "front": "話",
+    "back": "falar, conversa",
+    "reading": "ワ/はなす, はなし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_061"
+  },
+  {
+    "id": "srs_789",
+    "front": "食",
+    "back": "comer, comida",
+    "reading": "ショク, ジキ/たべる, くう",
+    "sourceType": "kanji",
+    "sourceID": "kanji_062"
+  },
+  {
+    "id": "srs_790",
+    "front": "飲",
+    "back": "beber",
+    "reading": "イン/のむ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_063"
+  },
+  {
+    "id": "srs_791",
+    "front": "来",
+    "back": "vir",
+    "reading": "ライ/くる, きます",
+    "sourceType": "kanji",
+    "sourceID": "kanji_064"
+  },
+  {
+    "id": "srs_792",
+    "front": "歩",
+    "back": "caminhar, andar",
+    "reading": "ホ, ブ/あるく, あるき",
+    "sourceType": "kanji",
+    "sourceID": "kanji_065"
+  },
+  {
+    "id": "srs_793",
+    "front": "買",
+    "back": "comprar",
+    "reading": "バイ/かう",
+    "sourceType": "kanji",
+    "sourceID": "kanji_066"
+  },
+  {
+    "id": "srs_794",
+    "front": "売",
+    "back": "vender",
+    "reading": "バイ/うる, うります",
+    "sourceType": "kanji",
+    "sourceID": "kanji_067"
+  },
+  {
+    "id": "srs_795",
+    "front": "帰",
+    "back": "voltar, retornar",
+    "reading": "キ/かえる, かえります",
+    "sourceType": "kanji",
+    "sourceID": "kanji_068"
+  },
+  {
+    "id": "srs_796",
+    "front": "国",
+    "back": "país, nação",
+    "reading": "コク/くに",
+    "sourceType": "kanji",
+    "sourceID": "kanji_069"
+  },
+  {
+    "id": "srs_797",
+    "front": "学",
+    "back": "estudar, ciência",
+    "reading": "ガク/まなぶ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_070"
+  },
+  {
+    "id": "srs_798",
+    "front": "校",
+    "back": "escola",
+    "reading": "コウ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_071"
+  },
+  {
+    "id": "srs_799",
+    "front": "社",
+    "back": "empresa, sociedade",
+    "reading": "シャ/やしろ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_072"
+  },
+  {
+    "id": "srs_800",
+    "front": "店",
+    "back": "loja, loja",
+    "reading": "テン/みせ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_073"
+  },
+  {
+    "id": "srs_801",
+    "front": "家",
+    "back": "casa, lar",
+    "reading": "カ, ケ/いえ, や",
+    "sourceType": "kanji",
+    "sourceID": "kanji_074"
+  },
+  {
+    "id": "srs_802",
+    "front": "休",
+    "back": "descansar, feriado",
+    "reading": "キュウ/やすむ, やすみ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_075"
+  },
+  {
+    "id": "srs_803",
+    "front": "語",
+    "back": "língua, palavra",
+    "reading": "ゴ/かたる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_076"
+  },
+  {
+    "id": "srs_804",
+    "front": "文",
+    "back": "sentença, literatura, cultura",
+    "reading": "ブン, モン/ふみ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_077"
+  },
+  {
+    "id": "srs_805",
+    "front": "理",
+    "back": "razão, lógica",
+    "reading": "リ/ことわり",
+    "sourceType": "kanji",
+    "sourceID": "kanji_078"
+  },
+  {
+    "id": "srs_806",
+    "front": "科",
+    "back": "departamento, ramo",
+    "reading": "カ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_079"
+  },
+  {
+    "id": "srs_807",
+    "front": "白",
+    "back": "branco",
+    "reading": "ハク, ビャク/しろ, しろい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_080"
+  },
+  {
+    "id": "srs_808",
+    "front": "週",
+    "back": "semana",
+    "reading": "シュウ/まわ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_081"
+  },
+  {
+    "id": "srs_809",
+    "front": "銀",
+    "back": "prata",
+    "reading": "ギン/しろがね",
+    "sourceType": "kanji",
+    "sourceID": "kanji_082"
+  },
+  {
+    "id": "srs_810",
+    "front": "鉄",
+    "back": "ferro",
+    "reading": "テツ/くろがね",
+    "sourceType": "kanji",
+    "sourceID": "kanji_083"
+  },
+  {
+    "id": "srs_811",
+    "front": "泳",
+    "back": "nadar",
+    "reading": "エイ/およぐ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_084"
+  },
+  {
+    "id": "srs_812",
+    "front": "走",
+    "back": "correr",
+    "reading": "ソウ/はしる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_085"
+  },
+  {
+    "id": "srs_813",
+    "front": "止",
+    "back": "parar",
+    "reading": "シ/とまる, とめる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_086"
+  },
+  {
+    "id": "srs_814",
+    "front": "歩",
+    "back": "andar",
+    "reading": "ホ/あるく, あるく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_087"
+  },
+  {
+    "id": "srs_815",
+    "front": "止",
+    "back": "parar",
+    "reading": "シ/とまる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_088"
+  },
+  {
+    "id": "srs_816",
+    "front": "着",
+    "back": "vestir/chegar",
+    "reading": "チャク/きせる, つける",
+    "sourceType": "kanji",
+    "sourceID": "kanji_089"
+  },
+  {
+    "id": "srs_817",
+    "front": "降",
+    "back": "descer",
+    "reading": "コウ/おりる, ふる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_090"
+  },
+  {
+    "id": "srs_818",
+    "front": "捨",
+    "back": "jogar fora",
+    "reading": "シャ/すてる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_091"
+  },
+  {
+    "id": "srs_819",
+    "front": "続",
+    "back": "continuar",
+    "reading": "ゾク/つづける",
+    "sourceType": "kanji",
+    "sourceID": "kanji_092"
+  },
+  {
+    "id": "srs_820",
+    "front": "残",
+    "back": "restar",
+    "reading": "ザン/のこる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_093"
+  },
+  {
+    "id": "srs_821",
+    "front": "配",
+    "back": "distribuir",
+    "reading": "ハイ/くばる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_094"
+  },
+  {
+    "id": "srs_822",
+    "front": "送",
+    "back": "enviar",
+    "reading": "ソウ/おくる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_095"
+  },
+  {
+    "id": "srs_823",
+    "front": "迎",
+    "back": "receber",
+    "reading": "ゲイ/むかえる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_096"
+  },
+  {
+    "id": "srs_824",
+    "front": "帰",
+    "back": "retornar",
+    "reading": "キ/かえる, かえす",
+    "sourceType": "kanji",
+    "sourceID": "kanji_097"
+  },
+  {
+    "id": "srs_825",
+    "front": "両",
+    "back": "ambos",
+    "reading": "リョウ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_098"
+  },
+  {
+    "id": "srs_826",
+    "front": "倍",
+    "back": "vezes",
+    "reading": "バイ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_099"
+  },
+  {
+    "id": "srs_827",
+    "front": "部",
+    "back": "parte",
+    "reading": "ブ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_100"
+  },
+  {
+    "id": "srs_828",
+    "front": "発",
+    "back": "partida",
+    "reading": "ハツ/たつく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_101"
+  },
+  {
+    "id": "srs_829",
+    "front": "着",
+    "back": "chegar",
+    "reading": "チャク/つく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_102"
+  },
+  {
+    "id": "srs_830",
+    "front": "計",
+    "back": "medir",
+    "reading": "ケイ/はかる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_103"
+  },
+  {
+    "id": "srs_831",
+    "front": "図",
+    "back": "desenho",
+    "reading": "ズ, ト/かく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_104"
+  },
+  {
+    "id": "srs_832",
+    "front": "画",
+    "back": "traço",
+    "reading": "ガ, カ/かく",
+    "sourceType": "kanji",
+    "sourceID": "kanji_105"
+  },
+  {
+    "id": "srs_833",
+    "front": "死",
+    "back": "morte",
+    "reading": "シ/しぬ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_106"
+  },
+  {
+    "id": "srs_834",
+    "front": "話",
+    "back": "falar",
+    "reading": "ワ/はなす, はなし",
+    "sourceType": "kanji",
+    "sourceID": "kanji_107"
+  },
+  {
+    "id": "srs_835",
+    "front": "文",
+    "back": "sentença",
+    "reading": "ブン, モン/ふみ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_108"
+  },
+  {
+    "id": "srs_836",
+    "front": "理",
+    "back": "razão",
+    "reading": "リ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_109"
+  },
+  {
+    "id": "srs_837",
+    "front": "科",
+    "back": "departamento",
+    "reading": "カ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_110"
+  },
+  {
+    "id": "srs_838",
+    "front": "広",
+    "back": "largo",
+    "reading": "コウ/ひろい, ひろまる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_111"
+  },
+  {
+    "id": "srs_839",
+    "front": "長",
+    "back": "longo",
+    "reading": "チョウ/ながい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_112"
+  },
+  {
+    "id": "srs_840",
+    "front": "短",
+    "back": "curto",
+    "reading": "タン/みじかい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_113"
+  },
+  {
+    "id": "srs_841",
+    "front": "強",
+    "back": "forte",
+    "reading": "キョウ/つよい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_114"
+  },
+  {
+    "id": "srs_842",
+    "front": "弱",
+    "back": "fraco",
+    "reading": "ジャク/弱い",
+    "sourceType": "kanji",
+    "sourceID": "kanji_115"
+  },
+  {
+    "id": "srs_843",
+    "front": "新",
+    "back": "novo",
+    "reading": "シン/あたらしい, にい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_116"
+  },
+  {
+    "id": "srs_844",
+    "front": "古",
+    "back": "velho",
+    "reading": "コ/ふるい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_117"
+  },
+  {
+    "id": "srs_845",
+    "front": "軽",
+    "back": "leve",
+    "reading": "ケイ/かるい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_118"
+  },
+  {
+    "id": "srs_846",
+    "front": "重",
+    "back": "pesado",
+    "reading": "ジュウ/おもい, かさなる",
+    "sourceType": "kanji",
+    "sourceID": "kanji_119"
+  },
+  {
+    "id": "srs_847",
+    "front": "速",
+    "back": "rápido",
+    "reading": "ソク/はやい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_120"
+  },
+  {
+    "id": "srs_848",
+    "front": "遅",
+    "back": "tarde",
+    "reading": "チ/おくれる, おそい",
+    "sourceType": "kanji",
+    "sourceID": "kanji_121"
+  },
+  {
+    "id": "srs_849",
+    "front": "練習",
+    "back": "prática",
+    "reading": "レン/practice",
+    "sourceType": "kanji",
+    "sourceID": "kanji_122"
+  },
+  {
+    "id": "srs_850",
+    "front": "説明",
+    "back": "explicação",
+    "reading": "セツ/explicar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_123"
+  },
+  {
+    "id": "srs_851",
+    "front": "勉強",
+    "back": "estudar",
+    "reading": "ベン/estudar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_124"
+  },
+  {
+    "id": "srs_852",
+    "front": "経験",
+    "back": "experiência",
+    "reading": "ケイ/experiência",
+    "sourceType": "kanji",
+    "sourceID": "kanji_125"
+  },
+  {
+    "id": "srs_853",
+    "front": "利用",
+    "back": "uso",
+    "reading": "リ/usar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_126"
+  },
+  {
+    "id": "srs_854",
+    "front": "準備",
+    "back": "preparação",
+    "reading": "ジュン/preparar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_127"
+  },
+  {
+    "id": "srs_855",
+    "front": "調査",
+    "back": "investigação",
+    "reading": "チョウ/investigar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_128"
+  },
+  {
+    "id": "srs_856",
+    "front": "研究",
+    "back": "pesquisa",
+    "reading": "ケン/pesquisar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_129"
+  },
+  {
+    "id": "srs_857",
+    "front": "開発",
+    "back": "desenvolvimento",
+    "reading": "カイ/desenvolver",
+    "sourceType": "kanji",
+    "sourceID": "kanji_130"
+  },
+  {
+    "id": "srs_858",
+    "front": "生産",
+    "back": "produção",
+    "reading": "セイ/produzir",
+    "sourceType": "kanji",
+    "sourceID": "kanji_131"
+  },
+  {
+    "id": "srs_859",
+    "front": "生活",
+    "back": "vida",
+    "reading": "セイ/vida",
+    "sourceType": "kanji",
+    "sourceID": "kanji_132"
+  },
+  {
+    "id": "srs_860",
+    "front": "環境",
+    "back": "ambiente",
+    "reading": "カン/ambiente",
+    "sourceType": "kanji",
+    "sourceID": "kanji_133"
+  },
+  {
+    "id": "srs_861",
+    "front": "影響",
+    "back": "influência",
+    "reading": "エイ/influenciar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_134"
+  },
+  {
+    "id": "srs_862",
+    "front": "効果",
+    "back": "efeito",
+    "reading": "コウ/efeito",
+    "sourceType": "kanji",
+    "sourceID": "kanji_135"
+  },
+  {
+    "id": "srs_863",
+    "front": "努力",
+    "back": "esforço",
+    "reading": "ド/esforçar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_136"
+  },
+  {
+    "id": "srs_864",
+    "front": "成功",
+    "back": "sucesso",
+    "reading": "セイ/sucesso",
+    "sourceType": "kanji",
+    "sourceID": "kanji_137"
+  },
+  {
+    "id": "srs_865",
+    "front": "以上",
+    "back": "acima de",
+    "reading": "イ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_138"
+  },
+  {
+    "id": "srs_866",
+    "front": "以下",
+    "back": "abaixo de",
+    "reading": "カ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_139"
+  },
+  {
+    "id": "srs_867",
+    "front": "以前",
+    "back": "antes de",
+    "reading": "イ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_140"
+  },
+  {
+    "id": "srs_868",
+    "front": "以降",
+    "back": "a partir de",
+    "reading": "イ",
+    "sourceType": "kanji",
+    "sourceID": "kanji_141"
+  },
+  {
+    "id": "srs_869",
+    "front": "関係",
+    "back": "relação",
+    "reading": "カン/relação",
+    "sourceType": "kanji",
+    "sourceID": "kanji_142"
+  },
+  {
+    "id": "srs_870",
+    "front": "影響",
+    "back": "influência",
+    "reading": "エイ/influência",
+    "sourceType": "kanji",
+    "sourceID": "kanji_143"
+  },
+  {
+    "id": "srs_871",
+    "front": "環境",
+    "back": "ambiente",
+    "reading": "カン/ambiente",
+    "sourceType": "kanji",
+    "sourceID": "kanji_144"
+  },
+  {
+    "id": "srs_872",
+    "front": "現象",
+    "back": "fenômeno",
+    "reading": "ゲン/fenômeno",
+    "sourceType": "kanji",
+    "sourceID": "kanji_145"
+  },
+  {
+    "id": "srs_873",
+    "front": "結果",
+    "back": "resultado",
+    "reading": "ケツ/resultado",
+    "sourceType": "kanji",
+    "sourceID": "kanji_146"
+  },
+  {
+    "id": "srs_874",
+    "front": "原因",
+    "back": "causa",
+    "reading": "ゲン/causa",
+    "sourceType": "kanji",
+    "sourceID": "kanji_147"
+  },
+  {
+    "id": "srs_875",
+    "front": "理由",
+    "back": "razão",
+    "reading": "リ/razão",
+    "sourceType": "kanji",
+    "sourceID": "kanji_148"
+  },
+  {
+    "id": "srs_876",
+    "front": "意味",
+    "back": "significado",
+    "reading": "イ/significado",
+    "sourceType": "kanji",
+    "sourceID": "kanji_149"
+  },
+  {
+    "id": "srs_877",
+    "front": "目的",
+    "back": "objetivo",
+    "reading": "モク/objetivo",
+    "sourceType": "kanji",
+    "sourceID": "kanji_150"
+  },
+  {
+    "id": "srs_878",
+    "front": "目標",
+    "back": "meta",
+    "reading": "モク/meta",
+    "sourceType": "kanji",
+    "sourceID": "kanji_151"
+  },
+  {
+    "id": "srs_879",
+    "front": "可能",
+    "back": "possível",
+    "reading": "カ/possível",
+    "sourceType": "kanji",
+    "sourceID": "kanji_152"
+  },
+  {
+    "id": "srs_880",
+    "front": "必要",
+    "back": "necessário",
+    "reading": "ヒツ/necessário",
+    "sourceType": "kanji",
+    "sourceID": "kanji_153"
+  },
+  {
+    "id": "srs_881",
+    "front": "経験",
+    "back": "experiência",
+    "reading": "ケイ/experiência",
+    "sourceType": "kanji",
+    "sourceID": "kanji_154"
+  },
+  {
+    "id": "srs_882",
+    "front": "歴史",
+    "back": "história",
+    "reading": "レキ/história",
+    "sourceType": "kanji",
+    "sourceID": "kanji_155"
+  },
+  {
+    "id": "srs_883",
+    "front": "文化",
+    "back": "cultura",
+    "reading": "ブン/cultura",
+    "sourceType": "kanji",
+    "sourceID": "kanji_156"
+  },
+  {
+    "id": "srs_884",
+    "front": "社会",
+    "back": "sociedade",
+    "reading": "シャ/sociedade",
+    "sourceType": "kanji",
+    "sourceID": "kanji_157"
+  },
+  {
+    "id": "srs_885",
+    "front": "政治",
+    "back": "política",
+    "reading": "セイ/política",
+    "sourceType": "kanji",
+    "sourceID": "kanji_158"
+  },
+  {
+    "id": "srs_886",
+    "front": "経済",
+    "back": "economia",
+    "reading": "ケイ/economia",
+    "sourceType": "kanji",
+    "sourceID": "kanji_159"
+  },
+  {
+    "id": "srs_887",
+    "front": "方法",
+    "back": "método",
+    "reading": "ホウ/método",
+    "sourceType": "kanji",
+    "sourceID": "kanji_160"
+  },
+  {
+    "id": "srs_888",
+    "front": "過程",
+    "back": "processo",
+    "reading": "カ/processo",
+    "sourceType": "kanji",
+    "sourceID": "kanji_161"
+  },
+  {
+    "id": "srs_889",
+    "front": "結果",
+    "back": "resultado",
+    "reading": "ケツ/resultado",
+    "sourceType": "kanji",
+    "sourceID": "kanji_162"
+  },
+  {
+    "id": "srs_890",
+    "front": "影響",
+    "back": "efeito",
+    "reading": "エイ/efeito",
+    "sourceType": "kanji",
+    "sourceID": "kanji_163"
+  },
+  {
+    "id": "srs_891",
+    "front": "問題",
+    "back": "problema",
+    "reading": "モン/problema",
+    "sourceType": "kanji",
+    "sourceID": "kanji_164"
+  },
+  {
+    "id": "srs_892",
+    "front": "意見",
+    "back": "opinião",
+    "reading": "イ/opinião",
+    "sourceType": "kanji",
+    "sourceID": "kanji_165"
+  },
+  {
+    "id": "srs_893",
+    "front": "主張",
+    "back": "afirmação",
+    "reading": "チュ/afirmação",
+    "sourceType": "kanji",
+    "sourceID": "kanji_166"
+  },
+  {
+    "id": "srs_894",
+    "front": "議論",
+    "back": "discussão",
+    "reading": "ギ/discussão",
+    "sourceType": "kanji",
+    "sourceID": "kanji_167"
+  },
+  {
+    "id": "srs_895",
+    "front": "理解",
+    "back": "compreensão",
+    "reading": "リ/compreender",
+    "sourceType": "kanji",
+    "sourceID": "kanji_168"
+  },
+  {
+    "id": "srs_896",
+    "front": "説明",
+    "back": "explicação",
+    "reading": "セツ/explicar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_169"
+  },
+  {
+    "id": "srs_897",
+    "front": "認識",
+    "back": "reconhecimento",
+    "reading": "ニン/reconhecer",
+    "sourceType": "kanji",
+    "sourceID": "kanji_170"
+  },
+  {
+    "id": "srs_898",
+    "front": "知識",
+    "back": "conhecimento",
+    "reading": "チ/conhecimento",
+    "sourceType": "kanji",
+    "sourceID": "kanji_171"
+  },
+  {
+    "id": "srs_899",
+    "front": "情報",
+    "back": "informação",
+    "reading": "ジョウ/informação",
+    "sourceType": "kanji",
+    "sourceID": "kanji_172"
+  },
+  {
+    "id": "srs_900",
+    "front": "通信",
+    "back": "comunicação",
+    "reading": "ツウ/comunicação",
+    "sourceType": "kanji",
+    "sourceID": "kanji_173"
+  },
+  {
+    "id": "srs_901",
+    "front": "発表",
+    "back": "apresentação",
+    "reading": "ハツ/apresentar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_174"
+  },
+  {
+    "id": "srs_902",
+    "front": "開発",
+    "back": "desenvolvimento",
+    "reading": "カイ/desenvolver",
+    "sourceType": "kanji",
+    "sourceID": "kanji_175"
+  },
+  {
+    "id": "srs_903",
+    "front": "研究",
+    "back": "pesquisa",
+    "reading": "ケン/pesquisar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_176"
+  },
+  {
+    "id": "srs_904",
+    "front": "実験",
+    "back": "experimento",
+    "reading": "ジツ/experimentar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_177"
+  },
+  {
+    "id": "srs_905",
+    "front": "観察",
+    "back": "observação",
+    "reading": "カン/observar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_178"
+  },
+  {
+    "id": "srs_906",
+    "front": "測定",
+    "back": "medição",
+    "reading": "ソク/medir",
+    "sourceType": "kanji",
+    "sourceID": "kanji_179"
+  },
+  {
+    "id": "srs_907",
+    "front": "理論",
+    "back": "teoria",
+    "reading": "リ/teoria",
+    "sourceType": "kanji",
+    "sourceID": "kanji_180"
+  },
+  {
+    "id": "srs_908",
+    "front": "実際",
+    "back": "realidade",
+    "reading": "ジツ/realidade",
+    "sourceType": "kanji",
+    "sourceID": "kanji_181"
+  },
+  {
+    "id": "srs_909",
+    "front": "現実",
+    "back": "real",
+    "reading": "ゲン/real",
+    "sourceType": "kanji",
+    "sourceID": "kanji_182"
+  },
+  {
+    "id": "srs_910",
+    "front": "仮想",
+    "back": "hipótese",
+    "reading": "カ/hipótese",
+    "sourceType": "kanji",
+    "sourceID": "kanji_183"
+  },
+  {
+    "id": "srs_911",
+    "front": "可能性",
+    "back": "possibilidade",
+    "reading": "カ/possibilidade",
+    "sourceType": "kanji",
+    "sourceID": "kanji_184"
+  },
+  {
+    "id": "srs_912",
+    "front": "現実性",
+    "back": "viabilidade",
+    "reading": "ゲン/viabilidade",
+    "sourceType": "kanji",
+    "sourceID": "kanji_185"
+  },
+  {
+    "id": "srs_913",
+    "front": "必然",
+    "back": "necessidade",
+    "reading": "ヒツ/necessidade",
+    "sourceType": "kanji",
+    "sourceID": "kanji_186"
+  },
+  {
+    "id": "srs_914",
+    "front": "偶然",
+    "back": "acaso",
+    "reading": "グウ/acaso",
+    "sourceType": "kanji",
+    "sourceID": "kanji_187"
+  },
+  {
+    "id": "srs_915",
+    "front": "通常",
+    "back": "geralmente",
+    "reading": "ツウ/geral",
+    "sourceType": "kanji",
+    "sourceID": "kanji_188"
+  },
+  {
+    "id": "srs_916",
+    "front": "特別",
+    "back": "especial",
+    "reading": "トク/especial",
+    "sourceType": "kanji",
+    "sourceID": "kanji_189"
+  },
+  {
+    "id": "srs_917",
+    "front": "具体的",
+    "back": "concreto",
+    "reading": "グチ/concreto",
+    "sourceType": "kanji",
+    "sourceID": "kanji_190"
+  },
+  {
+    "id": "srs_918",
+    "front": "抽象的",
+    "back": "abstrato",
+    "reading": "チュウ/abstrato",
+    "sourceType": "kanji",
+    "sourceID": "kanji_191"
+  },
+  {
+    "id": "srs_919",
+    "front": "基本的",
+    "back": "básico",
+    "reading": "キホ/básico",
+    "sourceType": "kanji",
+    "sourceID": "kanji_192"
+  },
+  {
+    "id": "srs_920",
+    "front": "応用",
+    "back": "aplicação",
+    "reading": "オウ/aplicar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_193"
+  },
+  {
+    "id": "srs_921",
+    "front": "改善",
+    "back": "melhoria",
+    "reading": "カイ/melhorar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_194"
+  },
+  {
+    "id": "srs_922",
+    "front": "改革",
+    "back": "reforma",
+    "reading": "カイ/reformar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_195"
+  },
+  {
+    "id": "srs_923",
+    "front": "進展",
+    "back": "progresso",
+    "reading": "テン/progredir",
+    "sourceType": "kanji",
+    "sourceID": "kanji_196"
+  },
+  {
+    "id": "srs_924",
+    "front": "進歩",
+    "back": "avanço",
+    "reading": "シン/avançar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_197"
+  },
+  {
+    "id": "srs_925",
+    "front": "影響",
+    "back": "impacto",
+    "reading": "エイ/impactar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_198"
+  },
+  {
+    "id": "srs_926",
+    "front": "作用",
+    "back": "função",
+    "reading": "サ/funcionar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_199"
+  },
+  {
+    "id": "srs_927",
+    "front": "調整",
+    "back": "ajuste",
+    "reading": "チョウ/ajustar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_200"
+  },
+  {
+    "id": "srs_928",
+    "front": "適応",
+    "back": "adaptação",
+    "reading": "テキ/adaptar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_201"
+  },
+  {
+    "id": "srs_929",
+    "front": "解決",
+    "back": "solução",
+    "reading": "カイ/resolver",
+    "sourceType": "kanji",
+    "sourceID": "kanji_202"
+  },
+  {
+    "id": "srs_930",
+    "front": "処理",
+    "back": "processamento",
+    "reading": "ショ/processar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_203"
+  },
+  {
+    "id": "srs_931",
+    "front": "完成",
+    "back": "completar",
+    "reading": "カン/completar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_204"
+  },
+  {
+    "id": "srs_932",
+    "front": "実現",
+    "back": "realizar",
+    "reading": "ジツ/realizar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_205"
+  },
+  {
+    "id": "srs_933",
+    "front": "供給",
+    "back": "fornecimento",
+    "reading": "キュウ/fornecer",
+    "sourceType": "kanji",
+    "sourceID": "kanji_206"
+  },
+  {
+    "id": "srs_934",
+    "front": "需要",
+    "back": "demanda",
+    "reading": "ジュ/demandar",
+    "sourceType": "kanji",
+    "sourceID": "kanji_207"
+  },
+  {
+    "id": "srs_935",
+    "front": "は",
+    "back": "particula de topico",
+    "reading": "は",
+    "sourceType": "grammar",
+    "sourceID": "grammar_935"
+  },
+  {
+    "id": "srs_936",
+    "front": "が",
+    "back": "particula de sujeito",
+    "reading": "が",
+    "sourceType": "grammar",
+    "sourceID": "grammar_936"
+  },
+  {
+    "id": "srs_937",
+    "front": "を",
+    "back": "particula de objeto direto",
+    "reading": "を",
+    "sourceType": "grammar",
+    "sourceID": "grammar_937"
+  },
+  {
+    "id": "srs_938",
+    "front": "に",
+    "back": "particula de direcao/local",
+    "reading": "に",
+    "sourceType": "grammar",
+    "sourceID": "grammar_938"
+  },
+  {
+    "id": "srs_939",
+    "front": "で",
+    "back": "particula locativa/instrumental",
+    "reading": "で",
+    "sourceType": "grammar",
+    "sourceID": "grammar_939"
+  },
+  {
+    "id": "srs_940",
+    "front": "と",
+    "back": "particula de conjuncao/com",
+    "reading": "と",
+    "sourceType": "grammar",
+    "sourceID": "grammar_940"
+  },
+  {
+    "id": "srs_941",
+    "front": "から",
+    "back": "particula de origem/porque",
+    "reading": "から",
+    "sourceType": "grammar",
+    "sourceID": "grammar_941"
+  },
+  {
+    "id": "srs_942",
+    "front": "まで",
+    "back": "particula de limite/ate",
+    "reading": "まで",
+    "sourceType": "grammar",
+    "sourceID": "grammar_942"
+  },
+  {
+    "id": "srs_943",
+    "front": "です",
+    "back": "ser/estar polido",
+    "reading": "です",
+    "sourceType": "grammar",
+    "sourceID": "grammar_943"
+  },
+  {
+    "id": "srs_944",
+    "front": "ます",
+    "back": "final polido",
+    "reading": "ます",
+    "sourceType": "grammar",
+    "sourceID": "grammar_944"
+  },
+  {
+    "id": "srs_945",
+    "front": "ません",
+    "back": "negacao polida",
+    "reading": "ません",
+    "sourceType": "grammar",
+    "sourceID": "grammar_945"
+  },
+  {
+    "id": "srs_946",
+    "front": "ました",
+    "back": "passado polido",
+    "reading": "ました",
+    "sourceType": "grammar",
+    "sourceID": "grammar_946"
+  },
+  {
+    "id": "srs_947",
+    "front": "たい",
+    "back": "querer fazer",
+    "reading": "たい",
+    "sourceType": "grammar",
+    "sourceID": "grammar_947"
+  },
+  {
+    "id": "srs_948",
+    "front": "ている",
+    "back": "progressivo/continuado",
+    "reading": "ている",
+    "sourceType": "grammar",
+    "sourceID": "grammar_948"
+  },
+  {
+    "id": "srs_949",
+    "front": "ない",
+    "back": "negacao",
+    "reading": "ない",
+    "sourceType": "grammar",
+    "sourceID": "grammar_949"
+  },
+  {
+    "id": "srs_950",
+    "front": "ている",
+    "back": "fazendo",
+    "reading": "ている",
+    "sourceType": "grammar",
+    "sourceID": "grammar_950"
+  },
+  {
+    "id": "srs_951",
+    "front": "た",
+    "back": "passado",
+    "reading": "た",
+    "sourceType": "grammar",
+    "sourceID": "grammar_951"
+  },
+  {
+    "id": "srs_952",
+    "front": "すみません",
+    "back": "desculpe",
+    "reading": "すみません",
+    "sourceType": "grammar",
+    "sourceID": "grammar_952"
+  },
+  {
+    "id": "srs_953",
+    "front": "ありがとうございます",
+    "back": "obrigado",
+    "reading": "ありがとうございます",
+    "sourceType": "grammar",
+    "sourceID": "grammar_953"
+  },
+  {
+    "id": "srs_954",
+    "front": "わかりました",
+    "back": "entendi",
+    "reading": "わかりました",
+    "sourceType": "grammar",
+    "sourceID": "grammar_954"
+  }
+]

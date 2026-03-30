@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "kanji_0001",
+    "character": "!",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji !"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_001"
+    ],
+    "strokeAssetID": "00021",
+    "reviewRank": 1
+  },
+  {
+    "id": "kanji_0002",
+    "character": ",",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ,"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_001"
+    ],
+    "strokeAssetID": "0002c",
+    "reviewRank": 2
+  },
+  {
+    "id": "kanji_0003",
+    "character": ".",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ."
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_002"
+    ],
+    "strokeAssetID": "0002e",
+    "reviewRank": 3
+  },
+  {
+    "id": "kanji_0004",
+    "character": "0",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 0"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_002"
+    ],
+    "strokeAssetID": "00030",
+    "reviewRank": 4
+  },
+  {
+    "id": "kanji_0005",
+    "character": "1",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 1"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_003"
+    ],
+    "strokeAssetID": "00031",
+    "reviewRank": 5
+  },
+  {
+    "id": "kanji_0006",
+    "character": "2",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 2"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_003"
+    ],
+    "strokeAssetID": "00032",
+    "reviewRank": 6
+  },
+  {
+    "id": "kanji_0007",
+    "character": "3",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 3"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_004"
+    ],
+    "strokeAssetID": "00033",
+    "reviewRank": 7
+  },
+  {
+    "id": "kanji_0008",
+    "character": "4",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 4"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_004"
+    ],
+    "strokeAssetID": "00034",
+    "reviewRank": 8
+  },
+  {
+    "id": "kanji_0009",
+    "character": "5",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 5"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_005"
+    ],
+    "strokeAssetID": "00035",
+    "reviewRank": 9
+  },
+  {
+    "id": "kanji_0010",
+    "character": "6",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 6"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_005"
+    ],
+    "strokeAssetID": "00036",
+    "reviewRank": 10
+  },
+  {
+    "id": "kanji_0011",
+    "character": "7",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 7"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "00037",
+    "reviewRank": 11
+  },
+  {
+    "id": "kanji_0012",
+    "character": "8",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 8"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "00038",
+    "reviewRank": 12
+  },
+  {
+    "id": "kanji_0013",
+    "character": "9",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji 9"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_007"
+    ],
+    "strokeAssetID": "00039",
+    "reviewRank": 13
+  },
+  {
+    "id": "kanji_0014",
+    "character": ":",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji :"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_007"
+    ],
+    "strokeAssetID": "0003a",
+    "reviewRank": 14
+  },
+  {
+    "id": "kanji_0015",
+    "character": ";",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ;"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_008"
+    ],
+    "strokeAssetID": "0003b",
+    "reviewRank": 15
+  },
+  {
+    "id": "kanji_0016",
+    "character": "?",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ?"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_008"
+    ],
+    "strokeAssetID": "0003f",
+    "reviewRank": 16
+  },
+  {
+    "id": "kanji_0017",
+    "character": "A",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji A"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "00041",
+    "reviewRank": 17
+  },
+  {
+    "id": "kanji_0018",
+    "character": "B",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji B"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "00042",
+    "reviewRank": 18
+  },
+  {
+    "id": "kanji_0019",
+    "character": "C",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji C"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "00043",
+    "reviewRank": 19
+  },
+  {
+    "id": "kanji_0020",
+    "character": "D",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji D"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "00044",
+    "reviewRank": 20
+  },
+  {
+    "id": "kanji_0021",
+    "character": "E",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji E"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_011"
+    ],
+    "strokeAssetID": "00045",
+    "reviewRank": 21
+  },
+  {
+    "id": "kanji_0022",
+    "character": "F",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji F"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_011"
+    ],
+    "strokeAssetID": "00046",
+    "reviewRank": 22
+  },
+  {
+    "id": "kanji_0023",
+    "character": "G",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji G"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_012"
+    ],
+    "strokeAssetID": "00047",
+    "reviewRank": 23
+  },
+  {
+    "id": "kanji_0024",
+    "character": "H",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji H"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_012"
+    ],
+    "strokeAssetID": "00048",
+    "reviewRank": 24
+  },
+  {
+    "id": "kanji_0025",
+    "character": "I",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji I"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_013"
+    ],
+    "strokeAssetID": "00049",
+    "reviewRank": 25
+  },
+  {
+    "id": "kanji_0026",
+    "character": "J",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji J"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_013"
+    ],
+    "strokeAssetID": "0004a",
+    "reviewRank": 26
+  },
+  {
+    "id": "kanji_0027",
+    "character": "K",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji K"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_014"
+    ],
+    "strokeAssetID": "0004b",
+    "reviewRank": 27
+  },
+  {
+    "id": "kanji_0028",
+    "character": "L",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji L"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_014"
+    ],
+    "strokeAssetID": "0004c",
+    "reviewRank": 28
+  },
+  {
+    "id": "kanji_0029",
+    "character": "M",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji M"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_015"
+    ],
+    "strokeAssetID": "0004d",
+    "reviewRank": 29
+  },
+  {
+    "id": "kanji_0030",
+    "character": "N",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji N"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_015"
+    ],
+    "strokeAssetID": "0004e",
+    "reviewRank": 30
+  },
+  {
+    "id": "kanji_0031",
+    "character": "O",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji O"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_016"
+    ],
+    "strokeAssetID": "0004f",
+    "reviewRank": 31
+  },
+  {
+    "id": "kanji_0032",
+    "character": "P",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji P"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_016"
+    ],
+    "strokeAssetID": "00050",
+    "reviewRank": 32
+  },
+  {
+    "id": "kanji_0033",
+    "character": "Q",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji Q"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "00051",
+    "reviewRank": 33
+  },
+  {
+    "id": "kanji_0034",
+    "character": "R",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji R"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "00052",
+    "reviewRank": 34
+  },
+  {
+    "id": "kanji_0035",
+    "character": "S",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji S"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_018"
+    ],
+    "strokeAssetID": "00053",
+    "reviewRank": 35
+  },
+  {
+    "id": "kanji_0036",
+    "character": "T",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji T"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_018"
+    ],
+    "strokeAssetID": "00054",
+    "reviewRank": 36
+  },
+  {
+    "id": "kanji_0037",
+    "character": "U",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji U"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_019"
+    ],
+    "strokeAssetID": "00055",
+    "reviewRank": 37
+  },
+  {
+    "id": "kanji_0038",
+    "character": "V",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji V"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_019"
+    ],
+    "strokeAssetID": "00056",
+    "reviewRank": 38
+  },
+  {
+    "id": "kanji_0039",
+    "character": "W",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji W"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_020"
+    ],
+    "strokeAssetID": "00057",
+    "reviewRank": 39
+  },
+  {
+    "id": "kanji_0040",
+    "character": "X",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji X"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_020"
+    ],
+    "strokeAssetID": "00058",
+    "reviewRank": 40
+  },
+  {
+    "id": "kanji_0041",
+    "character": "Y",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji Y"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_021"
+    ],
+    "strokeAssetID": "00059",
+    "reviewRank": 41
+  },
+  {
+    "id": "kanji_0042",
+    "character": "Z",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji Z"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_021"
+    ],
+    "strokeAssetID": "0005a",
+    "reviewRank": 42
+  },
+  {
+    "id": "kanji_0043",
+    "character": "a",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji a"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_022"
+    ],
+    "strokeAssetID": "00061",
+    "reviewRank": 43
+  },
+  {
+    "id": "kanji_0044",
+    "character": "b",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji b"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_022"
+    ],
+    "strokeAssetID": "00062",
+    "reviewRank": 44
+  },
+  {
+    "id": "kanji_0045",
+    "character": "c",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji c"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "00063",
+    "reviewRank": 45
+  },
+  {
+    "id": "kanji_0046",
+    "character": "d",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji d"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "00064",
+    "reviewRank": 46
+  },
+  {
+    "id": "kanji_0047",
+    "character": "e",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji e"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_024"
+    ],
+    "strokeAssetID": "00065",
+    "reviewRank": 47
+  },
+  {
+    "id": "kanji_0048",
+    "character": "f",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji f"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_024"
+    ],
+    "strokeAssetID": "00066",
+    "reviewRank": 48
+  },
+  {
+    "id": "kanji_0049",
+    "character": "g",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji g"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_025"
+    ],
+    "strokeAssetID": "00067",
+    "reviewRank": 49
+  },
+  {
+    "id": "kanji_0050",
+    "character": "h",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji h"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_025"
+    ],
+    "strokeAssetID": "00068",
+    "reviewRank": 50
+  },
+  {
+    "id": "kanji_0051",
+    "character": "i",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji i"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_026"
+    ],
+    "strokeAssetID": "00069",
+    "reviewRank": 51
+  },
+  {
+    "id": "kanji_0052",
+    "character": "j",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji j"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_026"
+    ],
+    "strokeAssetID": "0006a",
+    "reviewRank": 52
+  },
+  {
+    "id": "kanji_0053",
+    "character": "k",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji k"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_027"
+    ],
+    "strokeAssetID": "0006b",
+    "reviewRank": 53
+  },
+  {
+    "id": "kanji_0054",
+    "character": "l",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji l"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_027"
+    ],
+    "strokeAssetID": "0006c",
+    "reviewRank": 54
+  },
+  {
+    "id": "kanji_0055",
+    "character": "m",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji m"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "0006d",
+    "reviewRank": 55
+  },
+  {
+    "id": "kanji_0056",
+    "character": "n",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji n"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "0006e",
+    "reviewRank": 56
+  },
+  {
+    "id": "kanji_0057",
+    "character": "o",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji o"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_029"
+    ],
+    "strokeAssetID": "0006f",
+    "reviewRank": 57
+  },
+  {
+    "id": "kanji_0058",
+    "character": "p",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji p"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_029"
+    ],
+    "strokeAssetID": "00070",
+    "reviewRank": 58
+  },
+  {
+    "id": "kanji_0059",
+    "character": "q",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji q"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_030"
+    ],
+    "strokeAssetID": "00071",
+    "reviewRank": 59
+  },
+  {
+    "id": "kanji_0060",
+    "character": "r",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji r"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_030"
+    ],
+    "strokeAssetID": "00072",
+    "reviewRank": 60
+  },
+  {
+    "id": "kanji_0061",
+    "character": "s",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji s"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "00073",
+    "reviewRank": 61
+  },
+  {
+    "id": "kanji_0062",
+    "character": "t",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji t"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "00074",
+    "reviewRank": 62
+  },
+  {
+    "id": "kanji_0063",
+    "character": "u",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji u"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_032"
+    ],
+    "strokeAssetID": "00075",
+    "reviewRank": 63
+  },
+  {
+    "id": "kanji_0064",
+    "character": "v",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji v"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_032"
+    ],
+    "strokeAssetID": "00076",
+    "reviewRank": 64
+  },
+  {
+    "id": "kanji_0065",
+    "character": "w",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji w"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_033"
+    ],
+    "strokeAssetID": "00077",
+    "reviewRank": 65
+  },
+  {
+    "id": "kanji_0066",
+    "character": "x",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji x"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_033"
+    ],
+    "strokeAssetID": "00078",
+    "reviewRank": 66
+  },
+  {
+    "id": "kanji_0067",
+    "character": "y",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji y"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_034"
+    ],
+    "strokeAssetID": "00079",
+    "reviewRank": 67
+  },
+  {
+    "id": "kanji_0068",
+    "character": "z",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji z"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_034"
+    ],
+    "strokeAssetID": "0007a",
+    "reviewRank": 68
+  },
+  {
+    "id": "kanji_0069",
+    "character": "⺉",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺉"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_035"
+    ],
+    "strokeAssetID": "02e89",
+    "reviewRank": 69
+  },
+  {
+    "id": "kanji_0070",
+    "character": "⺌",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺌"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_035"
+    ],
+    "strokeAssetID": "02e8c",
+    "reviewRank": 70
+  },
+  {
+    "id": "kanji_0071",
+    "character": "⺍",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺍"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_036"
+    ],
+    "strokeAssetID": "02e8d",
+    "reviewRank": 71
+  },
+  {
+    "id": "kanji_0072",
+    "character": "⺕",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺕"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_036"
+    ],
+    "strokeAssetID": "02e95",
+    "reviewRank": 72
+  },
+  {
+    "id": "kanji_0073",
+    "character": "⺗",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺗"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_037"
+    ],
+    "strokeAssetID": "02e97",
+    "reviewRank": 73
+  },
+  {
+    "id": "kanji_0074",
+    "character": "⺡",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺡"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_037"
+    ],
+    "strokeAssetID": "02ea1",
+    "reviewRank": 74
+  },
+  {
+    "id": "kanji_0075",
+    "character": "⺢",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺢"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_038"
+    ],
+    "strokeAssetID": "02ea2",
+    "reviewRank": 75
+  },
+  {
+    "id": "kanji_0076",
+    "character": "⺤",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺤"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_038"
+    ],
+    "strokeAssetID": "02ea4",
+    "reviewRank": 76
+  },
+  {
+    "id": "kanji_0077",
+    "character": "⺦",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺦"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_039"
+    ],
+    "strokeAssetID": "02ea6",
+    "reviewRank": 77
+  },
+  {
+    "id": "kanji_0078",
+    "character": "⺨",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺨"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_039"
+    ],
+    "strokeAssetID": "02ea8",
+    "reviewRank": 78
+  },
+  {
+    "id": "kanji_0079",
+    "character": "⺭",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⺭"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_040"
+    ],
+    "strokeAssetID": "02ead",
+    "reviewRank": 79
+  },
+  {
+    "id": "kanji_0080",
+    "character": "⻃",
+    "jlptLevel": "N5",
+    "meanings": [
+      "Kanji ⻃"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_040"
+    ],
+    "strokeAssetID": "02ec3",
+    "reviewRank": 80
+  }
+]

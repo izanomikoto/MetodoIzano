@@ -1,0 +1,22 @@
+[
+  {"id": "kanji_001", "character": "一", "jlptLevel": "N5", "meanings": ["um", "1"], "onyomi": ["イチ", "イツ"], "kunyomi": ["ひと(つ)"], "lessonIDs": ["lesson_009"], "strokeAssetID": "1", "reviewRank": 1},
+  {"id": "kanji_002", "character": "二", "jlptLevel": "N5", "meanings": ["dois", "2"], "onyomi": ["二"], "kunyomi": ["ふた(つ)"], "lessonIDs": ["lesson_009"], "strokeAssetID": "2", "reviewRank": 2},
+  {"id": "kanji_003", "character": "三", "jlptLevel": "N5", "meanings": ["três", "3"], "onyomi": ["サン"], "kunyomi": ["み(つ)"], "lessonIDs": ["lesson_009"], "strokeAssetID": "3", "reviewRank": 3},
+  {"id": "kanji_004", "character": "人", "jlptLevel": "N5", "meanings": ["pessoa", "homem"], "onyomi": ["ジン", "ニン"], "kunyomi": ["ひと"], "lessonIDs": ["lesson_006"], "strokeAssetID": "4", "reviewRank": 4},
+  {"id": "kanji_005", "character": "日", "jlptLevel": "N5", "meanings": ["dia", "sol", "Japão"], "onyomi": ["ジツ", "ニチ"], "kunyomi": ["ひ", "か"], "lessonIDs": ["lesson_010"], "strokeAssetID": "5", "reviewRank": 5},
+  {"id": "kanji_006", "character": "月", "jlptLevel": "N5", "meanings": ["lua", "mês"], "onyomi": ["ゲツ", "ガツ"], "kunyomi": ["つき"], "lessonIDs": ["lesson_010"], "strokeAssetID": "6", "reviewRank": 6},
+  {"id": "kanji_007", "character": "火", "jlptLevel": "N5", "meanings": ["fogo"], "onyomi": ["カ"], "kunyomi": ["ひ"], "lessonIDs": ["lesson_010"], "strokeAssetID": "7", "reviewRank": 7},
+  {"id": "kanji_008", "character": "水", "jlptLevel": "N5", "meanings": ["água"], "onyomi": ["スイ"], "kunyomi": ["みず"], "lessonIDs": ["lesson_010"], "strokeAssetID": "8", "reviewRank": 8},
+  {"id": "kanji_009", "character": "木", "jlptLevel": "N5", "meanings": ["árvore", "madeira"], "onyomi": ["ボク", "モク"], "kunyomi": ["き"], "lessonIDs": ["lesson_010"], "strokeAssetID": "9", "reviewRank": 9},
+  {"id": "kanji_010", "character": "金", "jlptLevel": "N5", "meanings": ["ouro", "dinheiro", "metal"], "onyomi": ["キン", "コン"], "kunyomi": ["かね"], "lessonIDs": ["lesson_010"], "strokeAssetID": "10", "reviewRank": 10},
+  {"id": "kanji_011", "character": "土", "jlptLevel": "N5", "meanings": ["terra", "solo"], "onyomi": ["ド", "ト"], "kunyomi": ["つち"], "lessonIDs": ["lesson_010"], "strokeAssetID": "11", "reviewRank": 11},
+  {"id": "kanji_012", "character": "口", "jlptLevel": "N5", "meanings": ["boca", "entrada"], "onyomi": ["コウ", "ク"], "kunyomi": ["くち"], "lessonIDs": ["lesson_006"], "strokeAssetID": "12", "reviewRank": 12},
+  {"id": "kanji_013", "character": "目", "jlptLevel": "N5", "meanings": ["olho"], "onyomi": ["モク", "ボク"], "kunyomi": ["め"], "lessonIDs": ["lesson_011"], "strokeAssetID": "13", "reviewRank": 13},
+  {"id": "kanji_014", "character": "手", "jlptLevel": "N5", "meanings": ["mão"], "onyomi": ["シュ"], "kunyomi": ["て"], "lessonIDs": ["lesson_011"], "strokeAssetID": "14", "reviewRank": 14},
+  {"id": "kanji_015", "character": "足", "jlptLevel": "N5", "meanings": ["pé", "perna"], "onyomi": ["ソク"], "kunyomi": ["あし", "た(りる)"], "lessonIDs": ["lesson_011"], "strokeAssetID": "15", "reviewRank": 15},
+  {"id": "kanji_016", "character": "大", "jlptLevel": "N5", "meanings": ["grande"], "onyomi": ["ダイ", "タイ"], "kunyomi": ["おお(きい)", "おお(きる)"], "lessonIDs": ["lesson_012"], "strokeAssetID": "16", "reviewRank": 16},
+  {"id": "kanji_017", "character": "小", "jlptLevel": "N5", "meanings": ["pequeno"], "onyomi": ["ショウ"], "kunyomi": ["ちい(さい)", "こ(まる)", "お(る)"], "lessonIDs": ["lesson_012"], "strokeAssetID": "17", "reviewRank": 17},
+  {"id": "kanji_018", "character": "中", "jlptLevel": "N5", "meanings": ["meio", "dentro", "centro"], "onyomi": ["チュウ"], "kunyomi": ["なか"], "lessonIDs": ["lesson_012"], "strokeAssetID": "18", "reviewRank": 18},
+  {"id": "kanji_019", "character": "上", "jlptLevel": "N5", "meanings": ["cima", "acima", "subir"], "onyomi": ["ジョウ", "ショウ"], "kunyomi": ["うえ", "あ(がる)", "のぼ(る)"], "lessonIDs": ["lesson_012"], "strokeAssetID": "19", "reviewRank": 19},
+  {"id": "kanji_020", "character": "下", "jlptLevel": "N5", "meanings": ["baixo", "abaixo", "descer"], "onyomi": ["カ", "ゲ"], "kunyomi": ["した", "さ(がる)", "お(りる)"], "lessonIDs": ["lesson_012"], "strokeAssetID": "20", "reviewRank": 20}
+]

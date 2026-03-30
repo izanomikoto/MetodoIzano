@@ -1,0 +1,4054 @@
+[
+  {
+    "id": "kanji_001",
+    "character": "一",
+    "jlptLevel": "N5",
+    "meanings": [
+      "um",
+      "1"
+    ],
+    "onyomi": [
+      "イチ",
+      "イツ"
+    ],
+    "kunyomi": [
+      "ひとつ"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e00",
+    "reviewRank": 1
+  },
+  {
+    "id": "kanji_002",
+    "character": "二",
+    "jlptLevel": "N5",
+    "meanings": [
+      "dois",
+      "2"
+    ],
+    "onyomi": [
+      "ニ",
+      "ジ"
+    ],
+    "kunyomi": [
+      "ふたつ"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e8c",
+    "reviewRank": 2
+  },
+  {
+    "id": "kanji_003",
+    "character": "三",
+    "jlptLevel": "N5",
+    "meanings": [
+      "três",
+      "3"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "みつ"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e09",
+    "reviewRank": 3
+  },
+  {
+    "id": "kanji_004",
+    "character": "四",
+    "jlptLevel": "N5",
+    "meanings": [
+      "quatro",
+      "4"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "よつ",
+      "よん"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "056db",
+    "reviewRank": 4
+  },
+  {
+    "id": "kanji_005",
+    "character": "五",
+    "jlptLevel": "N5",
+    "meanings": [
+      "cinco",
+      "5"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "いつつ"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e94",
+    "reviewRank": 5
+  },
+  {
+    "id": "kanji_006",
+    "character": "六",
+    "jlptLevel": "N5",
+    "meanings": [
+      "seis",
+      "6"
+    ],
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "むつ",
+      "むい"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "0516d",
+    "reviewRank": 6
+  },
+  {
+    "id": "kanji_007",
+    "character": "七",
+    "jlptLevel": "N5",
+    "meanings": [
+      "sete",
+      "7"
+    ],
+    "onyomi": [
+      "シチ"
+    ],
+    "kunyomi": [
+      "ななつ",
+      "の"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e03",
+    "reviewRank": 7
+  },
+  {
+    "id": "kanji_008",
+    "character": "八",
+    "jlptLevel": "N5",
+    "meanings": [
+      "oito",
+      "8"
+    ],
+    "onyomi": [
+      "ハチ"
+    ],
+    "kunyomi": [
+      "やっつ",
+      "よう"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "0516b",
+    "reviewRank": 8
+  },
+  {
+    "id": "kanji_009",
+    "character": "九",
+    "jlptLevel": "N5",
+    "meanings": [
+      "nove",
+      "9"
+    ],
+    "onyomi": [
+      "キュウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "ここのつ"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e5d",
+    "reviewRank": 9
+  },
+  {
+    "id": "kanji_010",
+    "character": "十",
+    "jlptLevel": "N5",
+    "meanings": [
+      "dez",
+      "10"
+    ],
+    "onyomi": [
+      "ジュウ",
+      "ジッ"
+    ],
+    "kunyomi": [
+      "とお"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "05341",
+    "reviewRank": 10
+  },
+  {
+    "id": "kanji_011",
+    "character": "百",
+    "jlptLevel": "N5",
+    "meanings": [
+      "cem",
+      "100"
+    ],
+    "onyomi": [
+      "ヒャク",
+      "ビャク"
+    ],
+    "kunyomi": [
+      "もも"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "0767e",
+    "reviewRank": 11
+  },
+  {
+    "id": "kanji_012",
+    "character": "千",
+    "jlptLevel": "N5",
+    "meanings": [
+      "mil",
+      "1000"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ち"
+    ],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "05343",
+    "reviewRank": 12
+  },
+  {
+    "id": "kanji_013",
+    "character": "万",
+    "jlptLevel": "N5",
+    "meanings": [
+      "dez mil",
+      "10.000"
+    ],
+    "onyomi": [
+      "マン",
+      "バン"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_009"
+    ],
+    "strokeAssetID": "04e07",
+    "reviewRank": 13
+  },
+  {
+    "id": "kanji_014",
+    "character": "左",
+    "jlptLevel": "N5",
+    "meanings": [
+      "esquerda"
+    ],
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "ひだり"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "05de6",
+    "reviewRank": 14
+  },
+  {
+    "id": "kanji_015",
+    "character": "右",
+    "jlptLevel": "N5",
+    "meanings": [
+      "direita"
+    ],
+    "onyomi": [
+      "ウ",
+      "ユウ"
+    ],
+    "kunyomi": [
+      "みぎ"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "053f3",
+    "reviewRank": 15
+  },
+  {
+    "id": "kanji_016",
+    "character": "前",
+    "jlptLevel": "N5",
+    "meanings": [
+      "frente",
+      "antes",
+      "anterior"
+    ],
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まえ"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "0524d",
+    "reviewRank": 16
+  },
+  {
+    "id": "kanji_017",
+    "character": "後",
+    "jlptLevel": "N5",
+    "meanings": [
+      "depois",
+      "atrás",
+      "posterior"
+    ],
+    "onyomi": [
+      "ゴ",
+      "コウ"
+    ],
+    "kunyomi": [
+      "あと",
+      "うしろ"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "05f8c",
+    "reviewRank": 17
+  },
+  {
+    "id": "kanji_018",
+    "character": "上",
+    "jlptLevel": "N5",
+    "meanings": [
+      "cima",
+      "acima",
+      "sobre"
+    ],
+    "onyomi": [
+      "ジョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うえ",
+      "あげます"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "04e0a",
+    "reviewRank": 18
+  },
+  {
+    "id": "kanji_019",
+    "character": "下",
+    "jlptLevel": "N5",
+    "meanings": [
+      "baixo",
+      "abaixo",
+      "sob"
+    ],
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "した",
+      "さげます"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "04e0b",
+    "reviewRank": 19
+  },
+  {
+    "id": "kanji_020",
+    "character": "中",
+    "jlptLevel": "N5",
+    "meanings": [
+      "meio",
+      "dentro",
+      "centro"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "04e2d",
+    "reviewRank": 20
+  },
+  {
+    "id": "kanji_021",
+    "character": "外",
+    "jlptLevel": "N5",
+    "meanings": [
+      "fora",
+      "externo"
+    ],
+    "onyomi": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "そと",
+      "はずれます"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "05916",
+    "reviewRank": 21
+  },
+  {
+    "id": "kanji_022",
+    "character": "間",
+    "jlptLevel": "N5",
+    "meanings": [
+      "entre",
+      "intervalo",
+      "tempo"
+    ],
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "あいだ",
+      "ま"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "09593",
+    "reviewRank": 22
+  },
+  {
+    "id": "kanji_023",
+    "character": "東",
+    "jlptLevel": "N5",
+    "meanings": [
+      "leste",
+      "este"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひがし"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "06771",
+    "reviewRank": 23
+  },
+  {
+    "id": "kanji_024",
+    "character": "西",
+    "jlptLevel": "N5",
+    "meanings": [
+      "oeste",
+      "ocidente"
+    ],
+    "onyomi": [
+      "sei"
+    ],
+    "kunyomi": [
+      "にし"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "0897f",
+    "reviewRank": 24
+  },
+  {
+    "id": "kanji_025",
+    "character": "南",
+    "jlptLevel": "N5",
+    "meanings": [
+      "sul"
+    ],
+    "onyomi": [
+      "ナン",
+      "ナ"
+    ],
+    "kunyomi": [
+      "みなみ"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "05357",
+    "reviewRank": 25
+  },
+  {
+    "id": "kanji_026",
+    "character": "北",
+    "jlptLevel": "N5",
+    "meanings": [
+      "norte"
+    ],
+    "onyomi": [
+      "ホク"
+    ],
+    "kunyomi": [
+      "きた"
+    ],
+    "lessonIDs": [
+      "lesson_023"
+    ],
+    "strokeAssetID": "05317",
+    "reviewRank": 26
+  },
+  {
+    "id": "kanji_027",
+    "character": "日",
+    "jlptLevel": "N5",
+    "meanings": [
+      "dia",
+      "sol",
+      "Japão"
+    ],
+    "onyomi": [
+      "ジツ",
+      "ニチ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "か"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "065e5",
+    "reviewRank": 27
+  },
+  {
+    "id": "kanji_028",
+    "character": "月",
+    "jlptLevel": "N5",
+    "meanings": [
+      "lua",
+      "mês"
+    ],
+    "onyomi": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "kunyomi": [
+      "つき"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "06708",
+    "reviewRank": 28
+  },
+  {
+    "id": "kanji_029",
+    "character": "年",
+    "jlptLevel": "N5",
+    "meanings": [
+      "ano"
+    ],
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "05e74",
+    "reviewRank": 29
+  },
+  {
+    "id": "kanji_030",
+    "character": "週",
+    "jlptLevel": "N5",
+    "meanings": [
+      "semana"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "09031",
+    "reviewRank": 30
+  },
+  {
+    "id": "kanji_031",
+    "character": "分",
+    "jlptLevel": "N5",
+    "meanings": [
+      "minuto",
+      "parte",
+      "entender"
+    ],
+    "onyomi": [
+      "ブン",
+      "フン",
+      "ブ"
+    ],
+    "kunyomi": [
+      "わける",
+      "わかる"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "05206",
+    "reviewRank": 31
+  },
+  {
+    "id": "kanji_032",
+    "character": "時",
+    "jlptLevel": "N5",
+    "meanings": [
+      "hora",
+      "tempo"
+    ],
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "とき"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "06642",
+    "reviewRank": 32
+  },
+  {
+    "id": "kanji_033",
+    "character": "今",
+    "jlptLevel": "N5",
+    "meanings": [
+      "agora",
+      "este"
+    ],
+    "onyomi": [
+      "コン",
+      "キン"
+    ],
+    "kunyomi": [
+      "いま"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "04eca",
+    "reviewRank": 33
+  },
+  {
+    "id": "kanji_034",
+    "character": "先",
+    "jlptLevel": "N5",
+    "meanings": [
+      "antes",
+      "anterior",
+      "futuro"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "05148",
+    "reviewRank": 34
+  },
+  {
+    "id": "kanji_035",
+    "character": "人",
+    "jlptLevel": "N5",
+    "meanings": [
+      "pessoa",
+      "homem"
+    ],
+    "onyomi": [
+      "ジン",
+      "ニン"
+    ],
+    "kunyomi": [
+      "ひと"
+    ],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "04eba",
+    "reviewRank": 35
+  },
+  {
+    "id": "kanji_036",
+    "character": "子",
+    "jlptLevel": "N5",
+    "meanings": [
+      "criança",
+      "filho"
+    ],
+    "onyomi": [
+      "シ",
+      "ス"
+    ],
+    "kunyomi": [
+      "こ"
+    ],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "05b50",
+    "reviewRank": 36
+  },
+  {
+    "id": "kanji_037",
+    "character": "男",
+    "jlptLevel": "N5",
+    "meanings": [
+      "homem",
+      "masculino"
+    ],
+    "onyomi": [
+      "ダン",
+      "ナン"
+    ],
+    "kunyomi": [
+      "おとこ"
+    ],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "07537",
+    "reviewRank": 37
+  },
+  {
+    "id": "kanji_038",
+    "character": "女",
+    "jlptLevel": "N5",
+    "meanings": [
+      "mulher",
+      "feminino"
+    ],
+    "onyomi": [
+      "ジョ",
+      "ニョ"
+    ],
+    "kunyomi": [
+      "おんな"
+    ],
+    "lessonIDs": [
+      "lesson_006"
+    ],
+    "strokeAssetID": "05973",
+    "reviewRank": 38
+  },
+  {
+    "id": "kanji_039",
+    "character": "父",
+    "jlptLevel": "N5",
+    "meanings": [
+      "pai"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "07236",
+    "reviewRank": 39
+  },
+  {
+    "id": "kanji_040",
+    "character": "母",
+    "jlptLevel": "N5",
+    "meanings": [
+      "mãe"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "06bcd",
+    "reviewRank": 40
+  },
+  {
+    "id": "kanji_041",
+    "character": "友",
+    "jlptLevel": "N5",
+    "meanings": [
+      "amigo"
+    ],
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "とも"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "053cb",
+    "reviewRank": 41
+  },
+  {
+    "id": "kanji_042",
+    "character": "名",
+    "jlptLevel": "N5",
+    "meanings": [
+      "nome"
+    ],
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "0540d",
+    "reviewRank": 42
+  },
+  {
+    "id": "kanji_043",
+    "character": "私",
+    "jlptLevel": "N5",
+    "meanings": [
+      "eu",
+      "particular"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "わたし",
+      "わたくし"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "079c1",
+    "reviewRank": 43
+  },
+  {
+    "id": "kanji_044",
+    "character": "何",
+    "jlptLevel": "N5",
+    "meanings": [
+      "o quê",
+      "que",
+      "qual"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん"
+    ],
+    "lessonIDs": [
+      "lesson_017"
+    ],
+    "strokeAssetID": "04f55",
+    "reviewRank": 44
+  },
+  {
+    "id": "kanji_045",
+    "character": "山",
+    "jlptLevel": "N5",
+    "meanings": [
+      "montanha"
+    ],
+    "onyomi": [
+      "サン",
+      "セン"
+    ],
+    "kunyomi": [
+      "やま"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "05c71",
+    "reviewRank": 45
+  },
+  {
+    "id": "kanji_046",
+    "character": "川",
+    "jlptLevel": "N5",
+    "meanings": [
+      "rio"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "05ddd",
+    "reviewRank": 46
+  },
+  {
+    "id": "kanji_047",
+    "character": "水",
+    "jlptLevel": "N5",
+    "meanings": [
+      "água"
+    ],
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "みず"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "06c34",
+    "reviewRank": 47
+  },
+  {
+    "id": "kanji_048",
+    "character": "火",
+    "jlptLevel": "N5",
+    "meanings": [
+      "fogo"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "ひ"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "0706b",
+    "reviewRank": 48
+  },
+  {
+    "id": "kanji_049",
+    "character": "木",
+    "jlptLevel": "N5",
+    "meanings": [
+      "árvore",
+      "madeira"
+    ],
+    "onyomi": [
+      "ボク",
+      "モク"
+    ],
+    "kunyomi": [
+      "き"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "06728",
+    "reviewRank": 49
+  },
+  {
+    "id": "kanji_050",
+    "character": "金",
+    "jlptLevel": "N5",
+    "meanings": [
+      "ouro",
+      "dinheiro",
+      "metal"
+    ],
+    "onyomi": [
+      "キン",
+      "コン"
+    ],
+    "kunyomi": [
+      "かね"
+    ],
+    "lessonIDs": [
+      "lesson_010"
+    ],
+    "strokeAssetID": "091d1",
+    "reviewRank": 50
+  },
+  {
+    "id": "kanji_051",
+    "character": "天",
+    "jlptLevel": "N5",
+    "meanings": [
+      "céu",
+      "paraíso"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "05929",
+    "reviewRank": 51
+  },
+  {
+    "id": "kanji_052",
+    "character": "雨",
+    "jlptLevel": "N5",
+    "meanings": [
+      "chuva"
+    ],
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "あめ"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "096e8",
+    "reviewRank": 52
+  },
+  {
+    "id": "kanji_053",
+    "character": "風",
+    "jlptLevel": "N5",
+    "meanings": [
+      "vento"
+    ],
+    "onyomi": [
+      "フウ"
+    ],
+    "kunyomi": [
+      "かぜ"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "098a8",
+    "reviewRank": 53
+  },
+  {
+    "id": "kanji_054",
+    "character": "空",
+    "jlptLevel": "N5",
+    "meanings": [
+      "céu",
+      "vazio"
+    ],
+    "onyomi": [
+      "クウ"
+    ],
+    "kunyomi": [
+      "そら",
+      "あ"
+    ],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "07a7a",
+    "reviewRank": 54
+  },
+  {
+    "id": "kanji_055",
+    "character": "入",
+    "jlptLevel": "N5",
+    "meanings": [
+      "entrar",
+      "entrada"
+    ],
+    "onyomi": [
+      "ニュウ",
+      "ジュ"
+    ],
+    "kunyomi": [
+      "はいる",
+      "いれる"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "05165",
+    "reviewRank": 55
+  },
+  {
+    "id": "kanji_056",
+    "character": "出",
+    "jlptLevel": "N5",
+    "meanings": [
+      "sair",
+      "saída"
+    ],
+    "onyomi": [
+      "シュツ",
+      "スイ"
+    ],
+    "kunyomi": [
+      "でる",
+      "だします"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "051fa",
+    "reviewRank": 56
+  },
+  {
+    "id": "kanji_057",
+    "character": "書",
+    "jlptLevel": "N5",
+    "meanings": [
+      "escrever"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "かく"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "066f8",
+    "reviewRank": 57
+  },
+  {
+    "id": "kanji_058",
+    "character": "読",
+    "jlptLevel": "N5",
+    "meanings": [
+      "ler"
+    ],
+    "onyomi": [
+      "ドク",
+      "トク",
+      "ド"
+    ],
+    "kunyomi": [
+      "よむ"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "08aad",
+    "reviewRank": 58
+  },
+  {
+    "id": "kanji_059",
+    "character": "見",
+    "jlptLevel": "N5",
+    "meanings": [
+      "ver",
+      "olhar"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "みる",
+      "みえる"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "0898b",
+    "reviewRank": 59
+  },
+  {
+    "id": "kanji_060",
+    "character": "聞",
+    "jlptLevel": "N5",
+    "meanings": [
+      "ouvir",
+      "perguntar"
+    ],
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "きく",
+      "きこえる"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "0805e",
+    "reviewRank": 60
+  },
+  {
+    "id": "kanji_061",
+    "character": "話",
+    "jlptLevel": "N5",
+    "meanings": [
+      "falar",
+      "conversa"
+    ],
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はなす",
+      "はなし"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "08a71",
+    "reviewRank": 61
+  },
+  {
+    "id": "kanji_062",
+    "character": "食",
+    "jlptLevel": "N5",
+    "meanings": [
+      "comer",
+      "comida"
+    ],
+    "onyomi": [
+      "ショク",
+      "ジキ"
+    ],
+    "kunyomi": [
+      "たべる",
+      "くう"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "098df",
+    "reviewRank": 62
+  },
+  {
+    "id": "kanji_063",
+    "character": "飲",
+    "jlptLevel": "N5",
+    "meanings": [
+      "beber"
+    ],
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "のむ"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "098f2",
+    "reviewRank": 63
+  },
+  {
+    "id": "kanji_064",
+    "character": "来",
+    "jlptLevel": "N5",
+    "meanings": [
+      "vir"
+    ],
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "くる",
+      "きます"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "06765",
+    "reviewRank": 64
+  },
+  {
+    "id": "kanji_065",
+    "character": "歩",
+    "jlptLevel": "N5",
+    "meanings": [
+      "caminhar",
+      "andar"
+    ],
+    "onyomi": [
+      "ホ",
+      "ブ"
+    ],
+    "kunyomi": [
+      "あるく",
+      "あるき"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "06b69",
+    "reviewRank": 65
+  },
+  {
+    "id": "kanji_066",
+    "character": "買",
+    "jlptLevel": "N5",
+    "meanings": [
+      "comprar"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "かう"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "08cfc",
+    "reviewRank": 66
+  },
+  {
+    "id": "kanji_067",
+    "character": "売",
+    "jlptLevel": "N5",
+    "meanings": [
+      "vender"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "うる",
+      "うります"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "058f2",
+    "reviewRank": 67
+  },
+  {
+    "id": "kanji_068",
+    "character": "帰",
+    "jlptLevel": "N5",
+    "meanings": [
+      "voltar",
+      "retornar"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえる",
+      "かえります"
+    ],
+    "lessonIDs": [
+      "lesson_028"
+    ],
+    "strokeAssetID": "05e30",
+    "reviewRank": 68
+  },
+  {
+    "id": "kanji_069",
+    "character": "国",
+    "jlptLevel": "N5",
+    "meanings": [
+      "país",
+      "nação"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "056fd",
+    "reviewRank": 69
+  },
+  {
+    "id": "kanji_070",
+    "character": "学",
+    "jlptLevel": "N5",
+    "meanings": [
+      "estudar",
+      "ciência"
+    ],
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "まなぶ"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "05b66",
+    "reviewRank": 70
+  },
+  {
+    "id": "kanji_071",
+    "character": "校",
+    "jlptLevel": "N5",
+    "meanings": [
+      "escola"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "0682a",
+    "reviewRank": 71
+  },
+  {
+    "id": "kanji_072",
+    "character": "社",
+    "jlptLevel": "N5",
+    "meanings": [
+      "empresa",
+      "sociedade"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "やしろ"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "0793e",
+    "reviewRank": 72
+  },
+  {
+    "id": "kanji_073",
+    "character": "店",
+    "jlptLevel": "N5",
+    "meanings": [
+      "loja",
+      "loja"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "みせ"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "05e97",
+    "reviewRank": 73
+  },
+  {
+    "id": "kanji_074",
+    "character": "家",
+    "jlptLevel": "N5",
+    "meanings": [
+      "casa",
+      "lar"
+    ],
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "05bb6",
+    "reviewRank": 74
+  },
+  {
+    "id": "kanji_075",
+    "character": "休",
+    "jlptLevel": "N5",
+    "meanings": [
+      "descansar",
+      "feriado"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "やすむ",
+      "やすみ"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "04f11",
+    "reviewRank": 75
+  },
+  {
+    "id": "kanji_076",
+    "character": "語",
+    "jlptLevel": "N5",
+    "meanings": [
+      "língua",
+      "palavra"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "かたる"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "08a9e",
+    "reviewRank": 76
+  },
+  {
+    "id": "kanji_077",
+    "character": "文",
+    "jlptLevel": "N5",
+    "meanings": [
+      "sentença",
+      "literatura",
+      "cultura"
+    ],
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "06587",
+    "reviewRank": 77
+  },
+  {
+    "id": "kanji_078",
+    "character": "理",
+    "jlptLevel": "N5",
+    "meanings": [
+      "razão",
+      "lógica"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "ことわり"
+    ],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "07406",
+    "reviewRank": 78
+  },
+  {
+    "id": "kanji_079",
+    "character": "科",
+    "jlptLevel": "N5",
+    "meanings": [
+      "departamento",
+      "ramo"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_031"
+    ],
+    "strokeAssetID": "079d1",
+    "reviewRank": 79
+  },
+  {
+    "id": "kanji_080",
+    "character": "白",
+    "jlptLevel": "N5",
+    "meanings": [
+      "branco"
+    ],
+    "onyomi": [
+      "ハク",
+      "ビャク"
+    ],
+    "kunyomi": [
+      "しろ",
+      "しろい"
+    ],
+    "lessonIDs": [
+      "lesson_035"
+    ],
+    "strokeAssetID": "0767d",
+    "reviewRank": 80
+  },
+  {
+    "id": "kanji_081",
+    "character": "週",
+    "jlptLevel": "N4",
+    "meanings": [
+      "semana"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "まわ"
+    ],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "09031",
+    "reviewRank": 81
+  },
+  {
+    "id": "kanji_082",
+    "character": "銀",
+    "jlptLevel": "N4",
+    "meanings": [
+      "prata"
+    ],
+    "onyomi": [
+      "ギン"
+    ],
+    "kunyomi": [
+      "しろがね"
+    ],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "09280",
+    "reviewRank": 82
+  },
+  {
+    "id": "kanji_083",
+    "character": "鉄",
+    "jlptLevel": "N4",
+    "meanings": [
+      "ferro"
+    ],
+    "onyomi": [
+      "テツ"
+    ],
+    "kunyomi": [
+      "くろがね"
+    ],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "09244",
+    "reviewRank": 83
+  },
+  {
+    "id": "kanji_084",
+    "character": "泳",
+    "jlptLevel": "N4",
+    "meanings": [
+      "nadar"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "およぐ"
+    ],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "06cf3",
+    "reviewRank": 84
+  },
+  {
+    "id": "kanji_085",
+    "character": "走",
+    "jlptLevel": "N4",
+    "meanings": [
+      "correr"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はしる"
+    ],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "08d70",
+    "reviewRank": 85
+  },
+  {
+    "id": "kanji_086",
+    "character": "止",
+    "jlptLevel": "N4",
+    "meanings": [
+      "parar"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "とまる",
+      "とめる"
+    ],
+    "lessonIDs": [
+      "lesson_052"
+    ],
+    "strokeAssetID": "06b62",
+    "reviewRank": 86
+  },
+  {
+    "id": "kanji_087",
+    "character": "歩",
+    "jlptLevel": "N4",
+    "meanings": [
+      "andar"
+    ],
+    "onyomi": [
+      "ホ"
+    ],
+    "kunyomi": [
+      "あるく",
+      "あるく"
+    ],
+    "lessonIDs": [
+      "lesson_052"
+    ],
+    "strokeAssetID": "06b69",
+    "reviewRank": 87
+  },
+  {
+    "id": "kanji_088",
+    "character": "止",
+    "jlptLevel": "N4",
+    "meanings": [
+      "parar"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "とまる"
+    ],
+    "lessonIDs": [
+      "lesson_052"
+    ],
+    "strokeAssetID": "06b62",
+    "reviewRank": 88
+  },
+  {
+    "id": "kanji_089",
+    "character": "着",
+    "jlptLevel": "N4",
+    "meanings": [
+      "vestir/chegar"
+    ],
+    "onyomi": [
+      "チャク"
+    ],
+    "kunyomi": [
+      "きせる",
+      "つける"
+    ],
+    "lessonIDs": [
+      "lesson_053"
+    ],
+    "strokeAssetID": "07740",
+    "reviewRank": 89
+  },
+  {
+    "id": "kanji_090",
+    "character": "降",
+    "jlptLevel": "N4",
+    "meanings": [
+      "descer"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "おりる",
+      "ふる"
+    ],
+    "lessonIDs": [
+      "lesson_053"
+    ],
+    "strokeAssetID": "0964d",
+    "reviewRank": 90
+  },
+  {
+    "id": "kanji_091",
+    "character": "捨",
+    "jlptLevel": "N4",
+    "meanings": [
+      "jogar fora"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "すてる"
+    ],
+    "lessonIDs": [
+      "lesson_054"
+    ],
+    "strokeAssetID": "06368",
+    "reviewRank": 91
+  },
+  {
+    "id": "kanji_092",
+    "character": "続",
+    "jlptLevel": "N4",
+    "meanings": [
+      "continuar"
+    ],
+    "onyomi": [
+      "ゾク"
+    ],
+    "kunyomi": [
+      "つづける"
+    ],
+    "lessonIDs": [
+      "lesson_054"
+    ],
+    "strokeAssetID": "07d9a",
+    "reviewRank": 92
+  },
+  {
+    "id": "kanji_093",
+    "character": "残",
+    "jlptLevel": "N4",
+    "meanings": [
+      "restar"
+    ],
+    "onyomi": [
+      "ザン"
+    ],
+    "kunyomi": [
+      "のこる"
+    ],
+    "lessonIDs": [
+      "lesson_054"
+    ],
+    "strokeAssetID": "06b8b",
+    "reviewRank": 93
+  },
+  {
+    "id": "kanji_094",
+    "character": "配",
+    "jlptLevel": "N4",
+    "meanings": [
+      "distribuir"
+    ],
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "くばる"
+    ],
+    "lessonIDs": [
+      "lesson_055"
+    ],
+    "strokeAssetID": "0914d",
+    "reviewRank": 94
+  },
+  {
+    "id": "kanji_095",
+    "character": "送",
+    "jlptLevel": "N4",
+    "meanings": [
+      "enviar"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "おくる"
+    ],
+    "lessonIDs": [
+      "lesson_055"
+    ],
+    "strokeAssetID": "09001",
+    "reviewRank": 95
+  },
+  {
+    "id": "kanji_096",
+    "character": "迎",
+    "jlptLevel": "N4",
+    "meanings": [
+      "receber"
+    ],
+    "onyomi": [
+      "ゲイ"
+    ],
+    "kunyomi": [
+      "むかえる"
+    ],
+    "lessonIDs": [
+      "lesson_056"
+    ],
+    "strokeAssetID": "08fce",
+    "reviewRank": 96
+  },
+  {
+    "id": "kanji_097",
+    "character": "帰",
+    "jlptLevel": "N4",
+    "meanings": [
+      "retornar"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえる",
+      "かえす"
+    ],
+    "lessonIDs": [
+      "lesson_056"
+    ],
+    "strokeAssetID": "05e30",
+    "reviewRank": 97
+  },
+  {
+    "id": "kanji_098",
+    "character": "両",
+    "jlptLevel": "N4",
+    "meanings": [
+      "ambos"
+    ],
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_057"
+    ],
+    "strokeAssetID": "04e21",
+    "reviewRank": 98
+  },
+  {
+    "id": "kanji_099",
+    "character": "倍",
+    "jlptLevel": "N4",
+    "meanings": [
+      "vezes"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_057"
+    ],
+    "strokeAssetID": "0500d",
+    "reviewRank": 99
+  },
+  {
+    "id": "kanji_100",
+    "character": "部",
+    "jlptLevel": "N4",
+    "meanings": [
+      "parte"
+    ],
+    "onyomi": [
+      "ブ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_058"
+    ],
+    "strokeAssetID": "090e8",
+    "reviewRank": 100
+  },
+  {
+    "id": "kanji_101",
+    "character": "発",
+    "jlptLevel": "N4",
+    "meanings": [
+      "partida"
+    ],
+    "onyomi": [
+      "ハツ"
+    ],
+    "kunyomi": [
+      "たつく"
+    ],
+    "lessonIDs": [
+      "lesson_058"
+    ],
+    "strokeAssetID": "0767a",
+    "reviewRank": 101
+  },
+  {
+    "id": "kanji_102",
+    "character": "着",
+    "jlptLevel": "N4",
+    "meanings": [
+      "chegar"
+    ],
+    "onyomi": [
+      "チャク"
+    ],
+    "kunyomi": [
+      "つく"
+    ],
+    "lessonIDs": [
+      "lesson_058"
+    ],
+    "strokeAssetID": "07740",
+    "reviewRank": 102
+  },
+  {
+    "id": "kanji_103",
+    "character": "計",
+    "jlptLevel": "N4",
+    "meanings": [
+      "medir"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "はかる"
+    ],
+    "lessonIDs": [
+      "lesson_059"
+    ],
+    "strokeAssetID": "08a08",
+    "reviewRank": 103
+  },
+  {
+    "id": "kanji_104",
+    "character": "図",
+    "jlptLevel": "N4",
+    "meanings": [
+      "desenho"
+    ],
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "かく"
+    ],
+    "lessonIDs": [
+      "lesson_059"
+    ],
+    "strokeAssetID": "056f3",
+    "reviewRank": 104
+  },
+  {
+    "id": "kanji_105",
+    "character": "画",
+    "jlptLevel": "N4",
+    "meanings": [
+      "traço"
+    ],
+    "onyomi": [
+      "ガ",
+      "カ"
+    ],
+    "kunyomi": [
+      "かく"
+    ],
+    "lessonIDs": [
+      "lesson_060"
+    ],
+    "strokeAssetID": "0753b",
+    "reviewRank": 105
+  },
+  {
+    "id": "kanji_106",
+    "character": "死",
+    "jlptLevel": "N4",
+    "meanings": [
+      "morte"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "しぬ"
+    ],
+    "lessonIDs": [
+      "lesson_060"
+    ],
+    "strokeAssetID": "06b7b",
+    "reviewRank": 106
+  },
+  {
+    "id": "kanji_107",
+    "character": "話",
+    "jlptLevel": "N4",
+    "meanings": [
+      "falar"
+    ],
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はなす",
+      "はなし"
+    ],
+    "lessonIDs": [
+      "lesson_061"
+    ],
+    "strokeAssetID": "08a71",
+    "reviewRank": 107
+  },
+  {
+    "id": "kanji_108",
+    "character": "文",
+    "jlptLevel": "N4",
+    "meanings": [
+      "sentença"
+    ],
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "lessonIDs": [
+      "lesson_061"
+    ],
+    "strokeAssetID": "06587",
+    "reviewRank": 108
+  },
+  {
+    "id": "kanji_109",
+    "character": "理",
+    "jlptLevel": "N4",
+    "meanings": [
+      "razão"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_062"
+    ],
+    "strokeAssetID": "07406",
+    "reviewRank": 109
+  },
+  {
+    "id": "kanji_110",
+    "character": "科",
+    "jlptLevel": "N4",
+    "meanings": [
+      "departamento"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_062"
+    ],
+    "strokeAssetID": "079d1",
+    "reviewRank": 110
+  },
+  {
+    "id": "kanji_111",
+    "character": "広",
+    "jlptLevel": "N4",
+    "meanings": [
+      "largo"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろい",
+      "ひろまる"
+    ],
+    "lessonIDs": [
+      "lesson_063"
+    ],
+    "strokeAssetID": "05e83",
+    "reviewRank": 111
+  },
+  {
+    "id": "kanji_112",
+    "character": "長",
+    "jlptLevel": "N4",
+    "meanings": [
+      "longo"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "ながい"
+    ],
+    "lessonIDs": [
+      "lesson_063"
+    ],
+    "strokeAssetID": "09577",
+    "reviewRank": 112
+  },
+  {
+    "id": "kanji_113",
+    "character": "短",
+    "jlptLevel": "N4",
+    "meanings": [
+      "curto"
+    ],
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "みじかい"
+    ],
+    "lessonIDs": [
+      "lesson_063"
+    ],
+    "strokeAssetID": "077ed",
+    "reviewRank": 113
+  },
+  {
+    "id": "kanji_114",
+    "character": "強",
+    "jlptLevel": "N4",
+    "meanings": [
+      "forte"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "つよい"
+    ],
+    "lessonIDs": [
+      "lesson_064"
+    ],
+    "strokeAssetID": "05f37",
+    "reviewRank": 114
+  },
+  {
+    "id": "kanji_115",
+    "character": "弱",
+    "jlptLevel": "N4",
+    "meanings": [
+      "fraco"
+    ],
+    "onyomi": [
+      "ジャク"
+    ],
+    "kunyomi": [
+      "弱い"
+    ],
+    "lessonIDs": [
+      "lesson_064"
+    ],
+    "strokeAssetID": "05f31",
+    "reviewRank": 115
+  },
+  {
+    "id": "kanji_116",
+    "character": "新",
+    "jlptLevel": "N4",
+    "meanings": [
+      "novo"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "あたらしい",
+      "にい"
+    ],
+    "lessonIDs": [
+      "lesson_065"
+    ],
+    "strokeAssetID": "065b0",
+    "reviewRank": 116
+  },
+  {
+    "id": "kanji_117",
+    "character": "古",
+    "jlptLevel": "N4",
+    "meanings": [
+      "velho"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "ふるい"
+    ],
+    "lessonIDs": [
+      "lesson_065"
+    ],
+    "strokeAssetID": "053e4",
+    "reviewRank": 117
+  },
+  {
+    "id": "kanji_118",
+    "character": "軽",
+    "jlptLevel": "N4",
+    "meanings": [
+      "leve"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かるい"
+    ],
+    "lessonIDs": [
+      "lesson_066"
+    ],
+    "strokeAssetID": "08efd",
+    "reviewRank": 118
+  },
+  {
+    "id": "kanji_119",
+    "character": "重",
+    "jlptLevel": "N4",
+    "meanings": [
+      "pesado"
+    ],
+    "onyomi": [
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "おもい",
+      "かさなる"
+    ],
+    "lessonIDs": [
+      "lesson_066"
+    ],
+    "strokeAssetID": "091cd",
+    "reviewRank": 119
+  },
+  {
+    "id": "kanji_120",
+    "character": "速",
+    "jlptLevel": "N4",
+    "meanings": [
+      "rápido"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "はやい"
+    ],
+    "lessonIDs": [
+      "lesson_067"
+    ],
+    "strokeAssetID": "0901f",
+    "reviewRank": 120
+  },
+  {
+    "id": "kanji_121",
+    "character": "遅",
+    "jlptLevel": "N4",
+    "meanings": [
+      "tarde"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おくれる",
+      "おそい"
+    ],
+    "lessonIDs": [
+      "lesson_067"
+    ],
+    "strokeAssetID": "09045",
+    "reviewRank": 121
+  },
+  {
+    "id": "kanji_122",
+    "character": "練習",
+    "jlptLevel": "N4",
+    "meanings": [
+      "prática"
+    ],
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "practice"
+    ],
+    "lessonIDs": [
+      "lesson_068"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 122
+  },
+  {
+    "id": "kanji_123",
+    "character": "説明",
+    "jlptLevel": "N4",
+    "meanings": [
+      "explicação"
+    ],
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "explicar"
+    ],
+    "lessonIDs": [
+      "lesson_068"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 123
+  },
+  {
+    "id": "kanji_124",
+    "character": "勉強",
+    "jlptLevel": "N4",
+    "meanings": [
+      "estudar"
+    ],
+    "onyomi": [
+      "ベン"
+    ],
+    "kunyomi": [
+      "estudar"
+    ],
+    "lessonIDs": [
+      "lesson_069"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 124
+  },
+  {
+    "id": "kanji_125",
+    "character": "経験",
+    "jlptLevel": "N4",
+    "meanings": [
+      "experiência"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "experiência"
+    ],
+    "lessonIDs": [
+      "lesson_069"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 125
+  },
+  {
+    "id": "kanji_126",
+    "character": "利用",
+    "jlptLevel": "N4",
+    "meanings": [
+      "uso"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "usar"
+    ],
+    "lessonIDs": [
+      "lesson_070"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 126
+  },
+  {
+    "id": "kanji_127",
+    "character": "準備",
+    "jlptLevel": "N4",
+    "meanings": [
+      "preparação"
+    ],
+    "onyomi": [
+      "ジュン"
+    ],
+    "kunyomi": [
+      "preparar"
+    ],
+    "lessonIDs": [
+      "lesson_070"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 127
+  },
+  {
+    "id": "kanji_128",
+    "character": "調査",
+    "jlptLevel": "N4",
+    "meanings": [
+      "investigação"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "investigar"
+    ],
+    "lessonIDs": [
+      "lesson_071"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 128
+  },
+  {
+    "id": "kanji_129",
+    "character": "研究",
+    "jlptLevel": "N4",
+    "meanings": [
+      "pesquisa"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "pesquisar"
+    ],
+    "lessonIDs": [
+      "lesson_071"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 129
+  },
+  {
+    "id": "kanji_130",
+    "character": "開発",
+    "jlptLevel": "N4",
+    "meanings": [
+      "desenvolvimento"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "desenvolver"
+    ],
+    "lessonIDs": [
+      "lesson_072"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 130
+  },
+  {
+    "id": "kanji_131",
+    "character": "生産",
+    "jlptLevel": "N4",
+    "meanings": [
+      "produção"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "produzir"
+    ],
+    "lessonIDs": [
+      "lesson_072"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 131
+  },
+  {
+    "id": "kanji_132",
+    "character": "生活",
+    "jlptLevel": "N4",
+    "meanings": [
+      "vida"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "vida"
+    ],
+    "lessonIDs": [
+      "lesson_073"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 132
+  },
+  {
+    "id": "kanji_133",
+    "character": "環境",
+    "jlptLevel": "N4",
+    "meanings": [
+      "ambiente"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "ambiente"
+    ],
+    "lessonIDs": [
+      "lesson_073"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 133
+  },
+  {
+    "id": "kanji_134",
+    "character": "影響",
+    "jlptLevel": "N4",
+    "meanings": [
+      "influência"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "influenciar"
+    ],
+    "lessonIDs": [
+      "lesson_074"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 134
+  },
+  {
+    "id": "kanji_135",
+    "character": "効果",
+    "jlptLevel": "N4",
+    "meanings": [
+      "efeito"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "efeito"
+    ],
+    "lessonIDs": [
+      "lesson_074"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 135
+  },
+  {
+    "id": "kanji_136",
+    "character": "努力",
+    "jlptLevel": "N4",
+    "meanings": [
+      "esforço"
+    ],
+    "onyomi": [
+      "ド"
+    ],
+    "kunyomi": [
+      "esforçar"
+    ],
+    "lessonIDs": [
+      "lesson_075"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 136
+  },
+  {
+    "id": "kanji_137",
+    "character": "成功",
+    "jlptLevel": "N4",
+    "meanings": [
+      "sucesso"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "sucesso"
+    ],
+    "lessonIDs": [
+      "lesson_075"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 137
+  },
+  {
+    "id": "kanji_138",
+    "character": "以上",
+    "jlptLevel": "N3",
+    "meanings": [
+      "acima de"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_076"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 138
+  },
+  {
+    "id": "kanji_139",
+    "character": "以下",
+    "jlptLevel": "N3",
+    "meanings": [
+      "abaixo de"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_076"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 139
+  },
+  {
+    "id": "kanji_140",
+    "character": "以前",
+    "jlptLevel": "N3",
+    "meanings": [
+      "antes de"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_077"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 140
+  },
+  {
+    "id": "kanji_141",
+    "character": "以降",
+    "jlptLevel": "N3",
+    "meanings": [
+      "a partir de"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_077"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 141
+  },
+  {
+    "id": "kanji_142",
+    "character": "関係",
+    "jlptLevel": "N3",
+    "meanings": [
+      "relação"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "relação"
+    ],
+    "lessonIDs": [
+      "lesson_078"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 142
+  },
+  {
+    "id": "kanji_143",
+    "character": "影響",
+    "jlptLevel": "N3",
+    "meanings": [
+      "influência"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "influência"
+    ],
+    "lessonIDs": [
+      "lesson_078"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 143
+  },
+  {
+    "id": "kanji_144",
+    "character": "環境",
+    "jlptLevel": "N3",
+    "meanings": [
+      "ambiente"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "ambiente"
+    ],
+    "lessonIDs": [
+      "lesson_079"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 144
+  },
+  {
+    "id": "kanji_145",
+    "character": "現象",
+    "jlptLevel": "N3",
+    "meanings": [
+      "fenômeno"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "fenômeno"
+    ],
+    "lessonIDs": [
+      "lesson_079"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 145
+  },
+  {
+    "id": "kanji_146",
+    "character": "結果",
+    "jlptLevel": "N3",
+    "meanings": [
+      "resultado"
+    ],
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "resultado"
+    ],
+    "lessonIDs": [
+      "lesson_080"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 146
+  },
+  {
+    "id": "kanji_147",
+    "character": "原因",
+    "jlptLevel": "N3",
+    "meanings": [
+      "causa"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "causa"
+    ],
+    "lessonIDs": [
+      "lesson_080"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 147
+  },
+  {
+    "id": "kanji_148",
+    "character": "理由",
+    "jlptLevel": "N3",
+    "meanings": [
+      "razão"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "razão"
+    ],
+    "lessonIDs": [
+      "lesson_081"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 148
+  },
+  {
+    "id": "kanji_149",
+    "character": "意味",
+    "jlptLevel": "N3",
+    "meanings": [
+      "significado"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "significado"
+    ],
+    "lessonIDs": [
+      "lesson_081"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 149
+  },
+  {
+    "id": "kanji_150",
+    "character": "目的",
+    "jlptLevel": "N3",
+    "meanings": [
+      "objetivo"
+    ],
+    "onyomi": [
+      "モク"
+    ],
+    "kunyomi": [
+      "objetivo"
+    ],
+    "lessonIDs": [
+      "lesson_082"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 150
+  },
+  {
+    "id": "kanji_151",
+    "character": "目標",
+    "jlptLevel": "N3",
+    "meanings": [
+      "meta"
+    ],
+    "onyomi": [
+      "モク"
+    ],
+    "kunyomi": [
+      "meta"
+    ],
+    "lessonIDs": [
+      "lesson_082"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 151
+  },
+  {
+    "id": "kanji_152",
+    "character": "可能",
+    "jlptLevel": "N3",
+    "meanings": [
+      "possível"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "possível"
+    ],
+    "lessonIDs": [
+      "lesson_083"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 152
+  },
+  {
+    "id": "kanji_153",
+    "character": "必要",
+    "jlptLevel": "N3",
+    "meanings": [
+      "necessário"
+    ],
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "necessário"
+    ],
+    "lessonIDs": [
+      "lesson_083"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 153
+  },
+  {
+    "id": "kanji_154",
+    "character": "経験",
+    "jlptLevel": "N3",
+    "meanings": [
+      "experiência"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "experiência"
+    ],
+    "lessonIDs": [
+      "lesson_084"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 154
+  },
+  {
+    "id": "kanji_155",
+    "character": "歴史",
+    "jlptLevel": "N3",
+    "meanings": [
+      "história"
+    ],
+    "onyomi": [
+      "レキ"
+    ],
+    "kunyomi": [
+      "história"
+    ],
+    "lessonIDs": [
+      "lesson_084"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 155
+  },
+  {
+    "id": "kanji_156",
+    "character": "文化",
+    "jlptLevel": "N3",
+    "meanings": [
+      "cultura"
+    ],
+    "onyomi": [
+      "ブン"
+    ],
+    "kunyomi": [
+      "cultura"
+    ],
+    "lessonIDs": [
+      "lesson_085"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 156
+  },
+  {
+    "id": "kanji_157",
+    "character": "社会",
+    "jlptLevel": "N3",
+    "meanings": [
+      "sociedade"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "sociedade"
+    ],
+    "lessonIDs": [
+      "lesson_085"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 157
+  },
+  {
+    "id": "kanji_158",
+    "character": "政治",
+    "jlptLevel": "N3",
+    "meanings": [
+      "política"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "política"
+    ],
+    "lessonIDs": [
+      "lesson_086"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 158
+  },
+  {
+    "id": "kanji_159",
+    "character": "経済",
+    "jlptLevel": "N3",
+    "meanings": [
+      "economia"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "economia"
+    ],
+    "lessonIDs": [
+      "lesson_086"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 159
+  },
+  {
+    "id": "kanji_160",
+    "character": "方法",
+    "jlptLevel": "N3",
+    "meanings": [
+      "método"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "método"
+    ],
+    "lessonIDs": [
+      "lesson_087"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 160
+  },
+  {
+    "id": "kanji_161",
+    "character": "過程",
+    "jlptLevel": "N3",
+    "meanings": [
+      "processo"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "processo"
+    ],
+    "lessonIDs": [
+      "lesson_087"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 161
+  },
+  {
+    "id": "kanji_162",
+    "character": "結果",
+    "jlptLevel": "N3",
+    "meanings": [
+      "resultado"
+    ],
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "resultado"
+    ],
+    "lessonIDs": [
+      "lesson_088"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 162
+  },
+  {
+    "id": "kanji_163",
+    "character": "影響",
+    "jlptLevel": "N3",
+    "meanings": [
+      "efeito"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "efeito"
+    ],
+    "lessonIDs": [
+      "lesson_088"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 163
+  },
+  {
+    "id": "kanji_164",
+    "character": "問題",
+    "jlptLevel": "N3",
+    "meanings": [
+      "problema"
+    ],
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "problema"
+    ],
+    "lessonIDs": [
+      "lesson_089"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 164
+  },
+  {
+    "id": "kanji_165",
+    "character": "意見",
+    "jlptLevel": "N3",
+    "meanings": [
+      "opinião"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "opinião"
+    ],
+    "lessonIDs": [
+      "lesson_089"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 165
+  },
+  {
+    "id": "kanji_166",
+    "character": "主張",
+    "jlptLevel": "N3",
+    "meanings": [
+      "afirmação"
+    ],
+    "onyomi": [
+      "チュ"
+    ],
+    "kunyomi": [
+      "afirmação"
+    ],
+    "lessonIDs": [
+      "lesson_090"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 166
+  },
+  {
+    "id": "kanji_167",
+    "character": "議論",
+    "jlptLevel": "N3",
+    "meanings": [
+      "discussão"
+    ],
+    "onyomi": [
+      "ギ"
+    ],
+    "kunyomi": [
+      "discussão"
+    ],
+    "lessonIDs": [
+      "lesson_090"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 167
+  },
+  {
+    "id": "kanji_168",
+    "character": "理解",
+    "jlptLevel": "N3",
+    "meanings": [
+      "compreensão"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "compreender"
+    ],
+    "lessonIDs": [
+      "lesson_091"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 168
+  },
+  {
+    "id": "kanji_169",
+    "character": "説明",
+    "jlptLevel": "N3",
+    "meanings": [
+      "explicação"
+    ],
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "explicar"
+    ],
+    "lessonIDs": [
+      "lesson_091"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 169
+  },
+  {
+    "id": "kanji_170",
+    "character": "認識",
+    "jlptLevel": "N3",
+    "meanings": [
+      "reconhecimento"
+    ],
+    "onyomi": [
+      "ニン"
+    ],
+    "kunyomi": [
+      "reconhecer"
+    ],
+    "lessonIDs": [
+      "lesson_092"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 170
+  },
+  {
+    "id": "kanji_171",
+    "character": "知識",
+    "jlptLevel": "N3",
+    "meanings": [
+      "conhecimento"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "conhecimento"
+    ],
+    "lessonIDs": [
+      "lesson_092"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 171
+  },
+  {
+    "id": "kanji_172",
+    "character": "情報",
+    "jlptLevel": "N3",
+    "meanings": [
+      "informação"
+    ],
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "informação"
+    ],
+    "lessonIDs": [
+      "lesson_093"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 172
+  },
+  {
+    "id": "kanji_173",
+    "character": "通信",
+    "jlptLevel": "N3",
+    "meanings": [
+      "comunicação"
+    ],
+    "onyomi": [
+      "ツウ"
+    ],
+    "kunyomi": [
+      "comunicação"
+    ],
+    "lessonIDs": [
+      "lesson_093"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 173
+  },
+  {
+    "id": "kanji_174",
+    "character": "発表",
+    "jlptLevel": "N3",
+    "meanings": [
+      "apresentação"
+    ],
+    "onyomi": [
+      "ハツ"
+    ],
+    "kunyomi": [
+      "apresentar"
+    ],
+    "lessonIDs": [
+      "lesson_094"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 174
+  },
+  {
+    "id": "kanji_175",
+    "character": "開発",
+    "jlptLevel": "N3",
+    "meanings": [
+      "desenvolvimento"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "desenvolver"
+    ],
+    "lessonIDs": [
+      "lesson_094"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 175
+  },
+  {
+    "id": "kanji_176",
+    "character": "研究",
+    "jlptLevel": "N3",
+    "meanings": [
+      "pesquisa"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "pesquisar"
+    ],
+    "lessonIDs": [
+      "lesson_095"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 176
+  },
+  {
+    "id": "kanji_177",
+    "character": "実験",
+    "jlptLevel": "N3",
+    "meanings": [
+      "experimento"
+    ],
+    "onyomi": [
+      "ジツ"
+    ],
+    "kunyomi": [
+      "experimentar"
+    ],
+    "lessonIDs": [
+      "lesson_095"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 177
+  },
+  {
+    "id": "kanji_178",
+    "character": "観察",
+    "jlptLevel": "N3",
+    "meanings": [
+      "observação"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "observar"
+    ],
+    "lessonIDs": [
+      "lesson_096"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 178
+  },
+  {
+    "id": "kanji_179",
+    "character": "測定",
+    "jlptLevel": "N3",
+    "meanings": [
+      "medição"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "medir"
+    ],
+    "lessonIDs": [
+      "lesson_096"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 179
+  },
+  {
+    "id": "kanji_180",
+    "character": "理論",
+    "jlptLevel": "N3",
+    "meanings": [
+      "teoria"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "teoria"
+    ],
+    "lessonIDs": [
+      "lesson_097"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 180
+  },
+  {
+    "id": "kanji_181",
+    "character": "実際",
+    "jlptLevel": "N3",
+    "meanings": [
+      "realidade"
+    ],
+    "onyomi": [
+      "ジツ"
+    ],
+    "kunyomi": [
+      "realidade"
+    ],
+    "lessonIDs": [
+      "lesson_097"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 181
+  },
+  {
+    "id": "kanji_182",
+    "character": "現実",
+    "jlptLevel": "N3",
+    "meanings": [
+      "real"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "real"
+    ],
+    "lessonIDs": [
+      "lesson_098"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 182
+  },
+  {
+    "id": "kanji_183",
+    "character": "仮想",
+    "jlptLevel": "N3",
+    "meanings": [
+      "hipótese"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "hipótese"
+    ],
+    "lessonIDs": [
+      "lesson_098"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 183
+  },
+  {
+    "id": "kanji_184",
+    "character": "可能性",
+    "jlptLevel": "N3",
+    "meanings": [
+      "possibilidade"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "possibilidade"
+    ],
+    "lessonIDs": [
+      "lesson_099"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 184
+  },
+  {
+    "id": "kanji_185",
+    "character": "現実性",
+    "jlptLevel": "N3",
+    "meanings": [
+      "viabilidade"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "viabilidade"
+    ],
+    "lessonIDs": [
+      "lesson_099"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 185
+  },
+  {
+    "id": "kanji_186",
+    "character": "必然",
+    "jlptLevel": "N3",
+    "meanings": [
+      "necessidade"
+    ],
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "necessidade"
+    ],
+    "lessonIDs": [
+      "lesson_100"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 186
+  },
+  {
+    "id": "kanji_187",
+    "character": "偶然",
+    "jlptLevel": "N3",
+    "meanings": [
+      "acaso"
+    ],
+    "onyomi": [
+      "グウ"
+    ],
+    "kunyomi": [
+      "acaso"
+    ],
+    "lessonIDs": [
+      "lesson_100"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 187
+  },
+  {
+    "id": "kanji_188",
+    "character": "通常",
+    "jlptLevel": "N3",
+    "meanings": [
+      "geralmente"
+    ],
+    "onyomi": [
+      "ツウ"
+    ],
+    "kunyomi": [
+      "geral"
+    ],
+    "lessonIDs": [
+      "lesson_101"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 188
+  },
+  {
+    "id": "kanji_189",
+    "character": "特別",
+    "jlptLevel": "N3",
+    "meanings": [
+      "especial"
+    ],
+    "onyomi": [
+      "トク"
+    ],
+    "kunyomi": [
+      "especial"
+    ],
+    "lessonIDs": [
+      "lesson_101"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 189
+  },
+  {
+    "id": "kanji_190",
+    "character": "具体的",
+    "jlptLevel": "N3",
+    "meanings": [
+      "concreto"
+    ],
+    "onyomi": [
+      "グチ"
+    ],
+    "kunyomi": [
+      "concreto"
+    ],
+    "lessonIDs": [
+      "lesson_102"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 190
+  },
+  {
+    "id": "kanji_191",
+    "character": "抽象的",
+    "jlptLevel": "N3",
+    "meanings": [
+      "abstrato"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "abstrato"
+    ],
+    "lessonIDs": [
+      "lesson_102"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 191
+  },
+  {
+    "id": "kanji_192",
+    "character": "基本的",
+    "jlptLevel": "N3",
+    "meanings": [
+      "básico"
+    ],
+    "onyomi": [
+      "キホ"
+    ],
+    "kunyomi": [
+      "básico"
+    ],
+    "lessonIDs": [
+      "lesson_103"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 192
+  },
+  {
+    "id": "kanji_193",
+    "character": "応用",
+    "jlptLevel": "N3",
+    "meanings": [
+      "aplicação"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "aplicar"
+    ],
+    "lessonIDs": [
+      "lesson_103"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 193
+  },
+  {
+    "id": "kanji_194",
+    "character": "改善",
+    "jlptLevel": "N3",
+    "meanings": [
+      "melhoria"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "melhorar"
+    ],
+    "lessonIDs": [
+      "lesson_104"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 194
+  },
+  {
+    "id": "kanji_195",
+    "character": "改革",
+    "jlptLevel": "N3",
+    "meanings": [
+      "reforma"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "reformar"
+    ],
+    "lessonIDs": [
+      "lesson_104"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 195
+  },
+  {
+    "id": "kanji_196",
+    "character": "進展",
+    "jlptLevel": "N3",
+    "meanings": [
+      "progresso"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "progredir"
+    ],
+    "lessonIDs": [
+      "lesson_105"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 196
+  },
+  {
+    "id": "kanji_197",
+    "character": "進歩",
+    "jlptLevel": "N3",
+    "meanings": [
+      "avanço"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "avançar"
+    ],
+    "lessonIDs": [
+      "lesson_105"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 197
+  },
+  {
+    "id": "kanji_198",
+    "character": "影響",
+    "jlptLevel": "N3",
+    "meanings": [
+      "impacto"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "impactar"
+    ],
+    "lessonIDs": [
+      "lesson_106"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 198
+  },
+  {
+    "id": "kanji_199",
+    "character": "作用",
+    "jlptLevel": "N3",
+    "meanings": [
+      "função"
+    ],
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "funcionar"
+    ],
+    "lessonIDs": [
+      "lesson_106"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 199
+  },
+  {
+    "id": "kanji_200",
+    "character": "調整",
+    "jlptLevel": "N3",
+    "meanings": [
+      "ajuste"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "ajustar"
+    ],
+    "lessonIDs": [
+      "lesson_107"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 200
+  },
+  {
+    "id": "kanji_201",
+    "character": "適応",
+    "jlptLevel": "N3",
+    "meanings": [
+      "adaptação"
+    ],
+    "onyomi": [
+      "テキ"
+    ],
+    "kunyomi": [
+      "adaptar"
+    ],
+    "lessonIDs": [
+      "lesson_107"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 201
+  },
+  {
+    "id": "kanji_202",
+    "character": "解決",
+    "jlptLevel": "N3",
+    "meanings": [
+      "solução"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "resolver"
+    ],
+    "lessonIDs": [
+      "lesson_108"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 202
+  },
+  {
+    "id": "kanji_203",
+    "character": "処理",
+    "jlptLevel": "N3",
+    "meanings": [
+      "processamento"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "processar"
+    ],
+    "lessonIDs": [
+      "lesson_108"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 203
+  },
+  {
+    "id": "kanji_204",
+    "character": "完成",
+    "jlptLevel": "N3",
+    "meanings": [
+      "completar"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "completar"
+    ],
+    "lessonIDs": [
+      "lesson_109"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 204
+  },
+  {
+    "id": "kanji_205",
+    "character": "実現",
+    "jlptLevel": "N3",
+    "meanings": [
+      "realizar"
+    ],
+    "onyomi": [
+      "ジツ"
+    ],
+    "kunyomi": [
+      "realizar"
+    ],
+    "lessonIDs": [
+      "lesson_109"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 205
+  },
+  {
+    "id": "kanji_206",
+    "character": "供給",
+    "jlptLevel": "N3",
+    "meanings": [
+      "fornecimento"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "fornecer"
+    ],
+    "lessonIDs": [
+      "lesson_110"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 206
+  },
+  {
+    "id": "kanji_207",
+    "character": "需要",
+    "jlptLevel": "N3",
+    "meanings": [
+      "demanda"
+    ],
+    "onyomi": [
+      "ジュ"
+    ],
+    "kunyomi": [
+      "demandar"
+    ],
+    "lessonIDs": [
+      "lesson_110"
+    ],
+    "strokeAssetID": "",
+    "reviewRank": 207
+  }
+]

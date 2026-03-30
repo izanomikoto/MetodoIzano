@@ -1,0 +1,93 @@
+/* General */
+"app.name" = "IZANO";
+
+/* Navigation */
+"nav.start" = "スタート";
+"nav.study" = "学習";
+"nav.lessons" = "レッスン";
+"nav.flashcards" = "フラッシュカード";
+"nav.kanji" = "漢字";
+"nav.progress" = "進捗";
+"nav.focus" = "集中";
+"nav.settings" = "設定";
+
+/* Study */
+"study.dashboard.title" = "ダッシュボード";
+"study.dashboard.streak" = "連続日数";
+"study.dashboard.dueCards" = "復習カード";
+"study.dashboard.xp" = "経験値";
+"study.dashboard.level" = "レベル";
+
+/* Achievements */
+"achievement.title" = "実績";
+"achievement.earned" = "獲得済み";
+"achievement.locked" = "未獲得";
+"achievement.progress" = "進捗";
+
+"achievement.firstLesson.title" = "的第一步";
+"achievement.firstLesson.desc" = "最初のレッスンを完了";
+
+"achievement.cards10.title" = "カード収集者";
+"achievement.cards10.desc" = "10枚のカードを復習";
+"achievement.cards100.title" = "カード収集者";
+"achievement.cards100.desc" = "100枚のカードを復習";
+"achievement.cards500.title" = "カード収集者";
+"achievement.cards500.desc" = "500枚のカードを復習";
+"achievement.cards1000.title" = "マスター収集者";
+"achievement.cards1000.desc" = "1000枚のカードを復習";
+
+"achievement.streak7.title" = "スタート";
+"achievement.streak7.desc" = "7日連続学習";
+"achievement.streak30.title" = "継続";
+"achievement.streak30.desc" = "30日連続学習";
+"achievement.streak100.title" = "熱心";
+"achievement.streak100.desc" = "100日連続学習";
+"achievement.streak365.title" = "一年の王者";
+"achievement.streak365.desc" = "365日連続学習";
+
+"achievement.lessons5.title" = "学生";
+"achievement.lessons5.desc" = "5つのレッスンを完了";
+"achievement.lessons15.title" = "学者";
+"achievement.lessons15.desc" = "15つのレッスンを完了";
+"achievement.lessonsAll.title" = "コースマスター";
+"achievement.lessonsAll.desc" = "全てのレッスンを完了";
+
+"achievement.kanji50.title" = "漢字初心者";
+"achievement.kanji50.desc" = "50個の漢字を習得";
+"achievement.kanji200.title" = "漢字学習者";
+"achievement.kanji200.desc" = "200個の漢字を習得";
+"achievement.kanji500.title" = "漢字専門家";
+"achievement.kanji500.desc" = "500個の漢字を習得";
+"achievement.kanjiAll.title" = "漢字マスター";
+"achievement.kanjiAll.desc" = "全ての漢字を習得 (JLPT N5-N1)";
+
+"achievement.perfect10.title" = "完璧主義者";
+"achievement.perfect10.desc" = "10回の完璧な復習";
+"achievement.perfect50.title" = "完璧主義者";
+"achievement.perfect50.desc" = "50回の完璧な復習";
+"achievement.perfect200.title" = "完璧";
+"achievement.perfect200.desc" = "200回の完璧な復習";
+
+"achievement.xp500.title" = "ライジングスター";
+"achievement.xp500.desc" = "500XPを獲得";
+"achievement.xp2000.title" = "XPハンター";
+"achievement.xp2000.desc" = "2000XPを獲得";
+"achievement.xp10000.title" = "XP伝説";
+"achievement.xp10000.desc" = "10000XPを獲得";
+
+"achievement.block1.title" = "ブロックチャンピオン";
+"achievement.block1.desc" = "ブロック1を完了";
+"achievement.blockAll.title" = "ブロックマスター";
+"achievement.blockAll.desc" = "全6ブロックを完了";
+
+/* Settings */
+"settings.language" = "言語";
+"settings.notifications" = "通知";
+"settings.cloudSync" = "クラウド同期";
+"settings.exportProgress" = "進捗をエクスポート";
+"settings.about" = "このアプリについて";
+
+/* Languages */
+"language.portuguese" = "ポルトガル語";
+"language.japanese" = "日本語";
+"language.korean" = "韓国語";

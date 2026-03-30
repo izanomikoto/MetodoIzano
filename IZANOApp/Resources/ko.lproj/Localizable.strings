@@ -1,0 +1,93 @@
+/* General */
+"app.name" = "IZANO";
+
+/* Navigation */
+"nav.start" = "시작";
+"nav.study" = "학습";
+"nav.lessons" = "레슨";
+"nav.flashcards" = "플래시카드";
+"nav.kanji" = "한자";
+"nav.progress" = "진행";
+"nav.focus" = "집중";
+"nav.settings" = "설정";
+
+/* Study */
+"study.dashboard.title" = "대시보드";
+"study.dashboard.streak" = "연속 일수";
+"study.dashboard.dueCards" = "복습 카드";
+"study.dashboard.xp" = "경험치";
+"study.dashboard.level" = "레벨";
+
+/* Achievements */
+"achievement.title" = "업적";
+"achievement.earned" = "획득";
+"achievement.locked" = "잠김";
+"achievement.progress" = "진행률";
+
+"achievement.firstLesson.title" = "첫걸음";
+"achievement.firstLesson.desc" = "첫 레슨 완료";
+
+"achievement.cards10.title" = "카드 수집가";
+"achievement.cards10.desc" = "10장 복습";
+"achievement.cards100.title" = "카드 수집가";
+"achievement.cards100.desc" = "100장 복습";
+"achievement.cards500.title" = "카드 수집가";
+"achievement.cards500.desc" = "500장 복습";
+"achievement.cards1000.title" = "마스터 수집가";
+"achievement.cards1000.desc" = "1000장 복습";
+
+"achievement.streak7.title" = "초심자";
+"achievement.streak7.desc" = "7일 연속 학습";
+"achievement.streak30.title" = "열정적";
+"achievement.streak30.desc" = "30일 연속 학습";
+"achievement.streak100.title" = " 헌신적";
+"achievement.streak100.desc" = "100일 연속 학습";
+"achievement.streak365.title" = "일년 챔피언";
+"achievement.streak365.desc" = "365일 연속 학습";
+
+"achievement.lessons5.title" = "학생";
+"achievement.lessons5.desc" = "5개 레슨 완료";
+"achievement.lessons15.title" = "학자";
+"achievement.lessons15.desc" = "15개 레슨 완료";
+"achievement.lessonsAll.title" = "코스 마스터";
+"achievement.lessonsAll.desc" = "모든 레슨 완료";
+
+"achievement.kanji50.title" = "한자 초급";
+"achievement.kanji50.desc" = "50개 한자 마스터";
+"achievement.kanji200.title" = "한자 학습자";
+"achievement.kanji200.desc" = "200개 한자 마스터";
+"achievement.kanji500.title" = "한자 전문가";
+"achievement.kanji500.desc" = "500개 한자 마스터";
+"achievement.kanjiAll.title" = "한자 마스터";
+"achievement.kanjiAll.desc" = "모든 한자 마스터 (JLPT N5-N1)";
+
+"achievement.perfect10.title" = "완벽주의자";
+"achievement.perfect10.desc" = "10회 완벽한 복습";
+"achievement.perfect50.title" = "완벽주의자";
+"achievement.perfect50.desc" = "50회 완벽한 복습";
+"achievement.perfect200.title" = "완전무결";
+"achievement.perfect200.desc" = "200회 완벽한 복습";
+
+"achievement.xp500.title" = "라이징 스타";
+"achievement.xp500.desc" = "500 XP 획득";
+"achievement.xp2000.title" = "XP 헌터";
+"achievement.xp2000.desc" = "2000 XP 획득";
+"achievement.xp10000.title" = "XP 전설";
+"achievement.xp10000.desc" = "10000 XP 획득";
+
+"achievement.block1.title" = "블록 챔피언";
+"achievement.block1.desc" = "블록 1 완료";
+"achievement.blockAll.title" = "블록 마스터";
+"achievement.blockAll.desc" = "전체 6블록 완료";
+
+/* Settings */
+"settings.language" = "언어";
+"settings.notifications" = "알림";
+"settings.cloudSync" = "클라우드 동기화";
+"settings.exportProgress" = "진행 내보내기";
+"settings.about" = "정보";
+
+/* Languages */
+"language.portuguese" = "포르투갈어";
+"language.japanese" = "일본어";
+"language.korean" = "한국어";

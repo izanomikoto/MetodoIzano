@@ -1,0 +1,7656 @@
+[
+  {
+    "id": "vocab_001_01",
+    "lessonID": "lesson_001",
+    "surface": "はい",
+    "reading": "はい",
+    "meaningPT": "sim",
+    "tags": [
+      "resposta",
+      "básico"
+    ]
+  },
+  {
+    "id": "vocab_001_02",
+    "lessonID": "lesson_001",
+    "surface": "いいえ",
+    "reading": "いいえ",
+    "meaningPT": "não",
+    "tags": [
+      "resposta",
+      "básico"
+    ]
+  },
+  {
+    "id": "vocab_001_03",
+    "lessonID": "lesson_001",
+    "surface": "わかります",
+    "reading": "わかります",
+    "meaningPT": "entendo / compreendo",
+    "tags": [
+      "verbo",
+      "compreensão"
+    ]
+  },
+  {
+    "id": "vocab_001_04",
+    "lessonID": "lesson_001",
+    "surface": "わかりません",
+    "reading": "わかりません",
+    "meaningPT": "não entendo",
+    "tags": [
+      "verbo",
+      "compreensão"
+    ]
+  },
+  {
+    "id": "vocab_001_05",
+    "lessonID": "lesson_001",
+    "surface": "か",
+    "reading": "か",
+    "meaningPT": "marcador de pergunta",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_002_01",
+    "lessonID": "lesson_002",
+    "surface": "わたし",
+    "reading": "わたし",
+    "meaningPT": "eu",
+    "tags": [
+      "pronome"
+    ]
+  },
+  {
+    "id": "vocab_002_02",
+    "lessonID": "lesson_002",
+    "surface": "は",
+    "reading": "は",
+    "meaningPT": "partícula de tópico",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_002_03",
+    "lessonID": "lesson_002",
+    "surface": "です",
+    "reading": "です",
+    "meaningPT": "cópula polida (ser/estar)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_002_04",
+    "lessonID": "lesson_002",
+    "surface": "ブラジル",
+    "reading": "ブラジル",
+    "meaningPT": "Brasil",
+    "tags": [
+      "país"
+    ]
+  },
+  {
+    "id": "vocab_002_05",
+    "lessonID": "lesson_002",
+    "surface": "じん",
+    "reading": "じん",
+    "meaningPT": "pessoa de... (nacionalidade)",
+    "tags": [
+      "sufixo"
+    ]
+  },
+  {
+    "id": "vocab_003_01",
+    "lessonID": "lesson_003",
+    "surface": "これ",
+    "reading": "これ",
+    "meaningPT": "isto (perto de mim)",
+    "tags": [
+      "demonstrativo"
+    ]
+  },
+  {
+    "id": "vocab_003_02",
+    "lessonID": "lesson_003",
+    "surface": "それ",
+    "reading": "それ",
+    "meaningPT": "isso (perto de você)",
+    "tags": [
+      "demonstrativo"
+    ]
+  },
+  {
+    "id": "vocab_003_03",
+    "lessonID": "lesson_003",
+    "surface": "あれ",
+    "reading": "あれ",
+    "meaningPT": "aquilo (distante)",
+    "tags": [
+      "demonstrativo"
+    ]
+  },
+  {
+    "id": "vocab_003_04",
+    "lessonID": "lesson_003",
+    "surface": "ほん",
+    "reading": "ほん",
+    "meaningPT": "livro",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_003_05",
+    "lessonID": "lesson_003",
+    "surface": "ノート",
+    "reading": "ノート",
+    "meaningPT": "caderno",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_003_06",
+    "lessonID": "lesson_003",
+    "surface": "かばん",
+    "reading": "かばん",
+    "meaningPT": "bolsa / mochila",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_006_01",
+    "lessonID": "lesson_006",
+    "surface": "だれ",
+    "reading": "だれ",
+    "meaningPT": "quem",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_006_02",
+    "lessonID": "lesson_006",
+    "surface": "おとこ",
+    "reading": "おとこ",
+    "meaningPT": "homem / masculino",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_006_03",
+    "lessonID": "lesson_006",
+    "surface": "おんな",
+    "reading": "おんな",
+    "meaningPT": "mulher / feminino",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_007_01",
+    "lessonID": "lesson_007",
+    "surface": "の",
+    "reading": "の",
+    "meaningPT": "de / pertencente a",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_007_02",
+    "lessonID": "lesson_007",
+    "surface": "あなた",
+    "reading": "あなた",
+    "meaningPT": "você",
+    "tags": [
+      "pronome"
+    ]
+  },
+  {
+    "id": "vocab_008_01",
+    "lessonID": "lesson_008",
+    "surface": "ここ",
+    "reading": "ここ",
+    "meaningPT": "aqui",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_008_02",
+    "lessonID": "lesson_008",
+    "surface": "そこ",
+    "reading": "そこ",
+    "meaningPT": "aí",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_008_03",
+    "lessonID": "lesson_008",
+    "surface": "あそこ",
+    "reading": "あそこ",
+    "meaningPT": "lá",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_009_01",
+    "lessonID": "lesson_009",
+    "surface": "ひとつ",
+    "reading": "ひとつ",
+    "meaningPT": "um (contador)",
+    "tags": [
+      "número"
+    ]
+  },
+  {
+    "id": "vocab_009_02",
+    "lessonID": "lesson_009",
+    "surface": "ふたつ",
+    "reading": "ふたつ",
+    "meaningPT": "dois (contador)",
+    "tags": [
+      "número"
+    ]
+  },
+  {
+    "id": "vocab_010_01",
+    "lessonID": "lesson_010",
+    "surface": "きょう",
+    "reading": "きょう",
+    "meaningPT": "hoje",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_010_02",
+    "lessonID": "lesson_010",
+    "surface": "あした",
+    "reading": "あした",
+    "meaningPT": "amanhã",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_010_03",
+    "lessonID": "lesson_010",
+    "surface": "きのう",
+    "reading": "きのう",
+    "meaningPT": "ontem",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_010_04",
+    "lessonID": "lesson_010",
+    "surface": "いま",
+    "reading": "いま",
+    "meaningPT": "agora",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_011_01",
+    "lessonID": "lesson_011",
+    "surface": "たべる",
+    "reading": "たべる",
+    "meaningPT": "comer",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_011_02",
+    "lessonID": "lesson_011",
+    "surface": "いく",
+    "reading": "いく",
+    "meaningPT": "ir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_011_03",
+    "lessonID": "lesson_011",
+    "surface": "みる",
+    "reading": "みる",
+    "meaningPT": "ver / olhar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_011_04",
+    "lessonID": "lesson_011",
+    "surface": "する",
+    "reading": "する",
+    "meaningPT": "fazer",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_013_01",
+    "lessonID": "lesson_013",
+    "surface": "コーヒー",
+    "reading": "コーヒー",
+    "meaningPT": "café",
+    "tags": [
+      "empréstimo"
+    ]
+  },
+  {
+    "id": "vocab_013_02",
+    "lessonID": "lesson_013",
+    "surface": "パン",
+    "reading": "パン",
+    "meaningPT": "pão",
+    "tags": [
+      "empréstimo"
+    ]
+  },
+  {
+    "id": "vocab_013_03",
+    "lessonID": "lesson_013",
+    "surface": "テレビ",
+    "reading": "テレビ",
+    "meaningPT": "televisão",
+    "tags": [
+      "empréstimo"
+    ]
+  },
+  {
+    "id": "vocab_016_01",
+    "lessonID": "lesson_016",
+    "surface": "がいこう",
+    "reading": "がいこう",
+    "meaningPT": "mau / desconfortável",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_016_02",
+    "lessonID": "lesson_016",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "vir (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_016_03",
+    "lessonID": "lesson_016",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "vestir (roupa)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_016_04",
+    "lessonID": "lesson_016",
+    "surface": "たいへんな",
+    "reading": "たいへんな",
+    "meaningPT": "difícil / penoso",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_017_01",
+    "lessonID": "lesson_017",
+    "surface": "かぞく",
+    "reading": "かぞく",
+    "meaningPT": "família",
+    "tags": [
+      "família"
+    ]
+  },
+  {
+    "id": "vocab_017_02",
+    "lessonID": "lesson_017",
+    "surface": "おとうさん",
+    "reading": "おとうさん",
+    "meaningPT": "pai (forma polida)",
+    "tags": [
+      "família"
+    ]
+  },
+  {
+    "id": "vocab_017_03",
+    "lessonID": "lesson_017",
+    "surface": "おかあさん",
+    "reading": "おかあさん",
+    "meaningPT": "mãe (forma polida)",
+    "tags": [
+      "família"
+    ]
+  },
+  {
+    "id": "vocab_017_04",
+    "lessonID": "lesson_017",
+    "surface": "きょうだい",
+    "reading": "きょうだい",
+    "meaningPT": "irmãos",
+    "tags": [
+      "família"
+    ]
+  },
+  {
+    "id": "vocab_018_01",
+    "lessonID": "lesson_018",
+    "surface": "がっこう",
+    "reading": "がっこう",
+    "meaningPT": "escola",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_018_02",
+    "lessonID": "lesson_018",
+    "surface": "かいしゃ",
+    "reading": "かいしゃ",
+    "meaningPT": "empresa",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_018_03",
+    "lessonID": "lesson_018",
+    "surface": "ぎんこう",
+    "reading": "ぎんこう",
+    "meaningPT": "banco",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_018_04",
+    "lessonID": "lesson_018",
+    "surface": "びょういん",
+    "reading": "びょういん",
+    "meaningPT": "hospital",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_019_01",
+    "lessonID": "lesson_019",
+    "surface": "ほん",
+    "reading": "ほん",
+    "meaningPT": "livro",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_019_02",
+    "lessonID": "lesson_019",
+    "surface": "かさ",
+    "reading": "かさ",
+    "meaningPT": "guarda-chuva",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_019_03",
+    "lessonID": "lesson_019",
+    "surface": "かわ",
+    "reading": "かわ",
+    "meaningPT": "rio",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_019_04",
+    "lessonID": "lesson_019",
+    "surface": "やま",
+    "reading": "やま",
+    "meaningPT": "montanha",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_020_01",
+    "lessonID": "lesson_020",
+    "surface": "たべる",
+    "reading": "たべる",
+    "meaningPT": "comer",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_020_02",
+    "lessonID": "lesson_020",
+    "surface": "のむ",
+    "reading": "のむ",
+    "meaningPT": "beber",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_020_03",
+    "lessonID": "lesson_020",
+    "surface": "みる",
+    "reading": "みる",
+    "meaningPT": "ver",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_020_04",
+    "lessonID": "lesson_020",
+    "surface": "きく",
+    "reading": "きく",
+    "meaningPT": "ouvir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_021_01",
+    "lessonID": "lesson_021",
+    "surface": "じかん",
+    "reading": "じかん",
+    "meaningPT": "tempo (horário)",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_021_02",
+    "lessonID": "lesson_021",
+    "surface": "ねん",
+    "reading": "ねん",
+    "meaningPT": "ano",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_021_03",
+    "lessonID": "lesson_021",
+    "surface": "つき",
+    "reading": "つき",
+    "meaningPT": "lua / mês",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_021_04",
+    "lessonID": "lesson_021",
+    "surface": "にちようび",
+    "reading": "にちようび",
+    "meaningPT": "domingo",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_022_01",
+    "lessonID": "lesson_022",
+    "surface": "はい",
+    "reading": "はい",
+    "meaningPT": "sim",
+    "tags": [
+      "resposta"
+    ]
+  },
+  {
+    "id": "vocab_022_02",
+    "lessonID": "lesson_022",
+    "surface": "いいえ",
+    "reading": "いいえ",
+    "meaningPT": "não",
+    "tags": [
+      "resposta"
+    ]
+  },
+  {
+    "id": "vocab_022_03",
+    "lessonID": "lesson_022",
+    "surface": "すみません",
+    "reading": "すみません",
+    "meaningPT": "desculpe",
+    "tags": [
+      "cortesia"
+    ]
+  },
+  {
+    "id": "vocab_022_04",
+    "lessonID": "lesson_022",
+    "surface": "ありがとうございます",
+    "reading": "ありがとうございます",
+    "meaningPT": "obrigado",
+    "tags": [
+      "cortesia"
+    ]
+  },
+  {
+    "id": "vocab_023_01",
+    "lessonID": "lesson_023",
+    "surface": "ひだり",
+    "reading": "ひだり",
+    "meaningPT": "esquerda",
+    "tags": [
+      "direção"
+    ]
+  },
+  {
+    "id": "vocab_023_02",
+    "lessonID": "lesson_023",
+    "surface": "みぎ",
+    "reading": "みぎ",
+    "meaningPT": "direita",
+    "tags": [
+      "direção"
+    ]
+  },
+  {
+    "id": "vocab_023_03",
+    "lessonID": "lesson_023",
+    "surface": "まえ",
+    "reading": "まえ",
+    "meaningPT": "frente",
+    "tags": [
+      "direção"
+    ]
+  },
+  {
+    "id": "vocab_023_04",
+    "lessonID": "lesson_023",
+    "surface": "うしろ",
+    "reading": "うしろ",
+    "meaningPT": "atrás",
+    "tags": [
+      "direção"
+    ]
+  },
+  {
+    "id": "vocab_024_01",
+    "lessonID": "lesson_024",
+    "surface": "えき",
+    "reading": "えき",
+    "meaningPT": "estação",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_024_02",
+    "lessonID": "lesson_024",
+    "surface": "みせ",
+    "reading": "みせ",
+    "meaningPT": "loja",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_024_03",
+    "lessonID": "lesson_024",
+    "surface": "いえ",
+    "reading": "いえ",
+    "meaningPT": "casa",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_024_04",
+    "lessonID": "lesson_024",
+    "surface": "へや",
+    "reading": "へや",
+    "meaningPT": "cômodo",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_025_01",
+    "lessonID": "lesson_025",
+    "surface": "まいにち",
+    "reading": "まいにち",
+    "meaningPT": "todos os dias",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_025_02",
+    "lessonID": "lesson_025",
+    "surface": "あさ",
+    "reading": "あさ",
+    "meaningPT": "manhã",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_025_03",
+    "lessonID": "lesson_025",
+    "surface": "よる",
+    "reading": "よる",
+    "meaningPT": "noite",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_025_04",
+    "lessonID": "lesson_025",
+    "surface": "ふゆ",
+    "reading": "ふゆ",
+    "meaningPT": "inverno",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_026_01",
+    "lessonID": "lesson_026",
+    "surface": "なに",
+    "reading": "なに",
+    "meaningPT": "o quê",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_026_02",
+    "lessonID": "lesson_026",
+    "surface": "どこ",
+    "reading": "どこ",
+    "meaningPT": "onde",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_026_03",
+    "lessonID": "lesson_026",
+    "surface": "いつ",
+    "reading": "いつ",
+    "meaningPT": "quando",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_026_04",
+    "lessonID": "lesson_026",
+    "surface": "なぜ",
+    "reading": "なぜ",
+    "meaningPT": "por quê",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_027_01",
+    "lessonID": "lesson_027",
+    "surface": "すき",
+    "reading": "すき",
+    "meaningPT": "gostar de",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_027_02",
+    "lessonID": "lesson_027",
+    "surface": "きらい",
+    "reading": "きらい",
+    "meaningPT": "não gostar",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_027_03",
+    "lessonID": "lesson_027",
+    "surface": "おもしろい",
+    "reading": "おもしろい",
+    "meaningPT": "interessante",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_027_04",
+    "lessonID": "lesson_027",
+    "surface": "たかい",
+    "reading": "たかい",
+    "meaningPT": "caro / alto",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_028_01",
+    "lessonID": "lesson_028",
+    "surface": "ください",
+    "reading": "ください",
+    "meaningPT": "por favor (pedido)",
+    "tags": [
+      "cortesia"
+    ]
+  },
+  {
+    "id": "vocab_028_02",
+    "lessonID": "lesson_028",
+    "surface": "お願いします",
+    "reading": "おねがいします",
+    "meaningPT": "por favor (formal)",
+    "tags": [
+      "cortesia"
+    ]
+  },
+  {
+    "id": "vocab_028_03",
+    "lessonID": "lesson_028",
+    "surface": "ください",
+    "reading": "ください",
+    "meaningPT": "me dê",
+    "tags": [
+      "cortesia"
+    ]
+  },
+  {
+    "id": "vocab_028_04",
+    "lessonID": "lesson_028",
+    "surface": "みましょう",
+    "reading": "みましょう",
+    "meaningPT": "vamos ver",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_029_01",
+    "lessonID": "lesson_029",
+    "surface": "ほん",
+    "reading": "ほん",
+    "meaningPT": "livro",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_029_02",
+    "lessonID": "lesson_029",
+    "surface": "ざっし",
+    "reading": "ざっし",
+    "meaningPT": "revista",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_029_03",
+    "lessonID": "lesson_029",
+    "surface": "しんぶん",
+    "reading": "しんぶん",
+    "meaningPT": "jornal",
+    "tags": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "vocab_029_04",
+    "lessonID": "lesson_029",
+    "surface": "かんじ",
+    "reading": "かんじ",
+    "meaningPT": "kanji / caráter chinês",
+    "tags": [
+      "escrita"
+    ]
+  },
+  {
+    "id": "vocab_030_01",
+    "lessonID": "lesson_030",
+    "surface": "ならいます",
+    "reading": "ならいます",
+    "meaningPT": "aprender",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_030_02",
+    "lessonID": "lesson_030",
+    "surface": "ならいます",
+    "reading": "ならいます",
+    "meaningPT": "estudar / aprender",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_030_03",
+    "lessonID": "lesson_030",
+    "surface": "べんきょうします",
+    "reading": "べんきょうします",
+    "meaningPT": "estudar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_030_04",
+    "lessonID": "lesson_030",
+    "surface": "おぼえます",
+    "reading": "おぼえます",
+    "meaningPT": "lembrar / memorizar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_031_01",
+    "lessonID": "lesson_031",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "vir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_031_02",
+    "lessonID": "lesson_031",
+    "surface": "かえります",
+    "reading": "かえります",
+    "meaningPT": "voltar para casa",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_031_03",
+    "lessonID": "lesson_031",
+    "surface": "がいこく",
+    "reading": "がいこく",
+    "meaningPT": "estrangeiro / exterior",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_031_04",
+    "lessonID": "lesson_031",
+    "surface": "とり",
+    "reading": "とり",
+    "meaningPT": "pássaro",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_032_01",
+    "lessonID": "lesson_032",
+    "surface": "たべもの",
+    "reading": "たべもの",
+    "meaningPT": "comida",
+    "tags": [
+      "comida"
+    ]
+  },
+  {
+    "id": "vocab_032_02",
+    "lessonID": "lesson_032",
+    "surface": "のみもの",
+    "reading": "のみもの",
+    "meaningPT": "bebida",
+    "tags": [
+      "comida"
+    ]
+  },
+  {
+    "id": "vocab_032_03",
+    "lessonID": "lesson_032",
+    "surface": "ごはん",
+    "reading": "ごはん",
+    "meaningPT": "arroz / refeição",
+    "tags": [
+      "comida"
+    ]
+  },
+  {
+    "id": "vocab_032_04",
+    "lessonID": "lesson_032",
+    "surface": "みず",
+    "reading": "みず",
+    "meaningPT": "água",
+    "tags": [
+      "comida"
+    ]
+  },
+  {
+    "id": "vocab_033_01",
+    "lessonID": "lesson_033",
+    "surface": "はしります",
+    "reading": "はしります",
+    "meaningPT": "correr",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_033_02",
+    "lessonID": "lesson_033",
+    "surface": "あるきます",
+    "reading": "あるきます",
+    "meaningPT": "caminhar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_033_03",
+    "lessonID": "lesson_033",
+    "surface": "とびます",
+    "reading": "とびます",
+    "meaningPT": "pular / voar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_033_04",
+    "lessonID": "lesson_033",
+    "surface": "すわります",
+    "reading": "すわります",
+    "meaningPT": "sentar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_034_01",
+    "lessonID": "lesson_034",
+    "surface": "おおきい",
+    "reading": "おおきい",
+    "meaningPT": "grande",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_034_02",
+    "lessonID": "lesson_034",
+    "surface": "ちいさい",
+    "reading": "ちいさい",
+    "meaningPT": "pequeno",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_034_03",
+    "lessonID": "lesson_034",
+    "surface": "きれいな",
+    "reading": "きれいな",
+    "meaningPT": "bonito / limpo",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_034_04",
+    "lessonID": "lesson_034",
+    "surface": "しゅんзе",
+    "reading": "しゅんзе",
+    "meaningPT": "bonito / elegante",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_035_01",
+    "lessonID": "lesson_035",
+    "surface": "しろい",
+    "reading": "しろい",
+    "meaningPT": "branco",
+    "tags": [
+      "cor"
+    ]
+  },
+  {
+    "id": "vocab_035_02",
+    "lessonID": "lesson_035",
+    "surface": "くろい",
+    "reading": "くろい",
+    "meaningPT": "preto",
+    "tags": [
+      "cor"
+    ]
+  },
+  {
+    "id": "vocab_035_03",
+    "lessonID": "lesson_035",
+    "surface": "あかい",
+    "reading": "あかい",
+    "meaningPT": "vermelho",
+    "tags": [
+      "cor"
+    ]
+  },
+  {
+    "id": "vocab_035_04",
+    "lessonID": "lesson_035",
+    "surface": "あおい",
+    "reading": "あおい",
+    "meaningPT": "azul",
+    "tags": [
+      "cor"
+    ]
+  },
+  {
+    "id": "vocab_036_01",
+    "lessonID": "lesson_036",
+    "surface": "たいへんな",
+    "reading": "たいへんな",
+    "meaningPT": "difícil",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_036_02",
+    "lessonID": "lesson_036",
+    "surface": "かなしい",
+    "reading": "かなしい",
+    "meaningPT": "triste",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_036_03",
+    "lessonID": "lesson_036",
+    "surface": "おもしろい",
+    "reading": "おもしろい",
+    "meaningPT": "divertido",
+    "tags": [
+      "sentimento"
+    ]
+  },
+  {
+    "id": "vocab_036_04",
+    "lessonID": "lesson_036",
+    "surface": "つながり",
+    "reading": "つながり",
+    "meaningPT": "conexão / vínculo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_037_01",
+    "lessonID": "lesson_037",
+    "surface": "がくせい",
+    "reading": "がくせい",
+    "meaningPT": "estudante",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_037_02",
+    "lessonID": "lesson_037",
+    "surface": "せんせい",
+    "reading": "せんせい",
+    "meaningPT": "professor",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_037_03",
+    "lessonID": "lesson_037",
+    "surface": "ともだち",
+    "reading": "ともだち",
+    "meaningPT": "amigo",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_037_04",
+    "lessonID": "lesson_037",
+    "surface": "ひと",
+    "reading": "ひと",
+    "meaningPT": "pessoa",
+    "tags": [
+      "pessoa"
+    ]
+  },
+  {
+    "id": "vocab_038_01",
+    "lessonID": "lesson_038",
+    "surface": "みます",
+    "reading": "みます",
+    "meaningPT": "ver (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_038_02",
+    "lessonID": "lesson_038",
+    "surface": "ききます",
+    "reading": "ききます",
+    "meaningPT": "ouvir / perguntar (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_038_03",
+    "lessonID": "lesson_038",
+    "surface": "かきます",
+    "reading": "かきます",
+    "meaningPT": "escrever",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_038_04",
+    "lessonID": "lesson_038",
+    "surface": "よみます",
+    "reading": "よみます",
+    "meaningPT": "ler (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_039_01",
+    "lessonID": "lesson_039",
+    "surface": "はなします",
+    "reading": "はなします",
+    "meaningPT": "falar / conversar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_039_02",
+    "lessonID": "lesson_039",
+    "surface": "みせします",
+    "reading": "みせします",
+    "meaningPT": "mostrar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_039_03",
+    "lessonID": "lesson_039",
+    "surface": "あんないします",
+    "reading": "あんないします",
+    "meaningPT": "guiar / orientar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_039_04",
+    "lessonID": "lesson_039",
+    "surface": "そうこします",
+    "reading": "そうこします",
+    "meaningPT": "operar / trabalhar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_040_01",
+    "lessonID": "lesson_040",
+    "surface": "えいご",
+    "reading": "えいご",
+    "meaningPT": "inglês",
+    "tags": [
+      "idioma"
+    ]
+  },
+  {
+    "id": "vocab_040_02",
+    "lessonID": "lesson_040",
+    "surface": "にほんご",
+    "reading": "にほんご",
+    "meaningPT": "japonês",
+    "tags": [
+      "idioma"
+    ]
+  },
+  {
+    "id": "vocab_040_03",
+    "lessonID": "lesson_040",
+    "surface": " 中文",
+    "reading": " 中文",
+    "meaningPT": "chinês",
+    "tags": [
+      "idioma"
+    ]
+  },
+  {
+    "id": "vocab_040_04",
+    "lessonID": "lesson_040",
+    "surface": "はつおん",
+    "reading": "はつおん",
+    "meaningPT": "pronúncia",
+    "tags": [
+      "idioma"
+    ]
+  },
+  {
+    "id": "vocab_041_01",
+    "lessonID": "lesson_041",
+    "surface": "へや",
+    "reading": "へや",
+    "meaningPT": "cômodo",
+    "tags": [
+      "lugar"
+    ]
+  },
+  {
+    "id": "vocab_041_02",
+    "lessonID": "lesson_041",
+    "surface": "いくら",
+    "reading": "いくら",
+    "meaningPT": "quanto (preço)",
+    "tags": [
+      "pergunta"
+    ]
+  },
+  {
+    "id": "vocab_041_03",
+    "lessonID": "lesson_041",
+    "surface": "おかね",
+    "reading": "おかね",
+    "meaningPT": "dinheiro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_041_04",
+    "lessonID": "lesson_041",
+    "surface": "やすい",
+    "reading": "やすい",
+    "meaningPT": "barato",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_042_01",
+    "lessonID": "lesson_042",
+    "surface": "きめて",
+    "reading": "きめて",
+    "meaningPT": "decidir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_042_02",
+    "lessonID": "lesson_042",
+    "surface": "かかります",
+    "reading": "かかります",
+    "meaningPT": "levar tempo / custar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_042_03",
+    "lessonID": "lesson_042",
+    "surface": "かかります",
+    "reading": "かかります",
+    "meaningPT": "ficar doente",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_042_04",
+    "lessonID": "lesson_042",
+    "surface": "なおします",
+    "reading": "なおします",
+    "meaningPT": "consertar / corrigir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_043_01",
+    "lessonID": "lesson_043",
+    "surface": "うたいます",
+    "reading": "うたいます",
+    "meaningPT": "cantar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_043_02",
+    "lessonID": "lesson_043",
+    "surface": "おどります",
+    "reading": "おどります",
+    "meaningPT": "dançar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_043_03",
+    "lessonID": "lesson_043",
+    "surface": "あそびます",
+    "reading": "あそびます",
+    "meaningPT": "brincar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_043_04",
+    "lessonID": "lesson_043",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "vestir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_044_01",
+    "lessonID": "lesson_044",
+    "surface": "あげます",
+    "reading": "あげます",
+    "meaningPT": "dar (para cima)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_044_02",
+    "lessonID": "lesson_044",
+    "surface": "もらいます",
+    "reading": "もらいます",
+    "meaningPT": "receber",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_044_03",
+    "lessonID": "lesson_044",
+    "surface": "かします",
+    "reading": "かします",
+    "meaningPT": "emprestar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_044_04",
+    "lessonID": "lesson_044",
+    "surface": "かります",
+    "reading": "かります",
+    "meaningPT": "emprestado (pegar)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_045_01",
+    "lessonID": "lesson_045",
+    "surface": "うた",
+    "reading": "うた",
+    "meaningPT": "canção",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_045_02",
+    "lessonID": "lesson_045",
+    "surface": "おんがく",
+    "reading": "おんがく",
+    "meaningPT": "música",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_045_03",
+    "lessonID": "lesson_045",
+    "surface": "えいが",
+    "reading": "えいが",
+    "meaningPT": "filme",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_045_04",
+    "lessonID": "lesson_045",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "chegar / vir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_046_01",
+    "lessonID": "lesson_046",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "vestir (roupa)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_046_02",
+    "lessonID": "lesson_046",
+    "surface": "ぬぎます",
+    "reading": "ぬぎます",
+    "meaningPT": "tirar (roupa)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_046_03",
+    "lessonID": "lesson_046",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "calçar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_046_04",
+    "lessonID": "lesson_046",
+    "surface": "はきます",
+    "reading": "はきます",
+    "meaningPT": "calçar (calças/sapatos)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_047_01",
+    "lessonID": "lesson_047",
+    "surface": "きました",
+    "reading": "きました",
+    "meaningPT": "veio (passado)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_047_02",
+    "lessonID": "lesson_047",
+    "surface": "たべました",
+    "reading": "たべました",
+    "meaningPT": "comeu",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_047_03",
+    "lessonID": "lesson_047",
+    "surface": "のみました",
+    "reading": "のみました",
+    "meaningPT": "bebeu",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_047_04",
+    "lessonID": "lesson_047",
+    "surface": "きました",
+    "reading": "きました",
+    "meaningPT": "vestiu",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_048_01",
+    "lessonID": "lesson_048",
+    "surface": "あした",
+    "reading": "あした",
+    "meaningPT": "amanhã",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_048_02",
+    "lessonID": "lesson_048",
+    "surface": "あさって",
+    "reading": "あさって",
+    "meaningPT": "depois de amanhã",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_048_03",
+    "lessonID": "lesson_048",
+    "surface": "きのう",
+    "reading": "きのう",
+    "meaningPT": "ontem",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_048_04",
+    "lessonID": "lesson_048",
+    "surface": "おととい",
+    "reading": "おととい",
+    "meaningPT": "anteontem",
+    "tags": [
+      "tempo"
+    ]
+  },
+  {
+    "id": "vocab_049_01",
+    "lessonID": "lesson_049",
+    "surface": "やま",
+    "reading": "やま",
+    "meaningPT": "montanha",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_049_02",
+    "lessonID": "lesson_049",
+    "surface": "うみ",
+    "reading": "うみ",
+    "meaningPT": "mar",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_049_03",
+    "lessonID": "lesson_049",
+    "surface": "かわ",
+    "reading": "かわ",
+    "meaningPT": "rio",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_049_04",
+    "lessonID": "lesson_049",
+    "surface": "はな",
+    "reading": "はな",
+    "meaningPT": "flor",
+    "tags": [
+      "natureza"
+    ]
+  },
+  {
+    "id": "vocab_050_01",
+    "lessonID": "lesson_050",
+    "surface": "きます",
+    "reading": "きます",
+    "meaningPT": "venir (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_050_02",
+    "lessonID": "lesson_050",
+    "surface": "いきます",
+    "reading": "いきます",
+    "meaningPT": "ir (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_050_03",
+    "lessonID": "lesson_050",
+    "surface": "かえります",
+    "reading": "かえります",
+    "meaningPT": "voltar (polido)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_050_04",
+    "lessonID": "lesson_050",
+    "surface": "あそびます",
+    "reading": "あそびます",
+    "meaningPT": "brincar / visitar (polito)",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_051_01",
+    "lessonID": "lesson_051",
+    "surface": "できます",
+    "reading": "できます",
+    "meaningPT": "poder fazer / conseguir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_052_02",
+    "lessonID": "lesson_051",
+    "surface": "ききたいです",
+    "reading": "ききたいです",
+    "meaningPT": "quero saber / quero ouvir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_053_03",
+    "lessonID": "lesson_051",
+    "surface": "看一看",
+    "reading": "看一看",
+    "meaningPT": "dar uma olhada",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_054_04",
+    "lessonID": "lesson_051",
+    "surface": "说说",
+    "reading": "说说",
+    "meaningPT": "falar / mencionar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_055_05",
+    "lessonID": "lesson_052",
+    "surface": "因為",
+    "reading": "因為",
+    "meaningPT": "porque",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_056_06",
+    "lessonID": "lesson_052",
+    "surface": "улицы",
+    "reading": "улицы",
+    "meaningPT": "rua",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_057_07",
+    "lessonID": "lesson_052",
+    "surface": "びょうき",
+    "reading": "びょうき",
+    "meaningPT": "doença",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_058_08",
+    "lessonID": "lesson_052",
+    "surface": "びょういん",
+    "reading": "びょういん",
+    "meaningPT": "hospital",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_059_09",
+    "lessonID": "lesson_053",
+    "surface": "がいこく",
+    "reading": "がいこく",
+    "meaningPT": "estrangeiro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_060_10",
+    "lessonID": "lesson_053",
+    "surface": "がいこくじん",
+    "reading": "がいこくじん",
+    "meaningPT": "estrangeiro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_061_11",
+    "lessonID": "lesson_053",
+    "surface": "つうがく",
+    "reading": "つうがく",
+    "meaningPT": "transporte",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_062_12",
+    "lessonID": "lesson_053",
+    "surface": "つぎ",
+    "reading": "つぎ",
+    "meaningPT": "próximo/seguinte",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_063_13",
+    "lessonID": "lesson_054",
+    "surface": "つぎの",
+    "reading": "つぎの",
+    "meaningPT": "o próximo",
+    "tags": [
+      "adjunto"
+    ]
+  },
+  {
+    "id": "vocab_064_14",
+    "lessonID": "lesson_054",
+    "surface": "すでに",
+    "reading": "すでに",
+    "meaningPT": "já",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_065_15",
+    "lessonID": "lesson_054",
+    "surface": "すぐ",
+    "reading": "すぐ",
+    "meaningPT": "imediatamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_066_16",
+    "lessonID": "lesson_054",
+    "surface": "まえに",
+    "reading": "まえに",
+    "meaningPT": "antes de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_067_17",
+    "lessonID": "lesson_055",
+    "surface": "あとで",
+    "reading": "あとで",
+    "meaningPT": "depois de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_068_18",
+    "lessonID": "lesson_055",
+    "surface": "しばらく",
+    "reading": "しばらく",
+    "meaningPT": "por enquanto",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_069_19",
+    "lessonID": "lesson_055",
+    "surface": "おそらく",
+    "reading": "おそらく",
+    "meaningPT": "provavelmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_070_20",
+    "lessonID": "lesson_055",
+    "surface": "しかし",
+    "reading": "しかし",
+    "meaningPT": "mas",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_071_21",
+    "lessonID": "lesson_056",
+    "surface": "でも",
+    "reading": "でも",
+    "meaningPT": "mas",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_072_22",
+    "lessonID": "lesson_056",
+    "surface": "それが",
+    "reading": "それが",
+    "meaningPT": "mas / contudo",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_073_23",
+    "lessonID": "lesson_056",
+    "surface": "なお",
+    "reading": "なお",
+    "meaningPT": "além disso",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_074_24",
+    "lessonID": "lesson_056",
+    "surface": "したがって",
+    "reading": "したがって",
+    "meaningPT": "portanto",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_075_25",
+    "lessonID": "lesson_057",
+    "surface": "しかし",
+    "reading": "しかし",
+    "meaningPT": "contudo",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_076_26",
+    "lessonID": "lesson_057",
+    "surface": "あたり",
+    "reading": "あたり",
+    "meaningPT": "em torno de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_077_27",
+    "lessonID": "lesson_057",
+    "surface": "どおり",
+    "reading": "どおり",
+    "meaningPT": "conforme",
+    "tags": [
+      "sufixo"
+    ]
+  },
+  {
+    "id": "vocab_078_28",
+    "lessonID": "lesson_057",
+    "surface": "istant",
+    "reading": "istant",
+    "meaningPT": "embora",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_079_29",
+    "lessonID": "lesson_058",
+    "surface": "ように",
+    "reading": "ように",
+    "meaningPT": "para que / de modo que",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_080_30",
+    "lessonID": "lesson_058",
+    "surface": "ために",
+    "reading": "ために",
+    "meaningPT": "para / por causa de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_081_31",
+    "lessonID": "lesson_058",
+    "surface": " 关于",
+    "reading": " 关于",
+    "meaningPT": "sobre / a respeito de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_082_32",
+    "lessonID": "lesson_058",
+    "surface": "に関して",
+    "reading": "に関して",
+    "meaningPT": "a respeito de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_083_33",
+    "lessonID": "lesson_059",
+    "surface": "に反して",
+    "reading": "に反して",
+    "meaningPT": "ao contrário de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_084_34",
+    "lessonID": "lesson_059",
+    "surface": "にわたって",
+    "reading": "にわたって",
+    "meaningPT": "através de / durante",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_085_35",
+    "lessonID": "lesson_059",
+    "surface": "pital",
+    "reading": "pital",
+    "meaningPT": "importante",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_086_36",
+    "lessonID": "lesson_059",
+    "surface": "不安全",
+    "reading": "不安全",
+    "meaningPT": "inseguro",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_087_37",
+    "lessonID": "lesson_060",
+    "surface": "可能",
+    "reading": "可能",
+    "meaningPT": "possível",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_088_38",
+    "lessonID": "lesson_060",
+    "surface": "必要",
+    "reading": "必要",
+    "meaningPT": "necessário",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_089_39",
+    "lessonID": "lesson_060",
+    "surface": "問題",
+    "reading": "問題",
+    "meaningPT": "problema",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_090_40",
+    "lessonID": "lesson_060",
+    "surface": "方法",
+    "reading": "方法",
+    "meaningPT": "método/maneiro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_091_41",
+    "lessonID": "lesson_061",
+    "surface": "場合",
+    "reading": "場合",
+    "meaningPT": "caso/situação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_092_42",
+    "lessonID": "lesson_061",
+    "surface": "関係",
+    "reading": "関係",
+    "meaningPT": "relação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_093_43",
+    "lessonID": "lesson_061",
+    "surface": "説明",
+    "reading": "説明",
+    "meaningPT": "explicação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_094_44",
+    "lessonID": "lesson_061",
+    "surface": "興味",
+    "reading": "興味",
+    "meaningPT": "interesse",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_095_45",
+    "lessonID": "lesson_062",
+    "surface": "経験",
+    "reading": "経験",
+    "meaningPT": "experiência",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_096_46",
+    "lessonID": "lesson_062",
+    "surface": "準備",
+    "reading": "準備",
+    "meaningPT": "preparação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_097_47",
+    "lessonID": "lesson_062",
+    "surface": "習慣",
+    "reading": "習慣",
+    "meaningPT": "costume",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_098_48",
+    "lessonID": "lesson_062",
+    "surface": "差別",
+    "reading": "差別",
+    "meaningPT": "diferença",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_099_49",
+    "lessonID": "lesson_063",
+    "surface": "意味",
+    "reading": "意味",
+    "meaningPT": "significado",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_100_50",
+    "lessonID": "lesson_063",
+    "surface": "練習",
+    "reading": "練習",
+    "meaningPT": "prática/exercício",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_101_51",
+    "lessonID": "lesson_063",
+    "surface": "努力",
+    "reading": "努力",
+    "meaningPT": "esforço",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_102_52",
+    "lessonID": "lesson_063",
+    "surface": "成功",
+    "reading": "成功",
+    "meaningPT": "sucesso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_103_53",
+    "lessonID": "lesson_064",
+    "surface": "失敗",
+    "reading": "失敗",
+    "meaningPT": "fracasso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_104_54",
+    "lessonID": "lesson_064",
+    "surface": "調査",
+    "reading": "調査",
+    "meaningPT": "investigação/pesquisa",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_105_55",
+    "lessonID": "lesson_064",
+    "surface": "報告",
+    "reading": "報告",
+    "meaningPT": "relatório",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_106_56",
+    "lessonID": "lesson_064",
+    "surface": "約束",
+    "reading": "約束",
+    "meaningPT": "promessa/encontro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_107_57",
+    "lessonID": "lesson_065",
+    "surface": "準備",
+    "reading": "準備",
+    "meaningPT": "preparação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_108_58",
+    "lessonID": "lesson_065",
+    "surface": "説明",
+    "reading": "説明",
+    "meaningPT": "explicação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_109_59",
+    "lessonID": "lesson_065",
+    "surface": "avis",
+    "reading": "avis",
+    "meaningPT": "aviso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_110_60",
+    "lessonID": "lesson_065",
+    "surface": "連絡",
+    "reading": "連絡",
+    "meaningPT": "contato",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_111_61",
+    "lessonID": "lesson_066",
+    "surface": "約束",
+    "reading": "約束",
+    "meaningPT": "promessa",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_112_62",
+    "lessonID": "lesson_066",
+    "surface": "迷惑",
+    "reading": "迷惑",
+    "meaningPT": "incômodo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_113_63",
+    "lessonID": "lesson_066",
+    "surface": "結構",
+    "reading": "結構",
+    "meaningPT": "bastante/bom",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_114_64",
+    "lessonID": "lesson_066",
+    "surface": "複雑",
+    "reading": "複雑",
+    "meaningPT": "complexo",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_115_65",
+    "lessonID": "lesson_067",
+    "surface": " simple",
+    "reading": " simple",
+    "meaningPT": "simples",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_116_66",
+    "lessonID": "lesson_067",
+    "surface": " special",
+    "reading": " special",
+    "meaningPT": "especial",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_117_67",
+    "lessonID": "lesson_067",
+    "surface": "強い",
+    "reading": "強い",
+    "meaningPT": "forte",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_118_68",
+    "lessonID": "lesson_067",
+    "surface": "弱い",
+    "reading": "弱い",
+    "meaningPT": "fraco",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_119_69",
+    "lessonID": "lesson_068",
+    "surface": "軽い",
+    "reading": "軽い",
+    "meaningPT": "leve",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_120_70",
+    "lessonID": "lesson_068",
+    "surface": "重い",
+    "reading": "重い",
+    "meaningPT": "pesado",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_121_71",
+    "lessonID": "lesson_068",
+    "surface": "速い",
+    "reading": "速い",
+    "meaningPT": "rápido",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_122_72",
+    "lessonID": "lesson_068",
+    "surface": "遅い",
+    "reading": "遅い",
+    "meaningPT": "lento",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_123_73",
+    "lessonID": "lesson_069",
+    "surface": " 易い",
+    "reading": " 易い",
+    "meaningPT": "fácil",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_124_74",
+    "lessonID": "lesson_069",
+    "surface": "難い",
+    "reading": "難い",
+    "meaningPT": "difícil",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_125_75",
+    "lessonID": "lesson_069",
+    "surface": "面白い",
+    "reading": "面白い",
+    "meaningPT": "interessante",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_126_76",
+    "lessonID": "lesson_069",
+    "surface": "つまらない",
+    "reading": "つまらない",
+    "meaningPT": "chato",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_127_77",
+    "lessonID": "lesson_070",
+    "surface": "恐ろしい",
+    "reading": "恐ろしい",
+    "meaningPT": "terrível",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_128_78",
+    "lessonID": "lesson_070",
+    "surface": "懐かしい",
+    "reading": "懐かしい",
+    "meaningPT": "nostálgico",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_129_79",
+    "lessonID": "lesson_070",
+    "surface": "可惜",
+    "reading": "可惜",
+    "meaningPT": "lastimável",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_130_80",
+    "lessonID": "lesson_070",
+    "surface": "結構です",
+    "reading": "結構です",
+    "meaningPT": "não precisa",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_131_81",
+    "lessonID": "lesson_071",
+    "surface": "有什么关系",
+    "reading": "有什么关系",
+    "meaningPT": "qual o problema?",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_132_82",
+    "lessonID": "lesson_071",
+    "surface": "どういうこと",
+    "reading": "どういうこと",
+    "meaningPT": "o que isso significa?",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_133_83",
+    "lessonID": "lesson_071",
+    "surface": "ということです",
+    "reading": "ということです",
+    "meaningPT": "quer dizer que...",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_134_84",
+    "lessonID": "lesson_071",
+    "surface": "そういうこと",
+    "reading": "そういうこと",
+    "meaningPT": "isso mesmo",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_135_01",
+    "lessonID": "lesson_076",
+    "surface": "にもかかわらず",
+    "reading": "にもかかわらず",
+    "meaningPT": "apesar de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_136_02",
+    "lessonID": "lesson_076",
+    "surface": "にもかかわらず",
+    "reading": "にもかかわらず",
+    "meaningPT": "não obstante",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_137_03",
+    "lessonID": "lesson_076",
+    "surface": "に関しては",
+    "reading": "に関しては",
+    "meaningPT": "no que diz respeito a",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_138_04",
+    "lessonID": "lesson_076",
+    "surface": "にわたって",
+    "reading": "にわたって",
+    "meaningPT": "através de / durante",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_139_05",
+    "lessonID": "lesson_077",
+    "surface": " Villal",
+    "reading": " Villal",
+    "meaningPT": "ao invés de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_140_06",
+    "lessonID": "lesson_077",
+    "surface": "しだいで",
+    "reading": "しだいで",
+    "meaningPT": "dependendo de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_141_07",
+    "lessonID": "lesson_077",
+    "surface": "しだいです",
+    "reading": "しだいです",
+    "meaningPT": "depende",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_142_08",
+    "lessonID": "lesson_077",
+    "surface": " Verb",
+    "reading": " Verb",
+    "meaningPT": "é que...",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_143_09",
+    "lessonID": "lesson_078",
+    "surface": " Verb",
+    "reading": " Verb",
+    "meaningPT": "será que...",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_144_10",
+    "lessonID": "lesson_078",
+    "surface": " Verb",
+    "reading": " Verb",
+    "meaningPT": "será que?",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_145_11",
+    "lessonID": "lesson_078",
+    "surface": " Verb",
+    "reading": " Verb",
+    "meaningPT": "não é que...",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_146_12",
+    "lessonID": "lesson_078",
+    "surface": "tendência",
+    "reading": "tendência",
+    "meaningPT": "tendência",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_147_13",
+    "lessonID": "lesson_079",
+    "surface": "傾向",
+    "reading": "傾向",
+    "meaningPT": "tendência",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_148_14",
+    "lessonID": "lesson_079",
+    "surface": "若干",
+    "reading": "若干",
+    "meaningPT": "algum tanto",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_149_15",
+    "lessonID": "lesson_079",
+    "surface": "既に",
+    "reading": "既に",
+    "meaningPT": "já",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_150_16",
+    "lessonID": "lesson_079",
+    "surface": "一旦",
+    "reading": "一旦",
+    "meaningPT": "uma vez",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_151_17",
+    "lessonID": "lesson_080",
+    "surface": "一律",
+    "reading": "一律",
+    "meaningPT": "uniformemente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_152_18",
+    "lessonID": "lesson_080",
+    "surface": "単に",
+    "reading": "単に",
+    "meaningPT": "simplesmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_153_19",
+    "lessonID": "lesson_080",
+    "surface": "寧ろ",
+    "reading": "寧ろ",
+    "meaningPT": "antes / preferencialmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_154_20",
+    "lessonID": "lesson_080",
+    "surface": "折に",
+    "reading": "折に",
+    "meaningPT": "quando / na ocasião",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_155_21",
+    "lessonID": "lesson_081",
+    "surface": "折は",
+    "reading": "折は",
+    "meaningPT": "na hora de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_156_22",
+    "lessonID": "lesson_081",
+    "surface": "際",
+    "reading": "際",
+    "meaningPT": "ocasião",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_157_23",
+    "lessonID": "lesson_081",
+    "surface": "際は",
+    "reading": "際は",
+    "meaningPT": "na ocasião de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_158_24",
+    "lessonID": "lesson_081",
+    "surface": "たびに",
+    "reading": "たびに",
+    "meaningPT": "cada vez que",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_159_25",
+    "lessonID": "lesson_082",
+    "surface": "たびに",
+    "reading": "たびに",
+    "meaningPT": "sempre que",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_160_26",
+    "lessonID": "lesson_082",
+    "surface": "結果",
+    "reading": "結果",
+    "meaningPT": "resultado",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_161_27",
+    "lessonID": "lesson_082",
+    "surface": "結果として",
+    "reading": "結果として",
+    "meaningPT": "como resultado",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_162_28",
+    "lessonID": "lesson_082",
+    "surface": "ために",
+    "reading": "ために",
+    "meaningPT": "para / com o objetivo de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_163_29",
+    "lessonID": "lesson_083",
+    "surface": "无缘",
+    "reading": "无缘",
+    "meaningPT": "sem razão",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_164_30",
+    "lessonID": "lesson_083",
+    "surface": "无缘无故",
+    "reading": "无缘无故",
+    "meaningPT": "sem motivo",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_165_31",
+    "lessonID": "lesson_083",
+    "surface": "突然",
+    "reading": "突然",
+    "meaningPT": "de repente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_166_32",
+    "lessonID": "lesson_083",
+    "surface": "突然です",
+    "reading": "突然です",
+    "meaningPT": "é súbito",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_167_33",
+    "lessonID": "lesson_084",
+    "surface": "当面",
+    "reading": "当面",
+    "meaningPT": "por enquanto",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_168_34",
+    "lessonID": "lesson_084",
+    "surface": "当面は",
+    "reading": "当面は",
+    "meaningPT": "por enquanto",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_169_35",
+    "lessonID": "lesson_084",
+    "surface": "結局",
+    "reading": "結局",
+    "meaningPT": "no final / em última análise",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_170_36",
+    "lessonID": "lesson_084",
+    "surface": "少なくとも",
+    "reading": "少なくとも",
+    "meaningPT": "pelo menos",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_171_37",
+    "lessonID": "lesson_085",
+    "surface": "少なくとも",
+    "reading": "少なくとも",
+    "meaningPT": "no mínimo",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_172_38",
+    "lessonID": "lesson_085",
+    "surface": "最大限度",
+    "reading": "最大限度",
+    "meaningPT": "no máximo",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_173_39",
+    "lessonID": "lesson_085",
+    "surface": "必ず",
+    "reading": "必ず",
+    "meaningPT": "certamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_174_40",
+    "lessonID": "lesson_085",
+    "surface": "必ずしも",
+    "reading": "必ずしも",
+    "meaningPT": "nem sempre",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_175_41",
+    "lessonID": "lesson_086",
+    "surface": "大概",
+    "reading": "大概",
+    "meaningPT": "geralmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_176_42",
+    "lessonID": "lesson_086",
+    "surface": " 普通",
+    "reading": " 普通",
+    "meaningPT": "normalmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_177_43",
+    "lessonID": "lesson_086",
+    "surface": "通常",
+    "reading": "通常",
+    "meaningPT": "habitualmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_178_44",
+    "lessonID": "lesson_086",
+    "surface": "尤其",
+    "reading": "尤其",
+    "meaningPT": "especialmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_179_45",
+    "lessonID": "lesson_087",
+    "surface": "特に",
+    "reading": "特に",
+    "meaningPT": "particularmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_180_46",
+    "lessonID": "lesson_087",
+    "surface": "極めて",
+    "reading": "極めて",
+    "meaningPT": "extremamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_181_47",
+    "lessonID": "lesson_087",
+    "surface": "大幅に",
+    "reading": "大幅に",
+    "meaningPT": "grandemente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_182_48",
+    "lessonID": "lesson_087",
+    "surface": "大幅に",
+    "reading": "大幅に",
+    "meaningPT": "significativamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_183_49",
+    "lessonID": "lesson_088",
+    "surface": "徐々に",
+    "reading": "徐々に",
+    "meaningPT": "gradualmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_184_50",
+    "lessonID": "lesson_088",
+    "surface": "急激に",
+    "reading": "急激に",
+    "meaningPT": "repentinamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_185_51",
+    "lessonID": "lesson_088",
+    "surface": "劇的に",
+    "reading": "劇的に",
+    "meaningPT": "drasticamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_186_52",
+    "lessonID": "lesson_088",
+    "surface": "明確に",
+    "reading": "明確に",
+    "meaningPT": "claramente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_187_53",
+    "lessonID": "lesson_089",
+    "surface": "曖昧に",
+    "reading": "曖昧に",
+    "meaningPT": "vagarosamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_188_54",
+    "lessonID": "lesson_089",
+    "surface": "詳細に",
+    "reading": "詳細に",
+    "meaningPT": "em detalhes",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_189_55",
+    "lessonID": "lesson_089",
+    "surface": "大まかに",
+    "reading": "大まかに",
+    "meaningPT": "em linhas gerais",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_190_56",
+    "lessonID": "lesson_089",
+    "surface": "単純に",
+    "reading": "単純に",
+    "meaningPT": "simplesmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_191_57",
+    "lessonID": "lesson_090",
+    "surface": "機械的に",
+    "reading": "機械的に",
+    "meaningPT": "mecanicamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_192_58",
+    "lessonID": "lesson_090",
+    "surface": "無意識に",
+    "reading": "無意識に",
+    "meaningPT": "inconscientemente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_193_59",
+    "lessonID": "lesson_090",
+    "surface": "意識的に",
+    "reading": "意識的に",
+    "meaningPT": "conscientemente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_194_60",
+    "lessonID": "lesson_090",
+    "surface": "当然",
+    "reading": "当然",
+    "meaningPT": "naturalmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_195_61",
+    "lessonID": "lesson_091",
+    "surface": "偶然",
+    "reading": "偶然",
+    "meaningPT": "por acaso",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_196_62",
+    "lessonID": "lesson_091",
+    "surface": "決して",
+    "reading": "決して",
+    "meaningPT": "nunca",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_197_63",
+    "lessonID": "lesson_091",
+    "surface": "絶対に",
+    "reading": "絶対に",
+    "meaningPT": "absolutamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_198_64",
+    "lessonID": "lesson_091",
+    "surface": "絶対に",
+    "reading": "絶対に",
+    "meaningPT": "definitivamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_199_65",
+    "lessonID": "lesson_092",
+    "surface": "実際に",
+    "reading": "実際に",
+    "meaningPT": "na prática",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_200_66",
+    "lessonID": "lesson_092",
+    "surface": "事実上",
+    "reading": "事実上",
+    "meaningPT": "de fato",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_201_67",
+    "lessonID": "lesson_092",
+    "surface": "原則として",
+    "reading": "原則として",
+    "meaningPT": "em princípio",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_202_68",
+    "lessonID": "lesson_092",
+    "surface": "結局",
+    "reading": "結局",
+    "meaningPT": "no fim",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_203_69",
+    "lessonID": "lesson_093",
+    "surface": "大概",
+    "reading": "大概",
+    "meaningPT": "geralmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_204_70",
+    "lessonID": "lesson_093",
+    "surface": "常に",
+    "reading": "常に",
+    "meaningPT": "sempre",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_205_71",
+    "lessonID": "lesson_093",
+    "surface": "常に",
+    "reading": "常に",
+    "meaningPT": "constantemente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_206_72",
+    "lessonID": "lesson_093",
+    "surface": "常に",
+    "reading": "常に",
+    "meaningPT": "invariavelmente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_207_73",
+    "lessonID": "lesson_094",
+    "surface": "永久に",
+    "reading": "永久に",
+    "meaningPT": "eternamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_208_74",
+    "lessonID": "lesson_094",
+    "surface": "暫くの間",
+    "reading": "暫くの間",
+    "meaningPT": "por um tempo",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_209_75",
+    "lessonID": "lesson_094",
+    "surface": "暫くの間",
+    "reading": "暫くの間",
+    "meaningPT": "por enquanto",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_210_76",
+    "lessonID": "lesson_094",
+    "surface": "今後の",
+    "reading": "今後の",
+    "meaningPT": "futuro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_211_77",
+    "lessonID": "lesson_095",
+    "surface": "今後の",
+    "reading": "今後の",
+    "meaningPT": "a partir de agora",
+    "tags": [
+      "adjunto"
+    ]
+  },
+  {
+    "id": "vocab_212_78",
+    "lessonID": "lesson_095",
+    "surface": "今後の計画",
+    "reading": "今後の計画",
+    "meaningPT": "plano futuro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_213_79",
+    "lessonID": "lesson_095",
+    "surface": "現在の",
+    "reading": "現在の",
+    "meaningPT": "atual",
+    "tags": [
+      "adjunto"
+    ]
+  },
+  {
+    "id": "vocab_214_80",
+    "lessonID": "lesson_095",
+    "surface": "現状",
+    "reading": "現状",
+    "meaningPT": "situação atual",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_215_81",
+    "lessonID": "lesson_096",
+    "surface": "現状では",
+    "reading": "現状では",
+    "meaningPT": "na situação atual",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_216_82",
+    "lessonID": "lesson_096",
+    "surface": "現状維持",
+    "reading": "現状維持",
+    "meaningPT": "manutenção do status quo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_217_83",
+    "lessonID": "lesson_096",
+    "surface": "従来",
+    "reading": "従来",
+    "meaningPT": "até então",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_218_84",
+    "lessonID": "lesson_096",
+    "surface": "従来の",
+    "reading": "従来の",
+    "meaningPT": "convencional",
+    "tags": [
+      "adjunto"
+    ]
+  },
+  {
+    "id": "vocab_219_85",
+    "lessonID": "lesson_097",
+    "surface": "従来通り",
+    "reading": "従来通り",
+    "meaningPT": "como de costume",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_220_86",
+    "lessonID": "lesson_097",
+    "surface": "従来とおり",
+    "reading": "従来とおり",
+    "meaningPT": "como antes",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_221_87",
+    "lessonID": "lesson_097",
+    "surface": "依然として",
+    "reading": "依然として",
+    "meaningPT": "ainda assim",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_222_88",
+    "lessonID": "lesson_097",
+    "surface": "依然",
+    "reading": "依然",
+    "meaningPT": "ainda",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_223_89",
+    "lessonID": "lesson_098",
+    "surface": "今でも",
+    "reading": "今でも",
+    "meaningPT": "até hoje",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_224_90",
+    "lessonID": "lesson_098",
+    "surface": "このみで",
+    "reading": "このみで",
+    "meaningPT": "só com isso",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_225_91",
+    "lessonID": "lesson_098",
+    "surface": "だけで",
+    "reading": "だけで",
+    "meaningPT": "só com isso",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_226_92",
+    "lessonID": "lesson_098",
+    "surface": "わけではなく",
+    "reading": "わけではなく",
+    "meaningPT": "não apenas",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_227_93",
+    "lessonID": "lesson_099",
+    "surface": "elial",
+    "reading": "elial",
+    "meaningPT": "assim como",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_228_94",
+    "lessonID": "lesson_099",
+    "surface": "のみで",
+    "reading": "のみで",
+    "meaningPT": "somente",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_229_95",
+    "lessonID": "lesson_099",
+    "surface": "のみならず",
+    "reading": "のみならず",
+    "meaningPT": "não apenas",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_230_96",
+    "lessonID": "lesson_099",
+    "surface": "だけでなく",
+    "reading": "だけでなく",
+    "meaningPT": "não só... mas também",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_231_97",
+    "lessonID": "lesson_100",
+    "surface": "elsh",
+    "reading": "elsh",
+    "meaningPT": "incluindo",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_232_98",
+    "lessonID": "lesson_100",
+    "surface": "elsh",
+    "reading": "elsh",
+    "meaningPT": "além de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_233_99",
+    "lessonID": "lesson_100",
+    "surface": "elsh",
+    "reading": "elsh",
+    "meaningPT": "inclusive",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_234_100",
+    "lessonID": "lesson_100",
+    "surface": "elsh",
+    "reading": "elsh",
+    "meaningPT": "sem exceção",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_235_101",
+    "lessonID": "lesson_101",
+    "surface": "elsh",
+    "reading": "elsh",
+    "meaningPT": "incluindo",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_236_01",
+    "lessonID": "lesson_004",
+    "surface": "あめ",
+    "reading": "あめ",
+    "meaningPT": "chuva",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_237_02",
+    "lessonID": "lesson_004",
+    "surface": "かみ",
+    "reading": "かみ",
+    "meaningPT": "papel",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_238_03",
+    "lessonID": "lesson_004",
+    "surface": "ほん",
+    "reading": "ほん",
+    "meaningPT": "livro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_239_04",
+    "lessonID": "lesson_004",
+    "surface": "です",
+    "reading": "です",
+    "meaningPT": "ser/estar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_240_01",
+    "lessonID": "lesson_005",
+    "surface": "あ",
+    "reading": "あ",
+    "meaningPT": "a (hiragana)",
+    "tags": [
+      "kana"
+    ]
+  },
+  {
+    "id": "vocab_241_02",
+    "lessonID": "lesson_005",
+    "surface": "い",
+    "reading": "い",
+    "meaningPT": "i (hiragana)",
+    "tags": [
+      "kana"
+    ]
+  },
+  {
+    "id": "vocab_242_03",
+    "lessonID": "lesson_005",
+    "surface": "う",
+    "reading": "う",
+    "meaningPT": "u (hiragana)",
+    "tags": [
+      "kana"
+    ]
+  },
+  {
+    "id": "vocab_243_04",
+    "lessonID": "lesson_005",
+    "surface": "え",
+    "reading": "え",
+    "meaningPT": "e (hiragana)",
+    "tags": [
+      "kana"
+    ]
+  },
+  {
+    "id": "vocab_244_05",
+    "lessonID": "lesson_005",
+    "surface": "お",
+    "reading": "お",
+    "meaningPT": "o (hiragana)",
+    "tags": [
+      "kana"
+    ]
+  },
+  {
+    "id": "vocab_245_01",
+    "lessonID": "lesson_007",
+    "surface": "いえ",
+    "reading": "いえ",
+    "meaningPT": "casa",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_246_02",
+    "lessonID": "lesson_007",
+    "surface": "がっこう",
+    "reading": "がっこう",
+    "meaningPT": "escola",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_247_03",
+    "lessonID": "lesson_007",
+    "surface": "えき",
+    "reading": "えき",
+    "meaningPT": "estação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_248_04",
+    "lessonID": "lesson_007",
+    "surface": "みせ",
+    "reading": "みせ",
+    "meaningPT": "loja",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_249_01",
+    "lessonID": "lesson_008",
+    "surface": "つくえ",
+    "reading": "つくえ",
+    "meaningPT": "mesa",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_250_02",
+    "lessonID": "lesson_008",
+    "surface": "イス",
+    "reading": "イス",
+    "meaningPT": "cadeira",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_251_03",
+    "lessonID": "lesson_008",
+    "surface": "どちら",
+    "reading": "どちら",
+    "meaningPT": "qual direção",
+    "tags": [
+      "pronome"
+    ]
+  },
+  {
+    "id": "vocab_252_04",
+    "lessonID": "lesson_008",
+    "surface": "こちら",
+    "reading": "こちら",
+    "meaningPT": "esta direção",
+    "tags": [
+      "pronome"
+    ]
+  },
+  {
+    "id": "vocab_253_01",
+    "lessonID": "lesson_011",
+    "surface": "たかい",
+    "reading": "たかい",
+    "meaningPT": "caro/alto",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_254_02",
+    "lessonID": "lesson_011",
+    "surface": "やすい",
+    "reading": "やすい",
+    "meaningPT": "barato/fácil",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_255_03",
+    "lessonID": "lesson_011",
+    "surface": "おおきい",
+    "reading": "おおきい",
+    "meaningPT": "grande",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_256_04",
+    "lessonID": "lesson_011",
+    "surface": "ちいさい",
+    "reading": "ちいさい",
+    "meaningPT": "pequeno",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_257_01",
+    "lessonID": "lesson_012",
+    "surface": "しずか",
+    "reading": "しずか",
+    "meaningPT": "silencioso",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_258_02",
+    "lessonID": "lesson_012",
+    "surface": "にぎやか",
+    "reading": "にぎやか",
+    "meaningPT": "animado",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_259_03",
+    "lessonID": "lesson_012",
+    "surface": "きれい",
+    "reading": "きれい",
+    "meaningPT": "bonito/limpo",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_260_04",
+    "lessonID": "lesson_012",
+    "surface": "不方便",
+    "reading": "不方便",
+    "meaningPT": "inconveniente",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_261_01",
+    "lessonID": "lesson_013",
+    "surface": "データ",
+    "reading": "データ",
+    "meaningPT": "dado",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_262_02",
+    "lessonID": "lesson_013",
+    "surface": "メール",
+    "reading": "メール",
+    "meaningPT": "e-mail",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_263_03",
+    "lessonID": "lesson_013",
+    "surface": "ページ",
+    "reading": "ページ",
+    "meaningPT": "página",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_264_04",
+    "lessonID": "lesson_013",
+    "surface": "ゲーム",
+    "reading": "ゲーム",
+    "meaningPT": "jogo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_265_01",
+    "lessonID": "lesson_014",
+    "surface": "でも",
+    "reading": "でも",
+    "meaningPT": "mas/também",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_266_02",
+    "lessonID": "lesson_014",
+    "surface": "とても",
+    "reading": "とても",
+    "meaningPT": "muito",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_267_03",
+    "lessonID": "lesson_014",
+    "surface": "すごく",
+    "reading": "すごく",
+    "meaningPT": "extremamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_268_04",
+    "lessonID": "lesson_014",
+    "surface": "ちょっと",
+    "reading": "ちょっと",
+    "meaningPT": "um pouco",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_269_01",
+    "lessonID": "lesson_015",
+    "surface": "まとめ",
+    "reading": "まとめ",
+    "meaningPT": "resumo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_270_02",
+    "lessonID": "lesson_015",
+    "surface": "確認",
+    "reading": "確認",
+    "meaningPT": "confirmação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_271_03",
+    "lessonID": "lesson_015",
+    "surface": "終わり",
+    "reading": "終わり",
+    "meaningPT": "fim",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_272_01",
+    "lessonID": "lesson_051",
+    "surface": "助けて",
+    "reading": "助けて",
+    "meaningPT": "ajude-me",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_273_02",
+    "lessonID": "lesson_051",
+    "surface": "お願いします",
+    "reading": "お願いします",
+    "meaningPT": "por favor",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_274_03",
+    "lessonID": "lesson_051",
+    "surface": "わかりました",
+    "reading": "わかりました",
+    "meaningPT": "entendi",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_275_01",
+    "lessonID": "lesson_052",
+    "surface": "読んで",
+    "reading": "読んで",
+    "meaningPT": "leia",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_276_02",
+    "lessonID": "lesson_052",
+    "surface": "書いて",
+    "reading": "書いて",
+    "meaningPT": "escreva",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_277_03",
+    "lessonID": "lesson_052",
+    "surface": "聞いて",
+    "reading": "聞いて",
+    "meaningPT": "ouça",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_278_04",
+    "lessonID": "lesson_052",
+    "surface": "見て",
+    "reading": "見て",
+    "meaningPT": "veja",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_279_01",
+    "lessonID": "lesson_053",
+    "surface": "できます",
+    "reading": "できます",
+    "meaningPT": "posso fazer",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_280_02",
+    "lessonID": "lesson_053",
+    "surface": "見えます",
+    "reading": "見えます",
+    "meaningPT": "posso ver",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_281_03",
+    "lessonID": "lesson_053",
+    "surface": "聞けます",
+    "reading": "聞けます",
+    "meaningPT": "posso ouvir",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_282_01",
+    "lessonID": "lesson_054",
+    "surface": "行かなきゃ",
+    "reading": "行かなきゃ",
+    "meaningPT": "tenho que ir",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_283_02",
+    "lessonID": "lesson_054",
+    "surface": "食べないと",
+    "reading": "食べないと",
+    "meaningPT": "tenho que comer",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_284_03",
+    "lessonID": "lesson_054",
+    "surface": "仕事は",
+    "reading": "仕事は",
+    "meaningPT": "o trabalho",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_285_01",
+    "lessonID": "lesson_055",
+    "surface": "たい",
+    "reading": "たい",
+    "meaningPT": "quero fazer",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_286_02",
+    "lessonID": "lesson_055",
+    "surface": "려고",
+    "reading": "려고",
+    "meaningPT": "pretendo",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_287_03",
+    "lessonID": "lesson_055",
+    "surface": "予定",
+    "reading": "予定",
+    "meaningPT": "plano",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_288_01",
+    "lessonID": "lesson_056",
+    "surface": "あげて",
+    "reading": "あげて",
+    "meaningPT": "dar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_289_02",
+    "lessonID": "lesson_056",
+    "surface": "もらって",
+    "reading": "もらって",
+    "meaningPT": "receber",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_290_03",
+    "lessonID": "lesson_056",
+    "surface": "くれて",
+    "reading": "くれて",
+    "meaningPT": "me dar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_291_01",
+    "lessonID": "lesson_057",
+    "surface": "、台所",
+    "reading": "、台所",
+    "meaningPT": "cozinha",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_292_02",
+    "lessonID": "lesson_057",
+    "surface": "寝室",
+    "reading": "寝室",
+    "meaningPT": "quarto",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_293_03",
+    "lessonID": "lesson_057",
+    "surface": "トイレ",
+    "reading": "トイレ",
+    "meaningPT": "banheiro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_294_04",
+    "lessonID": "lesson_057",
+    "surface": "家電",
+    "reading": "家電",
+    "meaningPT": "eletrodomésticos",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_295_01",
+    "lessonID": "lesson_058",
+    "surface": "道",
+    "reading": "道",
+    "meaningPT": "rua",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_296_02",
+    "lessonID": "lesson_058",
+    "surface": "交差点",
+    "reading": "交差点",
+    "meaningPT": "cruzamento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_297_03",
+    "lessonID": "lesson_058",
+    "surface": "病院",
+    "reading": "病院",
+    "meaningPT": "hospital",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_298_04",
+    "lessonID": "lesson_058",
+    "surface": "銀行",
+    "reading": "銀行",
+    "meaningPT": "banco",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_299_01",
+    "lessonID": "lesson_059",
+    "surface": "禁止",
+    "reading": "禁止",
+    "meaningPT": "proibido",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_300_02",
+    "lessonID": "lesson_059",
+    "surface": "利用可能",
+    "reading": "利用可能",
+    "meaningPT": "disponível",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_301_03",
+    "lessonID": "lesson_059",
+    "surface": "営業時間",
+    "reading": "営業時間",
+    "meaningPT": "horário de funcionamento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_302_01",
+    "lessonID": "lesson_060",
+    "surface": "買い物",
+    "reading": "買い物",
+    "meaningPT": "compras",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_303_02",
+    "lessonID": "lesson_060",
+    "surface": "支払い",
+    "reading": "支払い",
+    "meaningPT": "pagamento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_304_03",
+    "lessonID": "lesson_060",
+    "surface": "領収書",
+    "reading": "領収書",
+    "meaningPT": "recibo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_305_01",
+    "lessonID": "lesson_061",
+    "surface": "更高",
+    "reading": "更高",
+    "meaningPT": "mais alto",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_306_02",
+    "lessonID": "lesson_061",
+    "surface": "更低",
+    "reading": "更低",
+    "meaningPT": "mais baixo",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_307_03",
+    "lessonID": "lesson_061",
+    "surface": "更好",
+    "reading": "更好",
+    "meaningPT": "melhor",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_308_04",
+    "lessonID": "lesson_061",
+    "surface": "更差",
+    "reading": "更差",
+    "meaningPT": "pior",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_309_01",
+    "lessonID": "lesson_062",
+    "surface": "故障",
+    "reading": "故障",
+    "meaningPT": "problema",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_310_02",
+    "lessonID": "lesson_062",
+    "surface": "修理",
+    "reading": "修理",
+    "meaningPT": "reparo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_311_03",
+    "lessonID": "lesson_062",
+    "surface": "遅れ",
+    "reading": "遅れ",
+    "meaningPT": "atraso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_312_01",
+    "lessonID": "lesson_063",
+    "surface": "嬉しい",
+    "reading": "嬉しい",
+    "meaningPT": "feliz",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_313_02",
+    "lessonID": "lesson_063",
+    "surface": "悲しい",
+    "reading": "悲しい",
+    "meaningPT": "triste",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_314_03",
+    "lessonID": "lesson_063",
+    "surface": "面白い",
+    "reading": "面白い",
+    "meaningPT": "interessante",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_315_01",
+    "lessonID": "lesson_064",
+    "surface": " потому",
+    "reading": " потому",
+    "meaningPT": "porque",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_316_02",
+    "lessonID": "lesson_064",
+    "surface": "そのため",
+    "reading": "そのため",
+    "meaningPT": "para isso",
+    "tags": [
+      "conjunção"
+    ]
+  },
+  {
+    "id": "vocab_317_03",
+    "lessonID": "lesson_064",
+    "surface": "理由で",
+    "reading": "理由で",
+    "meaningPT": "por motivo de",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_318_01",
+    "lessonID": "lesson_065",
+    "surface": "先生",
+    "reading": "先生",
+    "meaningPT": "professor",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_319_02",
+    "lessonID": "lesson_065",
+    "surface": "生徒",
+    "reading": "生徒",
+    "meaningPT": "aluno",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_320_03",
+    "lessonID": "lesson_065",
+    "surface": "教室",
+    "reading": "教室",
+    "meaningPT": "sala de aula",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_321_01",
+    "lessonID": "lesson_066",
+    "surface": "知らない人",
+    "reading": "知らない人",
+    "meaningPT": "desconhecido",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_322_02",
+    "lessonID": "lesson_066",
+    "surface": "四人",
+    "reading": "四人",
+    "meaningPT": "quatro pessoas",
+    "tags": [
+      "número"
+    ]
+  },
+  {
+    "id": "vocab_323_03",
+    "lessonID": "lesson_066",
+    "surface": "皆さん",
+    "reading": "皆さん",
+    "meaningPT": "todos",
+    "tags": [
+      "pronome"
+    ]
+  },
+  {
+    "id": "vocab_324_01",
+    "lessonID": "lesson_067",
+    "surface": "朝",
+    "reading": "朝",
+    "meaningPT": "manhã",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_325_02",
+    "lessonID": "lesson_067",
+    "surface": "昼",
+    "reading": "昼",
+    "meaningPT": "tarde (meio-dia)",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_326_03",
+    "lessonID": "lesson_067",
+    "surface": "夜",
+    "reading": "夜",
+    "meaningPT": "noite",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_327_01",
+    "lessonID": "lesson_068",
+    "surface": "新しい",
+    "reading": "新しい",
+    "meaningPT": "novo",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_328_02",
+    "lessonID": "lesson_068",
+    "surface": "古い",
+    "reading": "古い",
+    "meaningPT": "velho",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_329_03",
+    "lessonID": "lesson_068",
+    "surface": "難しい",
+    "reading": "難しい",
+    "meaningPT": "difícil",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_330_01",
+    "lessonID": "lesson_069",
+    "surface": "新聞",
+    "reading": "新聞",
+    "meaningPT": "jornal",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_331_02",
+    "lessonID": "lesson_069",
+    "surface": "雑誌",
+    "reading": "雑誌",
+    "meaningPT": "revista",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_332_03",
+    "lessonID": "lesson_069",
+    "surface": "本",
+    "reading": "本",
+    "meaningPT": "livro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_333_01",
+    "lessonID": "lesson_070",
+    "surface": "復習",
+    "reading": "復習",
+    "meaningPT": "revisão",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_334_02",
+    "lessonID": "lesson_070",
+    "surface": "練習",
+    "reading": "練習",
+    "meaningPT": "prática",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_335_03",
+    "lessonID": "lesson_070",
+    "surface": "確認",
+    "reading": "確認",
+    "meaningPT": "confirmação",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_336_01",
+    "lessonID": "lesson_071",
+    "surface": "今まで",
+    "reading": "今まで",
+    "meaningPT": "até agora",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_337_02",
+    "lessonID": "lesson_071",
+    "surface": "昔",
+    "reading": "昔",
+    "meaningPT": "antigamente",
+    "tags": [
+      "advérbio"
+    ]
+  },
+  {
+    "id": "vocab_338_03",
+    "lessonID": "lesson_071",
+    "surface": "ストーリー",
+    "reading": "ストーリー",
+    "meaningPT": "história",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_339_01",
+    "lessonID": "lesson_072",
+    "surface": "明日",
+    "reading": "明日",
+    "meaningPT": "amanhã",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_340_02",
+    "lessonID": "lesson_072",
+    "surface": "来週",
+    "reading": "来週",
+    "meaningPT": "próxima semana",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_341_03",
+    "lessonID": "lesson_072",
+    "surface": "来年",
+    "reading": "来年",
+    "meaningPT": "próximo ano",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_342_01",
+    "lessonID": "lesson_073",
+    "surface": "もう一度",
+    "reading": "もう一度",
+    "meaningPT": "mais uma vez",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_343_02",
+    "lessonID": "lesson_073",
+    "surface": "はどうですか",
+    "reading": "はどうですか",
+    "meaningPT": "que tal",
+    "tags": [
+      "expressão"
+    ]
+  },
+  {
+    "id": "vocab_344_03",
+    "lessonID": "lesson_073",
+    "surface": "理解",
+    "reading": "理解",
+    "meaningPT": "compreensão",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_345_01",
+    "lessonID": "lesson_074",
+    "surface": "自信",
+    "reading": "自信",
+    "meaningPT": "confiança",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_346_02",
+    "lessonID": "lesson_074",
+    "surface": "努力",
+    "reading": "努力",
+    "meaningPT": "esforço",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_347_03",
+    "lessonID": "lesson_074",
+    "surface": "进步",
+    "reading": "进步",
+    "meaningPT": "progresso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_348_01",
+    "lessonID": "lesson_075",
+    "surface": "達成",
+    "reading": "達成",
+    "meaningPT": "conquista",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_349_02",
+    "lessonID": "lesson_075",
+    "surface": "卒業",
+    "reading": "卒業",
+    "meaningPT": "formatura",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_350_03",
+    "lessonID": "lesson_075",
+    "surface": "終了",
+    "reading": "終了",
+    "meaningPT": "término",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_351_01",
+    "lessonID": "lesson_102",
+    "surface": "vocab_102_1",
+    "reading": "vocab_102_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_352_02",
+    "lessonID": "lesson_102",
+    "surface": "vocab_102_2",
+    "reading": "vocab_102_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_353_03",
+    "lessonID": "lesson_102",
+    "surface": "vocab_102_3",
+    "reading": "vocab_102_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_354_04",
+    "lessonID": "lesson_102",
+    "surface": "vocab_102_4",
+    "reading": "vocab_102_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_355_01",
+    "lessonID": "lesson_103",
+    "surface": "vocab_103_1",
+    "reading": "vocab_103_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_356_02",
+    "lessonID": "lesson_103",
+    "surface": "vocab_103_2",
+    "reading": "vocab_103_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_357_03",
+    "lessonID": "lesson_103",
+    "surface": "vocab_103_3",
+    "reading": "vocab_103_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_358_04",
+    "lessonID": "lesson_103",
+    "surface": "vocab_103_4",
+    "reading": "vocab_103_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_359_01",
+    "lessonID": "lesson_104",
+    "surface": "vocab_104_1",
+    "reading": "vocab_104_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_360_02",
+    "lessonID": "lesson_104",
+    "surface": "vocab_104_2",
+    "reading": "vocab_104_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_361_03",
+    "lessonID": "lesson_104",
+    "surface": "vocab_104_3",
+    "reading": "vocab_104_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_362_04",
+    "lessonID": "lesson_104",
+    "surface": "vocab_104_4",
+    "reading": "vocab_104_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_363_01",
+    "lessonID": "lesson_105",
+    "surface": "vocab_105_1",
+    "reading": "vocab_105_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_364_02",
+    "lessonID": "lesson_105",
+    "surface": "vocab_105_2",
+    "reading": "vocab_105_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_365_03",
+    "lessonID": "lesson_105",
+    "surface": "vocab_105_3",
+    "reading": "vocab_105_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_366_04",
+    "lessonID": "lesson_105",
+    "surface": "vocab_105_4",
+    "reading": "vocab_105_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_367_01",
+    "lessonID": "lesson_106",
+    "surface": "vocab_106_1",
+    "reading": "vocab_106_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_368_02",
+    "lessonID": "lesson_106",
+    "surface": "vocab_106_2",
+    "reading": "vocab_106_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_369_03",
+    "lessonID": "lesson_106",
+    "surface": "vocab_106_3",
+    "reading": "vocab_106_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_370_04",
+    "lessonID": "lesson_106",
+    "surface": "vocab_106_4",
+    "reading": "vocab_106_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_371_01",
+    "lessonID": "lesson_107",
+    "surface": "vocab_107_1",
+    "reading": "vocab_107_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_372_02",
+    "lessonID": "lesson_107",
+    "surface": "vocab_107_2",
+    "reading": "vocab_107_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_373_03",
+    "lessonID": "lesson_107",
+    "surface": "vocab_107_3",
+    "reading": "vocab_107_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_374_04",
+    "lessonID": "lesson_107",
+    "surface": "vocab_107_4",
+    "reading": "vocab_107_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_375_01",
+    "lessonID": "lesson_108",
+    "surface": "vocab_108_1",
+    "reading": "vocab_108_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_376_02",
+    "lessonID": "lesson_108",
+    "surface": "vocab_108_2",
+    "reading": "vocab_108_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_377_03",
+    "lessonID": "lesson_108",
+    "surface": "vocab_108_3",
+    "reading": "vocab_108_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_378_04",
+    "lessonID": "lesson_108",
+    "surface": "vocab_108_4",
+    "reading": "vocab_108_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_379_01",
+    "lessonID": "lesson_109",
+    "surface": "vocab_109_1",
+    "reading": "vocab_109_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_380_02",
+    "lessonID": "lesson_109",
+    "surface": "vocab_109_2",
+    "reading": "vocab_109_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_381_03",
+    "lessonID": "lesson_109",
+    "surface": "vocab_109_3",
+    "reading": "vocab_109_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_382_04",
+    "lessonID": "lesson_109",
+    "surface": "vocab_109_4",
+    "reading": "vocab_109_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_383_01",
+    "lessonID": "lesson_110",
+    "surface": "vocab_110_1",
+    "reading": "vocab_110_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_384_02",
+    "lessonID": "lesson_110",
+    "surface": "vocab_110_2",
+    "reading": "vocab_110_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_385_03",
+    "lessonID": "lesson_110",
+    "surface": "vocab_110_3",
+    "reading": "vocab_110_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_386_04",
+    "lessonID": "lesson_110",
+    "surface": "vocab_110_4",
+    "reading": "vocab_110_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_387_01",
+    "lessonID": "lesson_111",
+    "surface": "vocab_111_1",
+    "reading": "vocab_111_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_388_02",
+    "lessonID": "lesson_111",
+    "surface": "vocab_111_2",
+    "reading": "vocab_111_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_389_03",
+    "lessonID": "lesson_111",
+    "surface": "vocab_111_3",
+    "reading": "vocab_111_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_390_04",
+    "lessonID": "lesson_111",
+    "surface": "vocab_111_4",
+    "reading": "vocab_111_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_391_01",
+    "lessonID": "lesson_112",
+    "surface": "vocab_112_1",
+    "reading": "vocab_112_1",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_392_02",
+    "lessonID": "lesson_112",
+    "surface": "vocab_112_2",
+    "reading": "vocab_112_2",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_393_03",
+    "lessonID": "lesson_112",
+    "surface": "vocab_112_3",
+    "reading": "vocab_112_3",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_394_04",
+    "lessonID": "lesson_112",
+    "surface": "vocab_112_4",
+    "reading": "vocab_112_4",
+    "meaningPT": "vocabulário",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_395_01",
+    "lessonID": "lesson_113",
+    "surface": "あのう",
+    "reading": "あのう",
+    "meaningPT": "bem...",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_396_02",
+    "lessonID": "lesson_113",
+    "surface": "えーと",
+    "reading": "えーと",
+    "meaningPT": "bem...",
+    "tags": [
+      "partícula"
+    ]
+  },
+  {
+    "id": "vocab_397_03",
+    "lessonID": "lesson_113",
+    "surface": "なるほど",
+    "reading": "なるほど",
+    "meaningPT": "entao...",
+    "tags": [
+      "expressao"
+    ]
+  },
+  {
+    "id": "vocab_398_04",
+    "lessonID": "lesson_113",
+    "surface": "確かに",
+    "reading": "確かに",
+    "meaningPT": "com certeza",
+    "tags": [
+      "adverbio"
+    ]
+  },
+  {
+    "id": "vocab_399_01",
+    "lessonID": "lesson_114",
+    "surface": "友達",
+    "reading": "友達",
+    "meaningPT": "amigo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_400_02",
+    "lessonID": "lesson_114",
+    "surface": "同僚",
+    "reading": "同僚",
+    "meaningPT": "colega",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_401_03",
+    "lessonID": "lesson_114",
+    "surface": "店长",
+    "reading": "店长",
+    "meaningPT": "chefe de loja",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_402_04",
+    "lessonID": "lesson_114",
+    "surface": "客人",
+    "reading": "客人",
+    "meaningPT": "cliente",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_403_01",
+    "lessonID": "lesson_115",
+    "surface": "笑い话",
+    "reading": "笑い话",
+    "meaningPT": "historia engraçada",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_404_02",
+    "lessonID": "lesson_115",
+    "surface": "経験谈",
+    "reading": "経験谈",
+    "meaningPT": "conta de experiencia",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_405_03",
+    "lessonID": "lesson_115",
+    "surface": "雰囲",
+    "reading": "雰囲",
+    "meaningPT": "ambiente",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_406_01",
+    "lessonID": "lesson_116",
+    "surface": "仕事",
+    "reading": "仕事",
+    "meaningPT": "trabalho",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_407_02",
+    "lessonID": "lesson_116",
+    "surface": "就職",
+    "reading": "就職",
+    "meaningPT": "emprego",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_408_03",
+    "lessonID": "lesson_116",
+    "surface": "留学",
+    "reading": "留学",
+    "meaningPT": "estudo no exterior",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_409_04",
+    "lessonID": "lesson_116",
+    "surface": "夢",
+    "reading": "夢",
+    "meaningPT": "sonho",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_410_01",
+    "lessonID": "lesson_117",
+    "surface": "喧嘩",
+    "reading": "喧嘩",
+    "meaningPT": "briga",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_411_02",
+    "lessonID": "lesson_117",
+    "surface": "謝る",
+    "reading": "謝る",
+    "meaningPT": "pedir desculpas",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_412_03",
+    "lessonID": "lesson_117",
+    "surface": "許す",
+    "reading": "許す",
+    "meaningPT": "perdoar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_413_01",
+    "lessonID": "lesson_118",
+    "surface": "雰囲",
+    "reading": "雰囲",
+    "meaningPT": "inconveniencia",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_414_02",
+    "lessonID": "lesson_118",
+    "surface": "恐れ入ります",
+    "reading": "恐れ入ります",
+    "meaningPT": "desculpe",
+    "tags": [
+      "expressao"
+    ]
+  },
+  {
+    "id": "vocab_415_03",
+    "lessonID": "lesson_118",
+    "surface": "お忙しいとこ",
+    "reading": "お忙しいとこ",
+    "meaningPT": "vc ocupado",
+    "tags": [
+      "expressao"
+    ]
+  },
+  {
+    "id": "vocab_416_01",
+    "lessonID": "lesson_119",
+    "surface": "新聞記事",
+    "reading": "新聞記事",
+    "meaningPT": "artigo de jornal",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_417_02",
+    "lessonID": "lesson_119",
+    "surface": "小説",
+    "reading": "小説",
+    "meaningPT": "romance",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_418_03",
+    "lessonID": "lesson_119",
+    "surface": "エッセイ",
+    "reading": "エッセイ",
+    "meaningPT": "ensaio",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_419_01",
+    "lessonID": "lesson_120",
+    "surface": "表現",
+    "reading": "表現",
+    "meaningPT": "expressao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_420_02",
+    "lessonID": "lesson_120",
+    "surface": "言い回し",
+    "reading": "言い回し",
+    "meaningPT": "modo de dizer",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_421_03",
+    "lessonID": "lesson_120",
+    "surface": "語彙",
+    "reading": "語彙",
+    "meaningPT": "vocabulario",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_422_01",
+    "lessonID": "lesson_121",
+    "surface": "ジョーク",
+    "reading": "ジョーク",
+    "meaningPT": "piada",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_423_02",
+    "lessonID": "lesson_121",
+    "surface": "ユーモア",
+    "reading": "ユーモア",
+    "meaningPT": "humor",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_424_03",
+    "lessonID": "lesson_121",
+    "surface": "皮肉",
+    "reading": "皮肉",
+    "meaningPT": "ironia",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_425_01",
+    "lessonID": "lesson_122",
+    "surface": "悔しい",
+    "reading": "悔しい",
+    "meaningPT": "frustrante",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_426_02",
+    "lessonID": "lesson_122",
+    "surface": "悔恨",
+    "reading": "悔恨",
+    "meaningPT": "arrependimento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_427_03",
+    "lessonID": "lesson_122",
+    "surface": "悔やむ",
+    "reading": "悔やむ",
+    "meaningPT": "lamentar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_428_01",
+    "lessonID": "lesson_123",
+    "surface": "曖昧",
+    "reading": "曖昧",
+    "meaningPT": "vago",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_429_02",
+    "lessonID": "lesson_123",
+    "surface": "ぼんやり",
+    "reading": "ぼんやり",
+    "meaningPT": "vagarosamente",
+    "tags": [
+      "adverbio"
+    ]
+  },
+  {
+    "id": "vocab_430_03",
+    "lessonID": "lesson_123",
+    "surface": "省略",
+    "reading": "省略",
+    "meaningPT": "omissao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_431_01",
+    "lessonID": "lesson_124",
+    "surface": "早口",
+    "reading": "早口",
+    "meaningPT": "fala rapida",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_432_02",
+    "lessonID": "lesson_124",
+    "surface": "聞き取り",
+    "reading": "聞き取り",
+    "meaningPT": "compreensao oral",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_433_03",
+    "lessonID": "lesson_124",
+    "surface": "流れ",
+    "reading": "流れ",
+    "meaningPT": "fluxo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_434_01",
+    "lessonID": "lesson_125",
+    "surface": "発表",
+    "reading": "発表",
+    "meaningPT": "apresentacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_435_02",
+    "lessonID": "lesson_125",
+    "surface": "演讲",
+    "reading": "演讲",
+    "meaningPT": "discurso",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_436_03",
+    "lessonID": "lesson_125",
+    "surface": "説明",
+    "reading": "説明",
+    "meaningPT": "explicacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_437_01",
+    "lessonID": "lesson_126",
+    "surface": "登場人物",
+    "reading": "登場人物",
+    "meaningPT": "personagem",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_438_02",
+    "lessonID": "lesson_126",
+    "surface": "心情",
+    "reading": "心情",
+    "meaningPT": "sentimento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_439_03",
+    "lessonID": "lesson_126",
+    "surface": "行動",
+    "reading": "行動",
+    "meaningPT": "acao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_440_01",
+    "lessonID": "lesson_127",
+    "surface": "読み方式的",
+    "reading": "読み方式的",
+    "meaningPT": "maneira de ler",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_441_02",
+    "lessonID": "lesson_127",
+    "surface": "速読",
+    "reading": "速読",
+    "meaningPT": "leitura rapida",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_442_03",
+    "lessonID": "lesson_127",
+    "surface": "精読",
+    "reading": "精読",
+    "meaningPT": "leitura detalhada",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_443_01",
+    "lessonID": "lesson_128",
+    "surface": "対応",
+    "reading": "対応",
+    "meaningPT": "resposta",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_444_02",
+    "lessonID": "lesson_128",
+    "surface": "対処",
+    "reading": "対処",
+    "meaningPT": "lidar com",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_445_03",
+    "lessonID": "lesson_128",
+    "surface": "対応策",
+    "reading": "対応策",
+    "meaningPT": "medida",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_446_01",
+    "lessonID": "lesson_129",
+    "surface": "タメ口",
+    "reading": "タメ口",
+    "meaningPT": "linguagem informal",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_447_02",
+    "lessonID": "lesson_129",
+    "surface": "敬語",
+    "reading": "敬語",
+    "meaningPT": "linguagem honorifica",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_448_03",
+    "lessonID": "lesson_129",
+    "surface": "ビジネス敬語",
+    "reading": "ビジネス敬語",
+    "meaningPT": "business honorific",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_449_01",
+    "lessonID": "lesson_130",
+    "surface": "会話力",
+    "reading": "会話力",
+    "meaningPT": "habilidade conversacional",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_450_02",
+    "lessonID": "lesson_130",
+    "surface": "コミュニケーション",
+    "reading": "コミュニケーション",
+    "meaningPT": "comunicacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_451_01",
+    "lessonID": "lesson_131",
+    "surface": "成長",
+    "reading": "成長",
+    "meaningPT": "crescimento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_452_02",
+    "lessonID": "lesson_131",
+    "surface": "変化",
+    "reading": "変化",
+    "meaningPT": "mudanca",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_453_03",
+    "lessonID": "lesson_131",
+    "surface": "出会い",
+    "reading": "出会い",
+    "meaningPT": "encontro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_454_01",
+    "lessonID": "lesson_132",
+    "surface": " 반대",
+    "reading": " 반대",
+    "meaningPT": "oposicao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_455_02",
+    "lessonID": "lesson_132",
+    "surface": "贊成",
+    "reading": "贊成",
+    "meaningPT": "concordancia",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_456_03",
+    "lessonID": "lesson_132",
+    "surface": "議論",
+    "reading": "議論",
+    "meaningPT": "debate",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_457_01",
+    "lessonID": "lesson_133",
+    "surface": "社会問題",
+    "reading": "社会問題",
+    "meaningPT": "problema social",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_458_02",
+    "lessonID": "lesson_133",
+    "surface": "文化的",
+    "reading": "文化的",
+    "meaningPT": "cultural",
+    "tags": [
+      "adjetivo"
+    ]
+  },
+  {
+    "id": "vocab_459_03",
+    "lessonID": "lesson_133",
+    "surface": "習慣",
+    "reading": "習慣",
+    "meaningPT": "costume",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_460_01",
+    "lessonID": "lesson_134",
+    "surface": "原文",
+    "reading": "原文",
+    "meaningPT": "texto original",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_461_02",
+    "lessonID": "lesson_134",
+    "surface": "翻訳",
+    "reading": "翻訳",
+    "meaningPT": "traducao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_462_03",
+    "lessonID": "lesson_134",
+    "surface": "要約",
+    "reading": "要約",
+    "meaningPT": "resumo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_463_01",
+    "lessonID": "lesson_135",
+    "surface": "自己修正",
+    "reading": "自己修正",
+    "meaningPT": "autocorrecao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_464_02",
+    "lessonID": "lesson_135",
+    "surface": "mistake",
+    "reading": "mistake",
+    "meaningPT": "erro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_465_03",
+    "lessonID": "lesson_135",
+    "surface": "直し",
+    "reading": "直し",
+    "meaningPT": "correcao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_466_01",
+    "lessonID": "lesson_136",
+    "surface": "許容",
+    "reading": "許容",
+    "meaningPT": "tolerancia",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_467_02",
+    "lessonID": "lesson_136",
+    "surface": " ошибка",
+    "reading": " ошибка",
+    "meaningPT": "erro",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_468_03",
+    "lessonID": "lesson_136",
+    "surface": "受け入れる",
+    "reading": "受け入れる",
+    "meaningPT": "aceitar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_469_01",
+    "lessonID": "lesson_137",
+    "surface": "ノイズ",
+    "reading": "ノイズ",
+    "meaningPT": "ruido",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_470_02",
+    "lessonID": "lesson_137",
+    "surface": "聞き漏らし",
+    "reading": "聞き漏らし",
+    "meaningPT": "perder informacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_471_03",
+    "lessonID": "lesson_137",
+    "surface": "雰囲気",
+    "reading": "雰囲気",
+    "meaningPT": "atmosfera",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_472_01",
+    "lessonID": "lesson_138",
+    "surface": "作文",
+    "reading": "作文",
+    "meaningPT": "redacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_473_02",
+    "lessonID": "lesson_138",
+    "surface": "日記",
+    "reading": "日記",
+    "meaningPT": "diario",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_474_03",
+    "lessonID": "lesson_138",
+    "surface": "メール",
+    "reading": "メール",
+    "meaningPT": "e-mail",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_475_01",
+    "lessonID": "lesson_139",
+    "surface": "まとめ",
+    "reading": "まとめ",
+    "meaningPT": "sintese",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_476_02",
+    "lessonID": "lesson_139",
+    "surface": "復習",
+    "reading": "復習",
+    "meaningPT": "revisao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_477_03",
+    "lessonID": "lesson_139",
+    "surface": "完成度",
+    "reading": "完成度",
+    "meaningPT": "completude",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_478_01",
+    "lessonID": "lesson_140",
+    "surface": "卒業",
+    "reading": "卒業",
+    "meaningPT": "formatura",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_479_02",
+    "lessonID": "lesson_140",
+    "surface": " итог",
+    "reading": " итог",
+    "meaningPT": "resultado",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_480_03",
+    "lessonID": "lesson_140",
+    "surface": "達成",
+    "reading": "達成",
+    "meaningPT": "conquista",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_481_01",
+    "lessonID": "lesson_141",
+    "surface": "深い話",
+    "reading": "深い話",
+    "meaningPT": "conversa profunda",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_482_02",
+    "lessonID": "lesson_141",
+    "surface": "本音",
+    "reading": "本音",
+    "meaningPT": "verdadeiro sentimento",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_483_03",
+    "lessonID": "lesson_141",
+    "surface": "打ち明け",
+    "reading": "打ち明け",
+    "meaningPT": "confissao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_484_01",
+    "lessonID": "lesson_142",
+    "surface": "暗黙の了解",
+    "reading": "暗黙の了解",
+    "meaningPT": "entendimento tacito",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_485_02",
+    "lessonID": "lesson_142",
+    "surface": "雰囲気を読む",
+    "reading": "雰囲気を読む",
+    "meaningPT": "ler atmosfera",
+    "tags": [
+      "expressao"
+    ]
+  },
+  {
+    "id": "vocab_486_01",
+    "lessonID": "lesson_143",
+    "surface": "速読術",
+    "reading": "速読術",
+    "meaningPT": "tecnica de leitura rapida",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_487_02",
+    "lessonID": "lesson_143",
+    "surface": "拾い読み",
+    "reading": "拾い読み",
+    "meaningPT": "leitura seletiva",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_488_01",
+    "lessonID": "lesson_144",
+    "surface": "長話",
+    "reading": "長話",
+    "meaningPT": "conversa longa",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_489_02",
+    "lessonID": "lesson_144",
+    "surface": "続く",
+    "reading": "続く",
+    "meaningPT": "continuar falando",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_490_03",
+    "lessonID": "lesson_144",
+    "surface": "聞き上手",
+    "reading": "聞き上手",
+    "meaningPT": "bom ouvinte",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_491_01",
+    "lessonID": "lesson_145",
+    "surface": "振り返り",
+    "reading": "振り返り",
+    "meaningPT": "reflexao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_492_02",
+    "lessonID": "lesson_145",
+    "surface": "自己分析",
+    "reading": "自己分析",
+    "meaningPT": "autoanalise",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_493_03",
+    "lessonID": "lesson_145",
+    "surface": "振り返る",
+    "reading": "振り返る",
+    "meaningPT": "olhar para tras",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_494_01",
+    "lessonID": "lesson_146",
+    "surface": "言語",
+    "reading": "言語",
+    "meaningPT": "lingua",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_495_02",
+    "lessonID": "lesson_146",
+    "surface": "文化的背景",
+    "reading": "文化的背景",
+    "meaningPT": "contexto cultural",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_496_03",
+    "lessonID": "lesson_146",
+    "surface": "視点",
+    "reading": "視点",
+    "meaningPT": "perspectiva",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_497_01",
+    "lessonID": "lesson_147",
+    "surface": "シミュレーション",
+    "reading": "シミュレーション",
+    "meaningPT": "simulacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_498_02",
+    "lessonID": "lesson_147",
+    "surface": "演じ",
+    "reading": "演じ",
+    "meaningPT": "atuar",
+    "tags": [
+      "verbo"
+    ]
+  },
+  {
+    "id": "vocab_499_03",
+    "lessonID": "lesson_147",
+    "surface": "ロールプレイ",
+    "reading": "ロールプレイ",
+    "meaningPT": "role play",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_500_01",
+    "lessonID": "lesson_148",
+    "surface": "自主学習",
+    "reading": "自主学習",
+    "meaningPT": "estudo autonomo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_501_02",
+    "lessonID": "lesson_148",
+    "surface": "勉強法",
+    "reading": "勉強法",
+    "meaningPT": "metodo de estudo",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_502_03",
+    "lessonID": "lesson_148",
+    "surface": "習慣化",
+    "reading": "習慣化",
+    "meaningPT": "criar habito",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_503_01",
+    "lessonID": "lesson_149",
+    "surface": " итог",
+    "reading": " итог",
+    "meaningPT": "resultado final",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_504_02",
+    "lessonID": "lesson_149",
+    "surface": "評価",
+    "reading": "評価",
+    "meaningPT": "avaliacao",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_505_03",
+    "lessonID": "lesson_149",
+    "surface": "卒業テスト",
+    "reading": "卒業テスト",
+    "meaningPT": "teste final",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_506_01",
+    "lessonID": "lesson_150",
+    "surface": "終わり",
+    "reading": "終わり",
+    "meaningPT": "fim",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_507_02",
+    "lessonID": "lesson_150",
+    "surface": "スタート",
+    "reading": "スタート",
+    "meaningPT": "inicio",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_508_03",
+    "lessonID": "lesson_150",
+    "surface": "新たな挑戦",
+    "reading": "新たな挑戦",
+    "meaningPT": "novo desafio",
+    "tags": [
+      "substantivo"
+    ]
+  },
+  {
+    "id": "vocab_509_01",
+    "lessonID": "lesson_005",
+    "surface": "あ",
+    "reading": "あ",
+    "meaningPT": "a",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_510_02",
+    "lessonID": "lesson_005",
+    "surface": "い",
+    "reading": "い",
+    "meaningPT": "i",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_511_03",
+    "lessonID": "lesson_005",
+    "surface": "う",
+    "reading": "う",
+    "meaningPT": "u",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_512_04",
+    "lessonID": "lesson_005",
+    "surface": "え",
+    "reading": "え",
+    "meaningPT": "e",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_513_05",
+    "lessonID": "lesson_005",
+    "surface": "お",
+    "reading": "お",
+    "meaningPT": "o",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_514_06",
+    "lessonID": "lesson_005",
+    "surface": "か",
+    "reading": "か",
+    "meaningPT": "ka",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_515_07",
+    "lessonID": "lesson_005",
+    "surface": "き",
+    "reading": "き",
+    "meaningPT": "ki",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_516_08",
+    "lessonID": "lesson_005",
+    "surface": "く",
+    "reading": "く",
+    "meaningPT": "ku",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_517_09",
+    "lessonID": "lesson_005",
+    "surface": "け",
+    "reading": "け",
+    "meaningPT": "ke",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_518_10",
+    "lessonID": "lesson_005",
+    "surface": "こ",
+    "reading": "こ",
+    "meaningPT": "ko",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_519_11",
+    "lessonID": "lesson_005",
+    "surface": "さ",
+    "reading": "さ",
+    "meaningPT": "sa",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_520_12",
+    "lessonID": "lesson_005",
+    "surface": "し",
+    "reading": "し",
+    "meaningPT": "shi",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_521_13",
+    "lessonID": "lesson_005",
+    "surface": "す",
+    "reading": "す",
+    "meaningPT": "su",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_522_14",
+    "lessonID": "lesson_005",
+    "surface": "せ",
+    "reading": "せ",
+    "meaningPT": "se",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_523_15",
+    "lessonID": "lesson_005",
+    "surface": "そ",
+    "reading": "そ",
+    "meaningPT": "so",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_524_16",
+    "lessonID": "lesson_005",
+    "surface": "た",
+    "reading": "た",
+    "meaningPT": "ta",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_525_17",
+    "lessonID": "lesson_005",
+    "surface": "ち",
+    "reading": "ち",
+    "meaningPT": "chi",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_526_18",
+    "lessonID": "lesson_005",
+    "surface": "つ",
+    "reading": "つ",
+    "meaningPT": "tsu",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_527_19",
+    "lessonID": "lesson_005",
+    "surface": "て",
+    "reading": "て",
+    "meaningPT": "te",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_528_20",
+    "lessonID": "lesson_005",
+    "surface": "と",
+    "reading": "と",
+    "meaningPT": "to",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_529_21",
+    "lessonID": "lesson_005",
+    "surface": "な",
+    "reading": "な",
+    "meaningPT": "na",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_530_22",
+    "lessonID": "lesson_005",
+    "surface": "に",
+    "reading": "に",
+    "meaningPT": "ni",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_531_23",
+    "lessonID": "lesson_005",
+    "surface": "ぬ",
+    "reading": "ぬ",
+    "meaningPT": "nu",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_532_24",
+    "lessonID": "lesson_005",
+    "surface": "ね",
+    "reading": "ね",
+    "meaningPT": "ne",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_533_25",
+    "lessonID": "lesson_005",
+    "surface": "の",
+    "reading": "の",
+    "meaningPT": "no",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_534_26",
+    "lessonID": "lesson_005",
+    "surface": "は",
+    "reading": "は",
+    "meaningPT": "ha",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_535_27",
+    "lessonID": "lesson_005",
+    "surface": "ひ",
+    "reading": "ひ",
+    "meaningPT": "hi",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_536_28",
+    "lessonID": "lesson_005",
+    "surface": "ふ",
+    "reading": "ふ",
+    "meaningPT": "fu",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_537_29",
+    "lessonID": "lesson_005",
+    "surface": "へ",
+    "reading": "へ",
+    "meaningPT": "he",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_538_30",
+    "lessonID": "lesson_005",
+    "surface": "ほ",
+    "reading": "ほ",
+    "meaningPT": "ho",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_539_31",
+    "lessonID": "lesson_005",
+    "surface": "ま",
+    "reading": "ま",
+    "meaningPT": "ma",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_540_32",
+    "lessonID": "lesson_005",
+    "surface": "み",
+    "reading": "み",
+    "meaningPT": "mi",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_541_33",
+    "lessonID": "lesson_005",
+    "surface": "む",
+    "reading": "む",
+    "meaningPT": "mu",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_542_34",
+    "lessonID": "lesson_005",
+    "surface": "め",
+    "reading": "め",
+    "meaningPT": "me",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_543_35",
+    "lessonID": "lesson_005",
+    "surface": "も",
+    "reading": "も",
+    "meaningPT": "mo",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_544_36",
+    "lessonID": "lesson_005",
+    "surface": "や",
+    "reading": "や",
+    "meaningPT": "ya",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_545_37",
+    "lessonID": "lesson_005",
+    "surface": "ゆ",
+    "reading": "ゆ",
+    "meaningPT": "yu",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_546_38",
+    "lessonID": "lesson_005",
+    "surface": "よ",
+    "reading": "よ",
+    "meaningPT": "yo",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_547_39",
+    "lessonID": "lesson_005",
+    "surface": "ら",
+    "reading": "ら",
+    "meaningPT": "ra",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_548_40",
+    "lessonID": "lesson_005",
+    "surface": "り",
+    "reading": "り",
+    "meaningPT": "ri",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_549_41",
+    "lessonID": "lesson_005",
+    "surface": "る",
+    "reading": "る",
+    "meaningPT": "ru",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_550_42",
+    "lessonID": "lesson_005",
+    "surface": "れ",
+    "reading": "れ",
+    "meaningPT": "re",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_551_43",
+    "lessonID": "lesson_005",
+    "surface": "ろ",
+    "reading": "ろ",
+    "meaningPT": "ro",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_552_44",
+    "lessonID": "lesson_005",
+    "surface": "わ",
+    "reading": "わ",
+    "meaningPT": "wa",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_553_45",
+    "lessonID": "lesson_005",
+    "surface": "を",
+    "reading": "を",
+    "meaningPT": "wo",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_554_46",
+    "lessonID": "lesson_005",
+    "surface": "ん",
+    "reading": "ん",
+    "meaningPT": "n",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_555_01",
+    "lessonID": "lesson_013",
+    "surface": "ア",
+    "reading": "ア",
+    "meaningPT": "a",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_556_02",
+    "lessonID": "lesson_013",
+    "surface": "イ",
+    "reading": "イ",
+    "meaningPT": "i",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_557_03",
+    "lessonID": "lesson_013",
+    "surface": "ウ",
+    "reading": "ウ",
+    "meaningPT": "u",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_558_04",
+    "lessonID": "lesson_013",
+    "surface": "エ",
+    "reading": "エ",
+    "meaningPT": "e",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_559_05",
+    "lessonID": "lesson_013",
+    "surface": "オ",
+    "reading": "オ",
+    "meaningPT": "o",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_560_06",
+    "lessonID": "lesson_013",
+    "surface": "カ",
+    "reading": "カ",
+    "meaningPT": "ka",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_561_07",
+    "lessonID": "lesson_013",
+    "surface": "キ",
+    "reading": "キ",
+    "meaningPT": "ki",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_562_08",
+    "lessonID": "lesson_013",
+    "surface": "ク",
+    "reading": "ク",
+    "meaningPT": "ku",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_563_09",
+    "lessonID": "lesson_013",
+    "surface": "ケ",
+    "reading": "ケ",
+    "meaningPT": "ke",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_564_10",
+    "lessonID": "lesson_013",
+    "surface": "コ",
+    "reading": "コ",
+    "meaningPT": "ko",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_565_11",
+    "lessonID": "lesson_013",
+    "surface": "サ",
+    "reading": "サ",
+    "meaningPT": "sa",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_566_12",
+    "lessonID": "lesson_013",
+    "surface": "シ",
+    "reading": "シ",
+    "meaningPT": "shi",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_567_13",
+    "lessonID": "lesson_013",
+    "surface": "ス",
+    "reading": "ス",
+    "meaningPT": "su",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_568_14",
+    "lessonID": "lesson_013",
+    "surface": "セ",
+    "reading": "セ",
+    "meaningPT": "se",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_569_15",
+    "lessonID": "lesson_013",
+    "surface": "ソ",
+    "reading": "ソ",
+    "meaningPT": "so",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_570_16",
+    "lessonID": "lesson_013",
+    "surface": "タ",
+    "reading": "タ",
+    "meaningPT": "ta",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_571_17",
+    "lessonID": "lesson_013",
+    "surface": "チ",
+    "reading": "チ",
+    "meaningPT": "chi",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_572_18",
+    "lessonID": "lesson_013",
+    "surface": "ツ",
+    "reading": "ツ",
+    "meaningPT": "tsu",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_573_19",
+    "lessonID": "lesson_013",
+    "surface": "テ",
+    "reading": "テ",
+    "meaningPT": "te",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_574_20",
+    "lessonID": "lesson_013",
+    "surface": "ト",
+    "reading": "ト",
+    "meaningPT": "to",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_575_21",
+    "lessonID": "lesson_013",
+    "surface": "ナ",
+    "reading": "ナ",
+    "meaningPT": "na",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_576_22",
+    "lessonID": "lesson_013",
+    "surface": "ニ",
+    "reading": "ニ",
+    "meaningPT": "ni",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_577_23",
+    "lessonID": "lesson_013",
+    "surface": "ヌ",
+    "reading": "ヌ",
+    "meaningPT": "nu",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_578_24",
+    "lessonID": "lesson_013",
+    "surface": "ネ",
+    "reading": "ネ",
+    "meaningPT": "ne",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_579_25",
+    "lessonID": "lesson_013",
+    "surface": "ノ",
+    "reading": "ノ",
+    "meaningPT": "no",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_580_26",
+    "lessonID": "lesson_013",
+    "surface": "ハ",
+    "reading": "ハ",
+    "meaningPT": "ha",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_581_27",
+    "lessonID": "lesson_013",
+    "surface": "ヒ",
+    "reading": "ヒ",
+    "meaningPT": "hi",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_582_28",
+    "lessonID": "lesson_013",
+    "surface": "フ",
+    "reading": "フ",
+    "meaningPT": "fu",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_583_29",
+    "lessonID": "lesson_013",
+    "surface": "ヘ",
+    "reading": "ヘ",
+    "meaningPT": "he",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_584_30",
+    "lessonID": "lesson_013",
+    "surface": "ホ",
+    "reading": "ホ",
+    "meaningPT": "ho",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_585_31",
+    "lessonID": "lesson_013",
+    "surface": "マ",
+    "reading": "マ",
+    "meaningPT": "ma",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_586_32",
+    "lessonID": "lesson_013",
+    "surface": "ミ",
+    "reading": "ミ",
+    "meaningPT": "mi",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_587_33",
+    "lessonID": "lesson_013",
+    "surface": "ム",
+    "reading": "ム",
+    "meaningPT": "mu",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_588_34",
+    "lessonID": "lesson_013",
+    "surface": "メ",
+    "reading": "メ",
+    "meaningPT": "me",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_589_35",
+    "lessonID": "lesson_013",
+    "surface": "モ",
+    "reading": "モ",
+    "meaningPT": "mo",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_590_36",
+    "lessonID": "lesson_013",
+    "surface": "ヤ",
+    "reading": "ヤ",
+    "meaningPT": "ya",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_591_37",
+    "lessonID": "lesson_013",
+    "surface": "ユ",
+    "reading": "ユ",
+    "meaningPT": "yu",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_592_38",
+    "lessonID": "lesson_013",
+    "surface": "ヨ",
+    "reading": "ヨ",
+    "meaningPT": "yo",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_593_39",
+    "lessonID": "lesson_013",
+    "surface": "ラ",
+    "reading": "ラ",
+    "meaningPT": "ra",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_594_40",
+    "lessonID": "lesson_013",
+    "surface": "リ",
+    "reading": "リ",
+    "meaningPT": "ri",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_595_41",
+    "lessonID": "lesson_013",
+    "surface": "ル",
+    "reading": "ル",
+    "meaningPT": "ru",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_596_42",
+    "lessonID": "lesson_013",
+    "surface": "レ",
+    "reading": "レ",
+    "meaningPT": "re",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_597_43",
+    "lessonID": "lesson_013",
+    "surface": "ロ",
+    "reading": "ロ",
+    "meaningPT": "ro",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_598_44",
+    "lessonID": "lesson_013",
+    "surface": "ワ",
+    "reading": "ワ",
+    "meaningPT": "wa",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_599_45",
+    "lessonID": "lesson_013",
+    "surface": "ヲ",
+    "reading": "ヲ",
+    "meaningPT": "wo",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "vocab_600_46",
+    "lessonID": "lesson_013",
+    "surface": "ン",
+    "reading": "ン",
+    "meaningPT": "n",
+    "tags": [
+      "katakana"
+    ]
+  },
+  {
+    "id": "grammar_935",
+    "lessonID": "lesson_001",
+    "surface": "は",
+    "reading": "ワ",
+    "meaningPT": "particula de topico",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_936",
+    "lessonID": "lesson_001",
+    "surface": "ガ",
+    "reading": "ガ",
+    "meaningPT": "particula de sujeito",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_937",
+    "lessonID": "lesson_001",
+    "surface": "ヲ",
+    "reading": "ヲ",
+    "meaningPT": "particula de objeto direto",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_938",
+    "lessonID": "lesson_001",
+    "surface": "ニ",
+    "reading": "ニ",
+    "meaningPT": "particula de direcao/local",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_939",
+    "lessonID": "lesson_001",
+    "surface": "デ",
+    "reading": "デ",
+    "meaningPT": "particula locativa/instrumental",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_940",
+    "lessonID": "lesson_001",
+    "surface": "ト",
+    "reading": "ト",
+    "meaningPT": "particula de conjuncao/com",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_941",
+    "lessonID": "lesson_001",
+    "surface": "カラ",
+    "reading": "カラ",
+    "meaningPT": "particula de origem/porque",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_942",
+    "lessonID": "lesson_001",
+    "surface": "マデ",
+    "reading": "マデ",
+    "meaningPT": "particula de limite/ate",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_943",
+    "lessonID": "lesson_001",
+    "surface": "デス",
+    "reading": "デス",
+    "meaningPT": "ser/estar polido",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_944",
+    "lessonID": "lesson_001",
+    "surface": "マス",
+    "reading": "マス",
+    "meaningPT": "final polido",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_945",
+    "lessonID": "lesson_001",
+    "surface": "マセン",
+    "reading": "マセン",
+    "meaningPT": "negacao polida",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_946",
+    "lessonID": "lesson_001",
+    "surface": "マديات",
+    "reading": "マديات",
+    "meaningPT": "passado polido",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_947",
+    "lessonID": "lesson_001",
+    "surface": "タイ",
+    "reading": "タイ",
+    "meaningPT": "querer fazer",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_948",
+    "lessonID": "lesson_001",
+    "surface": "テイル",
+    "reading": "テイル",
+    "meaningPT": "progressivo/continuado",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_949",
+    "lessonID": "lesson_001",
+    "surface": "ナイ",
+    "reading": "ナイ",
+    "meaningPT": "negacao",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_950",
+    "lessonID": "lesson_001",
+    "surface": "テイル",
+    "reading": "テイル",
+    "meaningPT": "fazendo",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_951",
+    "lessonID": "lesson_001",
+    "surface": "タ",
+    "reading": "タ",
+    "meaningPT": "passado",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_952",
+    "lessonID": "lesson_001",
+    "surface": "スニマセン",
+    "reading": "スニマセン",
+    "meaningPT": "desculpe",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_953",
+    "lessonID": "lesson_001",
+    "surface": "アリガトウゴザイマス",
+    "reading": "アリガトウゴザイマス",
+    "meaningPT": "obrado",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "grammar_954",
+    "lessonID": "lesson_001",
+    "surface": "ワカリマ赛后",
+    "reading": "ワカリマ赛后",
+    "meaningPT": "entendi",
+    "tags": [
+      "grammar"
+    ]
+  },
+  {
+    "id": "vocab_004_01",
+    "lessonID": "lesson_004",
+    "surface": "はい",
+    "reading": "はい",
+    "meaningPT": "sim",
+    "tags": [
+      "basico"
+    ]
+  },
+  {
+    "id": "vocab_004_02",
+    "lessonID": "lesson_004",
+    "surface": "いいえ",
+    "reading": "いいえ",
+    "meaningPT": "nao",
+    "tags": [
+      "basico"
+    ]
+  },
+  {
+    "id": "vocab_004_03",
+    "lessonID": "lesson_004",
+    "surface": "ありがとう",
+    "reading": "ありがとう",
+    "meaningPT": "obrigado",
+    "tags": [
+      "basico"
+    ]
+  },
+  {
+    "id": "vocab_004_04",
+    "lessonID": "lesson_004",
+    "surface": "すみません",
+    "reading": "すみません",
+    "meaningPT": "desculpe",
+    "tags": [
+      "basico"
+    ]
+  },
+  {
+    "id": "vocab_005_01",
+    "lessonID": "lesson_005",
+    "surface": "あめ",
+    "reading": "あめ",
+    "meaningPT": "chuva",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_005_02",
+    "lessonID": "lesson_005",
+    "surface": "かみ",
+    "reading": "かみ",
+    "meaningPT": "papel",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_005_03",
+    "lessonID": "lesson_005",
+    "surface": "みず",
+    "reading": "みず",
+    "meaningPT": "agua",
+    "tags": [
+      "hiragana"
+    ]
+  },
+  {
+    "id": "vocab_006_04",
+    "lessonID": "lesson_006",
+    "surface": "ひと",
+    "reading": "ひと",
+    "meaningPT": "pessoa",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_007_03",
+    "lessonID": "lesson_007",
+    "surface": "みせ",
+    "reading": "みせ",
+    "meaningPT": "loja",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_007_04",
+    "lessonID": "lesson_007",
+    "surface": "はし",
+    "reading": "はish",
+    "meaningPT": "hashi (pau)",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_008_04",
+    "lessonID": "lesson_008",
+    "surface": "ほん",
+    "reading": "ほん",
+    "meaningPT": "livro",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_009_03",
+    "lessonID": "lesson_009",
+    "surface": "にほん",
+    "reading": "にほん",
+    "meaningPT": "Japao",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_012_01",
+    "lessonID": "lesson_012",
+    "surface": "おんな",
+    "reading": "おんな",
+    "meaningPT": "mulher",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_012_02",
+    "lessonID": "lesson_012",
+    "surface": "おとこ",
+    "reading": "おとこ",
+    "meaningPT": "homem",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_012_03",
+    "lessonID": "lesson_012",
+    "surface": "かれ",
+    "reading": "かれ",
+    "meaningPT": "ele",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_014_01",
+    "lessonID": "lesson_014",
+    "surface": "がっこう",
+    "reading": "がっこう",
+    "meaningPT": "escola",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_014_02",
+    "lessonID": "lesson_014",
+    "surface": "ぎんこう",
+    "reading": "ぎんこう",
+    "meaningPT": "banco",
+    "tags": [
+      "vocabulario"
+    ]
+  },
+  {
+    "id": "vocab_014_03",
+    "lessonID": "lesson_014",
+    "surface": "びょういん",
+    "reading": "びょういん",
+    "meaningPT": "hospital",
+    "tags": [
+      "vocabulario"
+    ]
+  }
+]

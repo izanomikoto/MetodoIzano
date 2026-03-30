@@ -1,0 +1,52 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.xcworkspace
+!default.xcworkspace
+
+# Swift Package Manager
+.swiftpm/
+
+# CocoaPods
+Pods/
+
+# Logs
+*.log
+
+# Node (if needed)
+node_modules/
+dist/
+release/
+
+# Agent rules and cache
+.agent/
+.cache/
+
+# Course materials and references
+Curso_Japones_Definitivo_v2.pdf
+referência/
+Material\ Curso\ Linguagem\ Japonesa/
+
+# macOS
+*.dmg
+*.pkg
+
+# IDE
+.idea/
+.vscode/
+
+# Tools (XcodeGen)
+tools/
+
+# Legacy and manuscripts
+Legacy/
+Manuscrito_Completo/
+
+# Reference materials
+Metodo_IZANO_Mapa_150_Licoes.md
+Metodo_IZANO_Manuscrito_Base.md
+IZANOApp_Scaffold.md

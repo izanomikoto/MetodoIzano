@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "kanji_0081",
+    "character": "⻌",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ⻌"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_041"
+    ],
+    "strokeAssetID": "02ecc",
+    "reviewRank": 81
+  },
+  {
+    "id": "kanji_0082",
+    "character": "⻏",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ⻏"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_041"
+    ],
+    "strokeAssetID": "02ecf",
+    "reviewRank": 82
+  },
+  {
+    "id": "kanji_0083",
+    "character": "⻖",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ⻖"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_042"
+    ],
+    "strokeAssetID": "02ed6",
+    "reviewRank": 83
+  },
+  {
+    "id": "kanji_0084",
+    "character": "、",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji 、"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_042"
+    ],
+    "strokeAssetID": "03001",
+    "reviewRank": 84
+  },
+  {
+    "id": "kanji_0085",
+    "character": "。",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji 。"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_043"
+    ],
+    "strokeAssetID": "03002",
+    "reviewRank": 85
+  },
+  {
+    "id": "kanji_0086",
+    "character": "々",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji 々"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_043"
+    ],
+    "strokeAssetID": "03005",
+    "reviewRank": 86
+  },
+  {
+    "id": "kanji_0087",
+    "character": "〆",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji 〆"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_044"
+    ],
+    "strokeAssetID": "03006",
+    "reviewRank": 87
+  },
+  {
+    "id": "kanji_0088",
+    "character": "ぁ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぁ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_044"
+    ],
+    "strokeAssetID": "03041",
+    "reviewRank": 88
+  },
+  {
+    "id": "kanji_0089",
+    "character": "あ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji あ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_045"
+    ],
+    "strokeAssetID": "03042",
+    "reviewRank": 89
+  },
+  {
+    "id": "kanji_0090",
+    "character": "ぃ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぃ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_045"
+    ],
+    "strokeAssetID": "03043",
+    "reviewRank": 90
+  },
+  {
+    "id": "kanji_0091",
+    "character": "い",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji い"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_046"
+    ],
+    "strokeAssetID": "03044",
+    "reviewRank": 91
+  },
+  {
+    "id": "kanji_0092",
+    "character": "ぅ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぅ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_046"
+    ],
+    "strokeAssetID": "03045",
+    "reviewRank": 92
+  },
+  {
+    "id": "kanji_0093",
+    "character": "う",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji う"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_047"
+    ],
+    "strokeAssetID": "03046",
+    "reviewRank": 93
+  },
+  {
+    "id": "kanji_0094",
+    "character": "ぇ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぇ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_047"
+    ],
+    "strokeAssetID": "03047",
+    "reviewRank": 94
+  },
+  {
+    "id": "kanji_0095",
+    "character": "え",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji え"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_048"
+    ],
+    "strokeAssetID": "03048",
+    "reviewRank": 95
+  },
+  {
+    "id": "kanji_0096",
+    "character": "ぉ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぉ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_048"
+    ],
+    "strokeAssetID": "03049",
+    "reviewRank": 96
+  },
+  {
+    "id": "kanji_0097",
+    "character": "お",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji お"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "0304a",
+    "reviewRank": 97
+  },
+  {
+    "id": "kanji_0098",
+    "character": "か",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji か"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_049"
+    ],
+    "strokeAssetID": "0304b",
+    "reviewRank": 98
+  },
+  {
+    "id": "kanji_0099",
+    "character": "が",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji が"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_050"
+    ],
+    "strokeAssetID": "0304c",
+    "reviewRank": 99
+  },
+  {
+    "id": "kanji_0100",
+    "character": "き",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji き"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_050"
+    ],
+    "strokeAssetID": "0304d",
+    "reviewRank": 100
+  },
+  {
+    "id": "kanji_0101",
+    "character": "ぎ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぎ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "0304e",
+    "reviewRank": 101
+  },
+  {
+    "id": "kanji_0102",
+    "character": "く",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji く"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_051"
+    ],
+    "strokeAssetID": "0304f",
+    "reviewRank": 102
+  },
+  {
+    "id": "kanji_0103",
+    "character": "ぐ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぐ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_052"
+    ],
+    "strokeAssetID": "03050",
+    "reviewRank": 103
+  },
+  {
+    "id": "kanji_0104",
+    "character": "け",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji け"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_052"
+    ],
+    "strokeAssetID": "03051",
+    "reviewRank": 104
+  },
+  {
+    "id": "kanji_0105",
+    "character": "げ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji げ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_053"
+    ],
+    "strokeAssetID": "03052",
+    "reviewRank": 105
+  },
+  {
+    "id": "kanji_0106",
+    "character": "こ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji こ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_053"
+    ],
+    "strokeAssetID": "03053",
+    "reviewRank": 106
+  },
+  {
+    "id": "kanji_0107",
+    "character": "ご",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ご"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_054"
+    ],
+    "strokeAssetID": "03054",
+    "reviewRank": 107
+  },
+  {
+    "id": "kanji_0108",
+    "character": "さ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji さ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_054"
+    ],
+    "strokeAssetID": "03055",
+    "reviewRank": 108
+  },
+  {
+    "id": "kanji_0109",
+    "character": "ざ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ざ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_055"
+    ],
+    "strokeAssetID": "03056",
+    "reviewRank": 109
+  },
+  {
+    "id": "kanji_0110",
+    "character": "し",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji し"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_055"
+    ],
+    "strokeAssetID": "03057",
+    "reviewRank": 110
+  },
+  {
+    "id": "kanji_0111",
+    "character": "じ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji じ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_056"
+    ],
+    "strokeAssetID": "03058",
+    "reviewRank": 111
+  },
+  {
+    "id": "kanji_0112",
+    "character": "す",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji す"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_056"
+    ],
+    "strokeAssetID": "03059",
+    "reviewRank": 112
+  },
+  {
+    "id": "kanji_0113",
+    "character": "ず",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ず"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_057"
+    ],
+    "strokeAssetID": "0305a",
+    "reviewRank": 113
+  },
+  {
+    "id": "kanji_0114",
+    "character": "せ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji せ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_057"
+    ],
+    "strokeAssetID": "0305b",
+    "reviewRank": 114
+  },
+  {
+    "id": "kanji_0115",
+    "character": "ぜ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぜ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_058"
+    ],
+    "strokeAssetID": "0305c",
+    "reviewRank": 115
+  },
+  {
+    "id": "kanji_0116",
+    "character": "そ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji そ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_058"
+    ],
+    "strokeAssetID": "0305d",
+    "reviewRank": 116
+  },
+  {
+    "id": "kanji_0117",
+    "character": "ぞ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぞ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_059"
+    ],
+    "strokeAssetID": "0305e",
+    "reviewRank": 117
+  },
+  {
+    "id": "kanji_0118",
+    "character": "た",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji た"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_059"
+    ],
+    "strokeAssetID": "0305f",
+    "reviewRank": 118
+  },
+  {
+    "id": "kanji_0119",
+    "character": "だ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji だ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_060"
+    ],
+    "strokeAssetID": "03060",
+    "reviewRank": 119
+  },
+  {
+    "id": "kanji_0120",
+    "character": "ち",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ち"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_060"
+    ],
+    "strokeAssetID": "03061",
+    "reviewRank": 120
+  },
+  {
+    "id": "kanji_0121",
+    "character": "ぢ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぢ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_061"
+    ],
+    "strokeAssetID": "03062",
+    "reviewRank": 121
+  },
+  {
+    "id": "kanji_0122",
+    "character": "っ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji っ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_061"
+    ],
+    "strokeAssetID": "03063",
+    "reviewRank": 122
+  },
+  {
+    "id": "kanji_0123",
+    "character": "つ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji つ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_062"
+    ],
+    "strokeAssetID": "03064",
+    "reviewRank": 123
+  },
+  {
+    "id": "kanji_0124",
+    "character": "づ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji づ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_062"
+    ],
+    "strokeAssetID": "03065",
+    "reviewRank": 124
+  },
+  {
+    "id": "kanji_0125",
+    "character": "て",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji て"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_063"
+    ],
+    "strokeAssetID": "03066",
+    "reviewRank": 125
+  },
+  {
+    "id": "kanji_0126",
+    "character": "で",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji で"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_063"
+    ],
+    "strokeAssetID": "03067",
+    "reviewRank": 126
+  },
+  {
+    "id": "kanji_0127",
+    "character": "と",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji と"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_064"
+    ],
+    "strokeAssetID": "03068",
+    "reviewRank": 127
+  },
+  {
+    "id": "kanji_0128",
+    "character": "ど",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ど"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_064"
+    ],
+    "strokeAssetID": "03069",
+    "reviewRank": 128
+  },
+  {
+    "id": "kanji_0129",
+    "character": "な",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji な"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_065"
+    ],
+    "strokeAssetID": "0306a",
+    "reviewRank": 129
+  },
+  {
+    "id": "kanji_0130",
+    "character": "に",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji に"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_065"
+    ],
+    "strokeAssetID": "0306b",
+    "reviewRank": 130
+  },
+  {
+    "id": "kanji_0131",
+    "character": "ぬ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぬ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_066"
+    ],
+    "strokeAssetID": "0306c",
+    "reviewRank": 131
+  },
+  {
+    "id": "kanji_0132",
+    "character": "ね",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ね"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_066"
+    ],
+    "strokeAssetID": "0306d",
+    "reviewRank": 132
+  },
+  {
+    "id": "kanji_0133",
+    "character": "の",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji の"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_067"
+    ],
+    "strokeAssetID": "0306e",
+    "reviewRank": 133
+  },
+  {
+    "id": "kanji_0134",
+    "character": "は",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji は"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_067"
+    ],
+    "strokeAssetID": "0306f",
+    "reviewRank": 134
+  },
+  {
+    "id": "kanji_0135",
+    "character": "ば",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ば"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_068"
+    ],
+    "strokeAssetID": "03070",
+    "reviewRank": 135
+  },
+  {
+    "id": "kanji_0136",
+    "character": "ぱ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぱ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_068"
+    ],
+    "strokeAssetID": "03071",
+    "reviewRank": 136
+  },
+  {
+    "id": "kanji_0137",
+    "character": "ひ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ひ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_069"
+    ],
+    "strokeAssetID": "03072",
+    "reviewRank": 137
+  },
+  {
+    "id": "kanji_0138",
+    "character": "び",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji び"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_069"
+    ],
+    "strokeAssetID": "03073",
+    "reviewRank": 138
+  },
+  {
+    "id": "kanji_0139",
+    "character": "ぴ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぴ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_070"
+    ],
+    "strokeAssetID": "03074",
+    "reviewRank": 139
+  },
+  {
+    "id": "kanji_0140",
+    "character": "ふ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ふ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_070"
+    ],
+    "strokeAssetID": "03075",
+    "reviewRank": 140
+  },
+  {
+    "id": "kanji_0141",
+    "character": "ぶ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぶ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_071"
+    ],
+    "strokeAssetID": "03076",
+    "reviewRank": 141
+  },
+  {
+    "id": "kanji_0142",
+    "character": "ぷ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぷ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_071"
+    ],
+    "strokeAssetID": "03077",
+    "reviewRank": 142
+  },
+  {
+    "id": "kanji_0143",
+    "character": "へ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji へ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_072"
+    ],
+    "strokeAssetID": "03078",
+    "reviewRank": 143
+  },
+  {
+    "id": "kanji_0144",
+    "character": "べ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji べ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_072"
+    ],
+    "strokeAssetID": "03079",
+    "reviewRank": 144
+  },
+  {
+    "id": "kanji_0145",
+    "character": "ぺ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぺ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_073"
+    ],
+    "strokeAssetID": "0307a",
+    "reviewRank": 145
+  },
+  {
+    "id": "kanji_0146",
+    "character": "ほ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ほ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_073"
+    ],
+    "strokeAssetID": "0307b",
+    "reviewRank": 146
+  },
+  {
+    "id": "kanji_0147",
+    "character": "ぼ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぼ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_074"
+    ],
+    "strokeAssetID": "0307c",
+    "reviewRank": 147
+  },
+  {
+    "id": "kanji_0148",
+    "character": "ぽ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ぽ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_074"
+    ],
+    "strokeAssetID": "0307d",
+    "reviewRank": 148
+  },
+  {
+    "id": "kanji_0149",
+    "character": "ま",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ま"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_075"
+    ],
+    "strokeAssetID": "0307e",
+    "reviewRank": 149
+  },
+  {
+    "id": "kanji_0150",
+    "character": "み",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji み"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_075"
+    ],
+    "strokeAssetID": "0307f",
+    "reviewRank": 150
+  },
+  {
+    "id": "kanji_0151",
+    "character": "む",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji む"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_076"
+    ],
+    "strokeAssetID": "03080",
+    "reviewRank": 151
+  },
+  {
+    "id": "kanji_0152",
+    "character": "め",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji め"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_076"
+    ],
+    "strokeAssetID": "03081",
+    "reviewRank": 152
+  },
+  {
+    "id": "kanji_0153",
+    "character": "も",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji も"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_077"
+    ],
+    "strokeAssetID": "03082",
+    "reviewRank": 153
+  },
+  {
+    "id": "kanji_0154",
+    "character": "ゃ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゃ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_077"
+    ],
+    "strokeAssetID": "03083",
+    "reviewRank": 154
+  },
+  {
+    "id": "kanji_0155",
+    "character": "や",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji や"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_078"
+    ],
+    "strokeAssetID": "03084",
+    "reviewRank": 155
+  },
+  {
+    "id": "kanji_0156",
+    "character": "ゅ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゅ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_078"
+    ],
+    "strokeAssetID": "03085",
+    "reviewRank": 156
+  },
+  {
+    "id": "kanji_0157",
+    "character": "ゆ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゆ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_079"
+    ],
+    "strokeAssetID": "03086",
+    "reviewRank": 157
+  },
+  {
+    "id": "kanji_0158",
+    "character": "ょ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ょ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_079"
+    ],
+    "strokeAssetID": "03087",
+    "reviewRank": 158
+  },
+  {
+    "id": "kanji_0159",
+    "character": "よ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji よ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_080"
+    ],
+    "strokeAssetID": "03088",
+    "reviewRank": 159
+  },
+  {
+    "id": "kanji_0160",
+    "character": "ら",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ら"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_080"
+    ],
+    "strokeAssetID": "03089",
+    "reviewRank": 160
+  },
+  {
+    "id": "kanji_0161",
+    "character": "り",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji り"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_081"
+    ],
+    "strokeAssetID": "0308a",
+    "reviewRank": 161
+  },
+  {
+    "id": "kanji_0162",
+    "character": "る",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji る"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_081"
+    ],
+    "strokeAssetID": "0308b",
+    "reviewRank": 162
+  },
+  {
+    "id": "kanji_0163",
+    "character": "れ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji れ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_082"
+    ],
+    "strokeAssetID": "0308c",
+    "reviewRank": 163
+  },
+  {
+    "id": "kanji_0164",
+    "character": "ろ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ろ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_082"
+    ],
+    "strokeAssetID": "0308d",
+    "reviewRank": 164
+  },
+  {
+    "id": "kanji_0165",
+    "character": "ゎ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゎ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_083"
+    ],
+    "strokeAssetID": "0308e",
+    "reviewRank": 165
+  },
+  {
+    "id": "kanji_0166",
+    "character": "わ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji わ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_083"
+    ],
+    "strokeAssetID": "0308f",
+    "reviewRank": 166
+  },
+  {
+    "id": "kanji_0167",
+    "character": "ゐ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゐ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_084"
+    ],
+    "strokeAssetID": "03090",
+    "reviewRank": 167
+  },
+  {
+    "id": "kanji_0168",
+    "character": "ゑ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゑ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_084"
+    ],
+    "strokeAssetID": "03091",
+    "reviewRank": 168
+  },
+  {
+    "id": "kanji_0169",
+    "character": "を",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji を"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_085"
+    ],
+    "strokeAssetID": "03092",
+    "reviewRank": 169
+  },
+  {
+    "id": "kanji_0170",
+    "character": "ん",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ん"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_085"
+    ],
+    "strokeAssetID": "03093",
+    "reviewRank": 170
+  },
+  {
+    "id": "kanji_0171",
+    "character": "ゔ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゔ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_086"
+    ],
+    "strokeAssetID": "03094",
+    "reviewRank": 171
+  },
+  {
+    "id": "kanji_0172",
+    "character": "ゕ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゕ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_086"
+    ],
+    "strokeAssetID": "03095",
+    "reviewRank": 172
+  },
+  {
+    "id": "kanji_0173",
+    "character": "ゖ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゖ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_087"
+    ],
+    "strokeAssetID": "03096",
+    "reviewRank": 173
+  },
+  {
+    "id": "kanji_0174",
+    "character": "゛",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゛"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_087"
+    ],
+    "strokeAssetID": "0309b",
+    "reviewRank": 174
+  },
+  {
+    "id": "kanji_0175",
+    "character": "゜",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゜"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_088"
+    ],
+    "strokeAssetID": "0309c",
+    "reviewRank": 175
+  },
+  {
+    "id": "kanji_0176",
+    "character": "ゝ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゝ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_088"
+    ],
+    "strokeAssetID": "0309d",
+    "reviewRank": 176
+  },
+  {
+    "id": "kanji_0177",
+    "character": "ゞ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゞ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_089"
+    ],
+    "strokeAssetID": "0309e",
+    "reviewRank": 177
+  },
+  {
+    "id": "kanji_0178",
+    "character": "ァ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ァ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_089"
+    ],
+    "strokeAssetID": "030a1",
+    "reviewRank": 178
+  },
+  {
+    "id": "kanji_0179",
+    "character": "ア",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ア"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_090"
+    ],
+    "strokeAssetID": "030a2",
+    "reviewRank": 179
+  },
+  {
+    "id": "kanji_0180",
+    "character": "ィ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ィ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_090"
+    ],
+    "strokeAssetID": "030a3",
+    "reviewRank": 180
+  },
+  {
+    "id": "kanji_0181",
+    "character": "イ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji イ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_091"
+    ],
+    "strokeAssetID": "030a4",
+    "reviewRank": 181
+  },
+  {
+    "id": "kanji_0182",
+    "character": "ゥ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゥ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_091"
+    ],
+    "strokeAssetID": "030a5",
+    "reviewRank": 182
+  },
+  {
+    "id": "kanji_0183",
+    "character": "ウ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ウ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_092"
+    ],
+    "strokeAssetID": "030a6",
+    "reviewRank": 183
+  },
+  {
+    "id": "kanji_0184",
+    "character": "ェ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ェ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_092"
+    ],
+    "strokeAssetID": "030a7",
+    "reviewRank": 184
+  },
+  {
+    "id": "kanji_0185",
+    "character": "エ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji エ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_093"
+    ],
+    "strokeAssetID": "030a8",
+    "reviewRank": 185
+  },
+  {
+    "id": "kanji_0186",
+    "character": "ォ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ォ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_093"
+    ],
+    "strokeAssetID": "030a9",
+    "reviewRank": 186
+  },
+  {
+    "id": "kanji_0187",
+    "character": "オ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji オ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_094"
+    ],
+    "strokeAssetID": "030aa",
+    "reviewRank": 187
+  },
+  {
+    "id": "kanji_0188",
+    "character": "カ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji カ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_094"
+    ],
+    "strokeAssetID": "030ab",
+    "reviewRank": 188
+  },
+  {
+    "id": "kanji_0189",
+    "character": "ガ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ガ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_095"
+    ],
+    "strokeAssetID": "030ac",
+    "reviewRank": 189
+  },
+  {
+    "id": "kanji_0190",
+    "character": "キ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji キ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_095"
+    ],
+    "strokeAssetID": "030ad",
+    "reviewRank": 190
+  },
+  {
+    "id": "kanji_0191",
+    "character": "ギ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ギ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_096"
+    ],
+    "strokeAssetID": "030ae",
+    "reviewRank": 191
+  },
+  {
+    "id": "kanji_0192",
+    "character": "ク",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ク"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_096"
+    ],
+    "strokeAssetID": "030af",
+    "reviewRank": 192
+  },
+  {
+    "id": "kanji_0193",
+    "character": "グ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji グ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_097"
+    ],
+    "strokeAssetID": "030b0",
+    "reviewRank": 193
+  },
+  {
+    "id": "kanji_0194",
+    "character": "ケ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ケ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_097"
+    ],
+    "strokeAssetID": "030b1",
+    "reviewRank": 194
+  },
+  {
+    "id": "kanji_0195",
+    "character": "ゲ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゲ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_098"
+    ],
+    "strokeAssetID": "030b2",
+    "reviewRank": 195
+  },
+  {
+    "id": "kanji_0196",
+    "character": "コ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji コ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_098"
+    ],
+    "strokeAssetID": "030b3",
+    "reviewRank": 196
+  },
+  {
+    "id": "kanji_0197",
+    "character": "ゴ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゴ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_099"
+    ],
+    "strokeAssetID": "030b4",
+    "reviewRank": 197
+  },
+  {
+    "id": "kanji_0198",
+    "character": "サ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji サ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_099"
+    ],
+    "strokeAssetID": "030b5",
+    "reviewRank": 198
+  },
+  {
+    "id": "kanji_0199",
+    "character": "ザ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ザ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_100"
+    ],
+    "strokeAssetID": "030b6",
+    "reviewRank": 199
+  },
+  {
+    "id": "kanji_0200",
+    "character": "シ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji シ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_100"
+    ],
+    "strokeAssetID": "030b7",
+    "reviewRank": 200
+  },
+  {
+    "id": "kanji_0201",
+    "character": "ジ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ジ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_101"
+    ],
+    "strokeAssetID": "030b8",
+    "reviewRank": 201
+  },
+  {
+    "id": "kanji_0202",
+    "character": "ス",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ス"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_101"
+    ],
+    "strokeAssetID": "030b9",
+    "reviewRank": 202
+  },
+  {
+    "id": "kanji_0203",
+    "character": "ズ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ズ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_102"
+    ],
+    "strokeAssetID": "030ba",
+    "reviewRank": 203
+  },
+  {
+    "id": "kanji_0204",
+    "character": "セ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji セ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_102"
+    ],
+    "strokeAssetID": "030bb",
+    "reviewRank": 204
+  },
+  {
+    "id": "kanji_0205",
+    "character": "ゼ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゼ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_103"
+    ],
+    "strokeAssetID": "030bc",
+    "reviewRank": 205
+  },
+  {
+    "id": "kanji_0206",
+    "character": "ソ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ソ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_103"
+    ],
+    "strokeAssetID": "030bd",
+    "reviewRank": 206
+  },
+  {
+    "id": "kanji_0207",
+    "character": "ゾ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ゾ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_104"
+    ],
+    "strokeAssetID": "030be",
+    "reviewRank": 207
+  },
+  {
+    "id": "kanji_0208",
+    "character": "タ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji タ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_104"
+    ],
+    "strokeAssetID": "030bf",
+    "reviewRank": 208
+  },
+  {
+    "id": "kanji_0209",
+    "character": "ダ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ダ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_105"
+    ],
+    "strokeAssetID": "030c0",
+    "reviewRank": 209
+  },
+  {
+    "id": "kanji_0210",
+    "character": "チ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji チ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_105"
+    ],
+    "strokeAssetID": "030c1",
+    "reviewRank": 210
+  },
+  {
+    "id": "kanji_0211",
+    "character": "ヂ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ヂ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_106"
+    ],
+    "strokeAssetID": "030c2",
+    "reviewRank": 211
+  },
+  {
+    "id": "kanji_0212",
+    "character": "ッ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ッ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_106"
+    ],
+    "strokeAssetID": "030c3",
+    "reviewRank": 212
+  },
+  {
+    "id": "kanji_0213",
+    "character": "ツ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ツ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_107"
+    ],
+    "strokeAssetID": "030c4",
+    "reviewRank": 213
+  },
+  {
+    "id": "kanji_0214",
+    "character": "ヅ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ヅ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_107"
+    ],
+    "strokeAssetID": "030c5",
+    "reviewRank": 214
+  },
+  {
+    "id": "kanji_0215",
+    "character": "テ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji テ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_108"
+    ],
+    "strokeAssetID": "030c6",
+    "reviewRank": 215
+  },
+  {
+    "id": "kanji_0216",
+    "character": "デ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji デ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_108"
+    ],
+    "strokeAssetID": "030c7",
+    "reviewRank": 216
+  },
+  {
+    "id": "kanji_0217",
+    "character": "ト",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ト"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_109"
+    ],
+    "strokeAssetID": "030c8",
+    "reviewRank": 217
+  },
+  {
+    "id": "kanji_0218",
+    "character": "ド",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ド"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_109"
+    ],
+    "strokeAssetID": "030c9",
+    "reviewRank": 218
+  },
+  {
+    "id": "kanji_0219",
+    "character": "ナ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ナ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_110"
+    ],
+    "strokeAssetID": "030ca",
+    "reviewRank": 219
+  },
+  {
+    "id": "kanji_0220",
+    "character": "ニ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ニ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_110"
+    ],
+    "strokeAssetID": "030cb",
+    "reviewRank": 220
+  },
+  {
+    "id": "kanji_0221",
+    "character": "ヌ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ヌ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_111"
+    ],
+    "strokeAssetID": "030cc",
+    "reviewRank": 221
+  },
+  {
+    "id": "kanji_0222",
+    "character": "ネ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ネ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_111"
+    ],
+    "strokeAssetID": "030cd",
+    "reviewRank": 222
+  },
+  {
+    "id": "kanji_0223",
+    "character": "ノ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ノ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_112"
+    ],
+    "strokeAssetID": "030ce",
+    "reviewRank": 223
+  },
+  {
+    "id": "kanji_0224",
+    "character": "ハ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ハ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_112"
+    ],
+    "strokeAssetID": "030cf",
+    "reviewRank": 224
+  },
+  {
+    "id": "kanji_0225",
+    "character": "バ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji バ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_113"
+    ],
+    "strokeAssetID": "030d0",
+    "reviewRank": 225
+  },
+  {
+    "id": "kanji_0226",
+    "character": "パ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji パ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_113"
+    ],
+    "strokeAssetID": "030d1",
+    "reviewRank": 226
+  },
+  {
+    "id": "kanji_0227",
+    "character": "ヒ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ヒ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_114"
+    ],
+    "strokeAssetID": "030d2",
+    "reviewRank": 227
+  },
+  {
+    "id": "kanji_0228",
+    "character": "ビ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ビ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_114"
+    ],
+    "strokeAssetID": "030d3",
+    "reviewRank": 228
+  },
+  {
+    "id": "kanji_0229",
+    "character": "ピ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ピ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_115"
+    ],
+    "strokeAssetID": "030d4",
+    "reviewRank": 229
+  },
+  {
+    "id": "kanji_0230",
+    "character": "フ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji フ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_115"
+    ],
+    "strokeAssetID": "030d5",
+    "reviewRank": 230
+  },
+  {
+    "id": "kanji_0231",
+    "character": "ブ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ブ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_116"
+    ],
+    "strokeAssetID": "030d6",
+    "reviewRank": 231
+  },
+  {
+    "id": "kanji_0232",
+    "character": "プ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji プ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_116"
+    ],
+    "strokeAssetID": "030d7",
+    "reviewRank": 232
+  },
+  {
+    "id": "kanji_0233",
+    "character": "ヘ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ヘ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_117"
+    ],
+    "strokeAssetID": "030d8",
+    "reviewRank": 233
+  },
+  {
+    "id": "kanji_0234",
+    "character": "ベ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ベ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_117"
+    ],
+    "strokeAssetID": "030d9",
+    "reviewRank": 234
+  },
+  {
+    "id": "kanji_0235",
+    "character": "ペ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ペ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_118"
+    ],
+    "strokeAssetID": "030da",
+    "reviewRank": 235
+  },
+  {
+    "id": "kanji_0236",
+    "character": "ホ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ホ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_118"
+    ],
+    "strokeAssetID": "030db",
+    "reviewRank": 236
+  },
+  {
+    "id": "kanji_0237",
+    "character": "ボ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ボ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_119"
+    ],
+    "strokeAssetID": "030dc",
+    "reviewRank": 237
+  },
+  {
+    "id": "kanji_0238",
+    "character": "ポ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ポ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_119"
+    ],
+    "strokeAssetID": "030dd",
+    "reviewRank": 238
+  },
+  {
+    "id": "kanji_0239",
+    "character": "マ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji マ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_120"
+    ],
+    "strokeAssetID": "030de",
+    "reviewRank": 239
+  },
+  {
+    "id": "kanji_0240",
+    "character": "ミ",
+    "jlptLevel": "N4",
+    "meanings": [
+      "Kanji ミ"
+    ],
+    "onyomi": [],
+    "kunyomi": [],
+    "lessonIDs": [
+      "lesson_120"
+    ],
+    "strokeAssetID": "030df",
+    "reviewRank": 240
+  }
+]

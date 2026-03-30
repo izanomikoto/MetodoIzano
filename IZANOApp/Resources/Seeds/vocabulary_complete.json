@@ -1,0 +1,48 @@
+[
+  {"id": "vocab_001_01", "lessonID": "lesson_001", "surface": "はい", "reading": "はい", "meaningPT": "sim", "tags": ["resposta", "básico"]},
+  {"id": "vocab_001_02", "lessonID": "lesson_001", "surface": "いいえ", "reading": "いいえ", "meaningPT": "não", "tags": ["resposta", "básico"]},
+  {"id": "vocab_001_03", "lessonID": "lesson_001", "surface": "わかります", "reading": "わかります", "meaningPT": "entendo / compreendo", "tags": ["verbo", "compreensão"]},
+  {"id": "vocab_001_04", "lessonID": "lesson_001", "surface": "わかりません", "reading": "わかりません", "meaningPT": "não entendo", "tags": ["verbo", "compreensão"]},
+  {"id": "vocab_001_05", "lessonID": "lesson_001", "surface": "か", "reading": "か", "meaningPT": "marcador de pergunta", "tags": ["partícula"]},
+  
+  {"id": "vocab_002_01", "lessonID": "lesson_002", "surface": "わたし", "reading": "わたし", "meaningPT": "eu", "tags": ["pronome"]},
+  {"id": "vocab_002_02", "lessonID": "lesson_002", "surface": "は", "reading": "は", "meaningPT": "partícula de tópico", "tags": ["partícula"]},
+  {"id": "vocab_002_03", "lessonID": "lesson_002", "surface": "です", "reading": "です", "meaningPT": "cópula polida (ser/estar)", "tags": ["verbo"]},
+  {"id": "vocab_002_04", "lessonID": "lesson_002", "surface": "ブラジル", "reading": "ブラジル", "meaningPT": "Brasil", "tags": ["país"]},
+  {"id": "vocab_002_05", "lessonID": "lesson_002", "surface": "じん", "reading": "じん", "meaningPT": "pessoa de... (nacionalidade)", "tags": ["sufixo"]},
+  
+  {"id": "vocab_003_01", "lessonID": "lesson_003", "surface": "これ", "reading": "これ", "meaningPT": "isto (perto de mim)", "tags": ["demonstrativo"]},
+  {"id": "vocab_003_02", "lessonID": "lesson_003", "surface": "それ", "reading": "それ", "meaningPT": "isso (perto de você)", "tags": ["demonstrativo"]},
+  {"id": "vocab_003_03", "lessonID": "lesson_003", "surface": "あれ", "reading": "あれ", "meaningPT": "aquilo (distante)", "tags": ["demonstrativo"]},
+  {"id": "vocab_003_04", "lessonID": "lesson_003", "surface": "ほん", "reading": "ほん", "meaningPT": "livro", "tags": ["objeto"]},
+  {"id": "vocab_003_05", "lessonID": "lesson_003", "surface": "ノート", "reading": "ノート", "meaningPT": "caderno", "tags": ["objeto"]},
+  {"id": "vocab_003_06", "lessonID": "lesson_003", "surface": "かばん", "reading": "かばん", "meaningPT": "bolsa / mochila", "tags": ["objeto"]},
+  
+  {"id": "vocab_006_01", "lessonID": "lesson_006", "surface": "だれ", "reading": "だれ", "meaningPT": "quem", "tags": ["pergunta"]},
+  {"id": "vocab_006_02", "lessonID": "lesson_006", "surface": "おとこ", "reading": "おとこ", "meaningPT": "homem / masculino", "tags": ["pessoa"]},
+  {"id": "vocab_006_03", "lessonID": "lesson_006", "surface": "おんな", "reading": "おんな", "meaningPT": "mulher / feminino", "tags": ["pessoa"]},
+  
+  {"id": "vocab_007_01", "lessonID": "lesson_007", "surface": "の", "reading": "の", "meaningPT": "de / pertencente a", "tags": ["partícula"]},
+  {"id": "vocab_007_02", "lessonID": "lesson_007", "surface": "あなた", "reading": "あなた", "meaningPT": "você", "tags": ["pronome"]},
+  
+  {"id": "vocab_008_01", "lessonID": "lesson_008", "surface": "ここ", "reading": "ここ", "meaningPT": "aqui", "tags": ["lugar"]},
+  {"id": "vocab_008_02", "lessonID": "lesson_008", "surface": "そこ", "reading": "そこ", "meaningPT": "aí", "tags": ["lugar"]},
+  {"id": "vocab_008_03", "lessonID": "lesson_008", "surface": "あそこ", "reading": "あそこ", "meaningPT": "lá", "tags": ["lugar"]},
+  
+  {"id": "vocab_009_01", "lessonID": "lesson_009", "surface": "ひとつ", "reading": "ひとつ", "meaningPT": "um (contador)", "tags": ["número"]},
+  {"id": "vocab_009_02", "lessonID": "lesson_009", "surface": "ふたつ", "reading": "ふたつ", "meaningPT": "dois (contador)", "tags": ["número"]},
+  
+  {"id": "vocab_010_01", "lessonID": "lesson_010", "surface": "きょう", "reading": "きょう", "meaningPT": "hoje", "tags": ["tempo"]},
+  {"id": "vocab_010_02", "lessonID": "lesson_010", "surface": "あした", "reading": "あした", "meaningPT": "amanhã", "tags": ["tempo"]},
+  {"id": "vocab_010_03", "lessonID": "lesson_010", "surface": "きのう", "reading": "きのう", "meaningPT": "ontem", "tags": ["tempo"]},
+  {"id": "vocab_010_04", "lessonID": "lesson_010", "surface": "いま", "reading": "いま", "meaningPT": "agora", "tags": ["tempo"]},
+  
+  {"id": "vocab_011_01", "lessonID": "lesson_011", "surface": "たべる", "reading": "たべる", "meaningPT": "comer", "tags": ["verbo"]},
+  {"id": "vocab_011_02", "lessonID": "lesson_011", "surface": "いく", "reading": "いく", "meaningPT": "ir", "tags": ["verbo"]},
+  {"id": "vocab_011_03", "lessonID": "lesson_011", "surface": "みる", "reading": "みる", "meaningPT": "ver / olhar", "tags": ["verbo"]},
+  {"id": "vocab_011_04", "lessonID": "lesson_011", "surface": "する", "reading": "する", "meaningPT": "fazer", "tags": ["verbo"]},
+  
+  {"id": "vocab_013_01", "lessonID": "lesson_013", "surface": "コーヒー", "reading": "コーヒー", "meaningPT": "café", "tags": ["empréstimo"]},
+  {"id": "vocab_013_02", "lessonID": "lesson_013", "surface": "パン", "reading": "パン", "meaningPT": "pão", "tags": ["empréstimo"]},
+  {"id": "vocab_013_03", "lessonID": "lesson_013", "surface": "テレビ", "reading": "テレビ", "meaningPT": "televisão", "tags": ["empréstimo"]}
+]

@@ -1,0 +1,900 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F60718091A2B3D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718091A2B3C /* Assets.xcassets */; };
+		003CEE8CD6071341FD51189E /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08E6FC6AEAC04D0890A23A6F /* AppCommands.swift */; };
+		00FAD7741250F7836EDCEE62 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA3D0E12315D1452EA51E56 /* ContentView.swift */; };
+		06EAB8B33029347CDB8AC0DD /* IZANOApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DF64E8A88D342D9E5952C6 /* IZANOApp.swift */; };
+		0FC049502BC4FE15F39FFF9D /* SRSAlgorithmTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C654F50D0D021AFDCCDC58C /* SRSAlgorithmTests.swift */; };
+		100EE3A7D5A308CBA39346E8 /* IZANOStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A8BFABC57B1DE9AD0C6D144 /* IZANOStore.swift */; };
+		19967C4F1344369FF51A87DE /* SeedImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D9B1725D53EB1CC8FEDA387 /* SeedImportTests.swift */; };
+		2095A8530A1FE0F5D91BE9CB /* LessonListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E643CF4C8824D95A2D2E02 /* LessonListView.swift */; };
+		2F90D168FBE3D6F64B4DA63F /* ProgressExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27ACF9DD94A4689AEB95638A /* ProgressExporter.swift */; };
+		3A1EF22F69BC319B1CC3726F /* ProgressDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 836D782858720A7023449CA6 /* ProgressDashboardView.swift */; };
+		3D3086F0D2F406E43329C005 /* LessonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC729AFB683EF92E00B85A98 /* LessonDetailView.swift */; };
+		41E303A434EB2EFF494421FD /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C973DCD5DAA010E44ECBE69 /* Lesson.swift */; };
+		498052A88908EA937618DD14 /* KanjiEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51BF00CCAAB0F57A9D89C129 /* KanjiEntry.swift */; };
+		4D343D652F79DC9000B007A8 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C35430EFD791EC421623BAFE /* Cocoa.framework */; };
+		4D343D682F79DC9600B007A8 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C35430EFD791EC421623BAFE /* Cocoa.framework */; };
+		4DA6A0223E982D97118FA9AD /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = 03C44D98D91ABC46F716652E /* Resources */; };
+		4DED11D60FC8D257EB6EC34B /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = 03C44D98D91ABC46F716652E /* Resources */; };
+		508D1C966E482C121023A285 /* SeedResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F71A79EF2B95A70B4CD9D61 /* SeedResourceLoader.swift */; };
+		50DCCF5A768E50910D789FDF /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DF23504FE5BCCB1B36AC1C /* NotificationScheduler.swift */; };
+		518F22510ECDD908FACA00E3 /* FlashcardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18CA6EB94E9465873EF3E0C /* FlashcardView.swift */; };
+		58F5957280666DC839F7122C /* SeedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A534E605D44D49F2199669BF /* SeedModels.swift */; };
+		5B9B0B5B67A857B51A8BE186 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5DD17A8F411A53BC50DA7C /* SettingsView.swift */; };
+		6764F8E43CF72812AF85F9C3 /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = E853B05776A4271829899351 /* UserProgress.swift */; };
+		6F3262A9D7BAC9BBD7449B30 /* FirstLaunchSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A859A562F89BCFB3DF1B399E /* FirstLaunchSeeder.swift */; };
+		71CA1F504E480BBD562ABB7D /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 231EA209ABEB62CA6E7B17CA /* AppRouter.swift */; };
+		76C1F9299C3C2512BDA34784 /* KanjiGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66DA935B8ED03191CD7BEA39 /* KanjiGridView.swift */; };
+		7E59E722F684003966FBECCE /* SRSCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F248371C5B69DA0B9EB5E3 /* SRSCard.swift */; };
+		7FC738EC63B5A2A679FCEDD4 /* ProgressRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 070133686AAF6CCE33F31BC9 /* ProgressRepository.swift */; };
+		8D9492BAF298FB4B35E6DDAC /* KanjiDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05AC2BB1578A16738025530 /* KanjiDetailView.swift */; };
+		949BEC5C19F17817B4490BD7 /* Vocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 827ED71B3AF6BE74A702704E /* Vocabulary.swift */; };
+		B80D5B649B732E94F05B91FF /* FlashcardDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B7EE0057CA74419DA9DAAA /* FlashcardDeckView.swift */; };
+		C0D33C78EF182574345A388B /* StringArrayCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F086CAC3610AFAB65491B76 /* StringArrayCodec.swift */; };
+		C7C95CDD7DE19B281857FC74 /* SidebarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1414468824795B6FCE2462 /* SidebarItem.swift */; };
+		D3AE4EAF6E887692998F31F1 /* SRSRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B78F10B0874A787228DA6F22 /* SRSRepository.swift */; };
+		D6C581F0B16F05BCBB294FA9 /* KanjiRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D630BC37056809A3B4907A6 /* KanjiRepository.swift */; };
+		DA2DB344EC82D303BAAF1D13 /* SRSAlgorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF8C47C82BD42C94A1D063C6 /* SRSAlgorithm.swift */; };
+		E80D3680E881D6DAA9975641 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1266EAB1D5FD1210CCE584F /* SidebarView.swift */; };
+		EC10CF2913E9FD674CBCCCCF /* KanjiStrokeAssetLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9684AA512990BE289FB4AF /* KanjiStrokeAssetLoader.swift */; };
+		F6868A092FC1D0FB326FB475 /* LessonRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7662E0230CB9975F5B58F6E5 /* LessonRepository.swift */; };
+		FC7CDC0D551358977418ECED /* SRSQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E00108254177D9210B1B55 /* SRSQueueTests.swift */; };
+		ONBOAR001F6D2E8A5B7C9D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ONBOAR002F6D2E8A5B7C9D /* OnboardingView.swift */; };
+		START001F6D2E8A5B7C9D /* StartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = START002F6D2E8A5B7C9D /* StartView.swift */; };
+		STUDY001F6D2E8A5B7C9D /* StudyDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY002F6D2E8A5B7C9D /* StudyDashboardView.swift */; };
+		STUDY003F6D2E8A5B7C9D /* LessonStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY004F6D2E8A5B7C9D /* LessonStudyView.swift */; };
+		STUDY005F6D2E8A5B7C9D /* ReadingStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY006F6D2E8A5B7C9D /* ReadingStudyView.swift */; };
+		STUDY007F6D2E8A5B7C9D /* ListeningStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY008F6D2E8A5B7C9D /* ListeningStudyView.swift */; };
+		STUDY009F6D2E8A5B7C9D /* SpeakingStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY00AF6D2E8A5B7C9D /* SpeakingStudyView.swift */; };
+		STUDY00BF6D2E8A5B7C9D /* HandwritingStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY00CF6D2E8A5B7C9D /* HandwritingStudyView.swift */; };
+		STUDY00DF6D2E8A5B7C9D /* FlashcardStudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY00EF6D2E8A5B7C9D /* FlashcardStudyView.swift */; };
+		STUDY00HF6D2E8A5B7C9D /* PomodoroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY00GF6D2E8A5B7C9D /* PomodoroView.swift */; };
+		STUDY00KF6D2E8A5B7C9D /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = STUDY00JF6D2E8A5B7C9D /* FocusView.swift */; };
+		THEME002F6D2E8A5B7C9D /* StudyTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = THEME001F6D2E8A5B7C9D /* StudyTheme.swift */; };
+		GAME001F6D2E8A5B7C9D /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = GAME002F6D2E8A5B7C9D /* Achievement.swift */; };
+		GAME003F6D2E8A5B7C9D /* AchievementChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = GAME004F6D2E8A5B7C9D /* AchievementChecker.swift */; };
+		GAME005F6D2E8A5B7C9D /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = GAME006F6D2E8A5B7C9D /* LocalizationManager.swift */; };
+		GAME007F6D2E8A5B7C9D /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = GAME008F6D2E8A5B7C9D /* PomodoroSession.swift */; };
+		GAME009F6D2E8A5B7C9D /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = GAME00AF6D2E8A5B7C9D /* AchievementsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		41FB166E24797C8021ECBDED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 40650557C29A39A932574210 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84AB2EA3155301E894220599;
+			remoteInfo = IZANOApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4D343D672F79DC9000B007A8 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D343D6A2F79DC9600B007A8 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03C44D98D91ABC46F716652E /* Resources */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = Resources; path = IZANOApp/Resources; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718091A2B3C /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = IZANOApp/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		05F248371C5B69DA0B9EB5E3 /* SRSCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SRSCard.swift; path = IZANOApp/Domain/Models/SRSCard.swift; sourceTree = "<group>"; };
+		070133686AAF6CCE33F31BC9 /* ProgressRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProgressRepository.swift; path = IZANOApp/Data/Repositories/ProgressRepository.swift; sourceTree = "<group>"; };
+		08E6FC6AEAC04D0890A23A6F /* AppCommands.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppCommands.swift; path = IZANOApp/App/AppCommands.swift; sourceTree = "<group>"; };
+		19E643CF4C8824D95A2D2E02 /* LessonListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LessonListView.swift; path = IZANOApp/Presentation/Lesson/LessonListView.swift; sourceTree = "<group>"; };
+		20E00108254177D9210B1B55 /* SRSQueueTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SRSQueueTests.swift; path = IZANOAppTests/SRSQueueTests.swift; sourceTree = "<group>"; };
+		231EA209ABEB62CA6E7B17CA /* AppRouter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppRouter.swift; path = IZANOApp/Navigation/AppRouter.swift; sourceTree = "<group>"; };
+		27ACF9DD94A4689AEB95638A /* ProgressExporter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProgressExporter.swift; path = IZANOApp/Core/Utilities/ProgressExporter.swift; sourceTree = "<group>"; };
+		2D9B1725D53EB1CC8FEDA387 /* SeedImportTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SeedImportTests.swift; path = IZANOAppTests/SeedImportTests.swift; sourceTree = "<group>"; };
+		3C654F50D0D021AFDCCDC58C /* SRSAlgorithmTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SRSAlgorithmTests.swift; path = IZANOAppTests/SRSAlgorithmTests.swift; sourceTree = "<group>"; };
+		47B7EE0057CA74419DA9DAAA /* FlashcardDeckView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FlashcardDeckView.swift; path = IZANOApp/Presentation/Flashcard/FlashcardDeckView.swift; sourceTree = "<group>"; };
+		51BF00CCAAB0F57A9D89C129 /* KanjiEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KanjiEntry.swift; path = IZANOApp/Domain/Models/KanjiEntry.swift; sourceTree = "<group>"; };
+		5A8BFABC57B1DE9AD0C6D144 /* IZANOStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IZANOStore.swift; path = IZANOApp/Data/Persistence/IZANOStore.swift; sourceTree = "<group>"; };
+		63DF23504FE5BCCB1B36AC1C /* NotificationScheduler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationScheduler.swift; path = IZANOApp/Core/Utilities/NotificationScheduler.swift; sourceTree = "<group>"; };
+		66DA935B8ED03191CD7BEA39 /* KanjiGridView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KanjiGridView.swift; path = IZANOApp/Presentation/Kanji/KanjiGridView.swift; sourceTree = "<group>"; };
+		6F5DD17A8F411A53BC50DA7C /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = IZANOApp/Presentation/Settings/SettingsView.swift; sourceTree = "<group>"; };
+		6F71A79EF2B95A70B4CD9D61 /* SeedResourceLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SeedResourceLoader.swift; path = IZANOApp/Core/Utilities/SeedResourceLoader.swift; sourceTree = "<group>"; };
+		7662E0230CB9975F5B58F6E5 /* LessonRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LessonRepository.swift; path = IZANOApp/Data/Repositories/LessonRepository.swift; sourceTree = "<group>"; };
+		7C973DCD5DAA010E44ECBE69 /* Lesson.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Lesson.swift; path = IZANOApp/Domain/Models/Lesson.swift; sourceTree = "<group>"; };
+		827ED71B3AF6BE74A702704E /* Vocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Vocabulary.swift; path = IZANOApp/Domain/Models/Vocabulary.swift; sourceTree = "<group>"; };
+		836D782858720A7023449CA6 /* ProgressDashboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProgressDashboardView.swift; path = IZANOApp/Presentation/Progress/ProgressDashboardView.swift; sourceTree = "<group>"; };
+		8D630BC37056809A3B4907A6 /* KanjiRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KanjiRepository.swift; path = IZANOApp/Data/Repositories/KanjiRepository.swift; sourceTree = "<group>"; };
+		9F086CAC3610AFAB65491B76 /* StringArrayCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StringArrayCodec.swift; path = IZANOApp/Core/Utilities/StringArrayCodec.swift; sourceTree = "<group>"; };
+		A286552291B905D7286B7D88 /* IZANOApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IZANOApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A534E605D44D49F2199669BF /* SeedModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SeedModels.swift; path = IZANOApp/Data/Seeding/SeedModels.swift; sourceTree = "<group>"; };
+		A859A562F89BCFB3DF1B399E /* FirstLaunchSeeder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FirstLaunchSeeder.swift; path = IZANOApp/Data/Seeding/FirstLaunchSeeder.swift; sourceTree = "<group>"; };
+		B78F10B0874A787228DA6F22 /* SRSRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SRSRepository.swift; path = IZANOApp/Data/Repositories/SRSRepository.swift; sourceTree = "<group>"; };
+		BC729AFB683EF92E00B85A98 /* LessonDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LessonDetailView.swift; path = IZANOApp/Presentation/Lesson/LessonDetailView.swift; sourceTree = "<group>"; };
+		BE1414468824795B6FCE2462 /* SidebarItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SidebarItem.swift; path = IZANOApp/Navigation/SidebarItem.swift; sourceTree = "<group>"; };
+		C2DF64E8A88D342D9E5952C6 /* IZANOApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IZANOApp.swift; path = IZANOApp/App/IZANOApp.swift; sourceTree = "<group>"; };
+		C35430EFD791EC421623BAFE /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		D18CA6EB94E9465873EF3E0C /* FlashcardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FlashcardView.swift; path = IZANOApp/Presentation/Flashcard/FlashcardView.swift; sourceTree = "<group>"; };
+		DC487AE0397F11DAD89C2D19 /* IZANOAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IZANOAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E05AC2BB1578A16738025530 /* KanjiDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KanjiDetailView.swift; path = IZANOApp/Presentation/Kanji/KanjiDetailView.swift; sourceTree = "<group>"; };
+		E1266EAB1D5FD1210CCE584F /* SidebarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SidebarView.swift; path = IZANOApp/Navigation/SidebarView.swift; sourceTree = "<group>"; };
+		E853B05776A4271829899351 /* UserProgress.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UserProgress.swift; path = IZANOApp/Domain/Models/UserProgress.swift; sourceTree = "<group>"; };
+		EA9684AA512990BE289FB4AF /* KanjiStrokeAssetLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KanjiStrokeAssetLoader.swift; path = IZANOApp/Core/Utilities/KanjiStrokeAssetLoader.swift; sourceTree = "<group>"; };
+		EDA3D0E12315D1452EA51E56 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = IZANOApp/App/ContentView.swift; sourceTree = "<group>"; };
+		EF8C47C82BD42C94A1D063C6 /* SRSAlgorithm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SRSAlgorithm.swift; path = IZANOApp/Core/Algorithms/SRSAlgorithm.swift; sourceTree = "<group>"; };
+		ONBOAR002F6D2E8A5B7C9D /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = IZANOApp/Presentation/Onboarding/OnboardingView.swift; sourceTree = "<group>"; };
+		START002F6D2E8A5B7C9D /* StartView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StartView.swift; path = IZANOApp/Presentation/Study/StartView.swift; sourceTree = "<group>"; };
+		STUDY002F6D2E8A5B7C9D /* StudyDashboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StudyDashboardView.swift; path = IZANOApp/Presentation/Study/StudyDashboardView.swift; sourceTree = "<group>"; };
+		STUDY004F6D2E8A5B7C9D /* LessonStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LessonStudyView.swift; path = IZANOApp/Presentation/Study/LessonStudyView.swift; sourceTree = "<group>"; };
+		STUDY006F6D2E8A5B7C9D /* ReadingStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReadingStudyView.swift; path = IZANOApp/Presentation/Study/ReadingStudyView.swift; sourceTree = "<group>"; };
+		STUDY008F6D2E8A5B7C9D /* ListeningStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListeningStudyView.swift; path = IZANOApp/Presentation/Study/ListeningStudyView.swift; sourceTree = "<group>"; };
+		STUDY00AF6D2E8A5B7C9D /* SpeakingStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeakingStudyView.swift; path = IZANOApp/Presentation/Study/SpeakingStudyView.swift; sourceTree = "<group>"; };
+		STUDY00CF6D2E8A5B7C9D /* HandwritingStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HandwritingStudyView.swift; path = IZANOApp/Presentation/Study/HandwritingStudyView.swift; sourceTree = "<group>"; };
+		STUDY00EF6D2E8A5B7C9D /* FlashcardStudyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FlashcardStudyView.swift; path = IZANOApp/Presentation/Study/FlashcardStudyView.swift; sourceTree = "<group>"; };
+		STUDY00GF6D2E8A5B7C9D /* PomodoroView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PomodoroView.swift; path = IZANOApp/Presentation/Study/PomodoroView.swift; sourceTree = "<group>"; };
+		STUDY00JF6D2E8A5B7C9D /* FocusView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FocusView.swift; path = IZANOApp/Presentation/Study/FocusView.swift; sourceTree = "<group>"; };
+		THEME001F6D2E8A5B7C9D /* StudyTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StudyTheme.swift; path = IZANOApp/Core/Theme/StudyTheme.swift; sourceTree = "<group>"; };
+		GAME002F6D2E8A5B7C9D /* Achievement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Achievement.swift; path = IZANOApp/Domain/Models/Achievement.swift; sourceTree = "<group>"; };
+		GAME004F6D2E8A5B7C9D /* AchievementChecker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AchievementChecker.swift; path = IZANOApp/Core/Utilities/AchievementChecker.swift; sourceTree = "<group>"; };
+		GAME006F6D2E8A5B7C9D /* LocalizationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizationManager.swift; path = IZANOApp/Core/Utilities/LocalizationManager.swift; sourceTree = "<group>"; };
+		GAME008F6D2E8A5B7C9D /* PomodoroSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PomodoroSession.swift; path = IZANOApp/Domain/Models/PomodoroSession.swift; sourceTree = "<group>"; };
+		GAME00AF6D2E8A5B7C9D /* AchievementsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AchievementsView.swift; path = IZANOApp/Presentation/Progress/AchievementsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		19E3B9F6EA07C759E884085D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D343D652F79DC9000B007A8 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FC03C48B52CC183B8163B7A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D343D682F79DC9600B007A8 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0D4001F50379570D58D676C8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A286552291B905D7286B7D88 /* IZANOApp.app */,
+				DC487AE0397F11DAD89C2D19 /* IZANOAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		10438541CEF923B011FA157E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				08E6FC6AEAC04D0890A23A6F /* AppCommands.swift */,
+				EDA3D0E12315D1452EA51E56 /* ContentView.swift */,
+				C2DF64E8A88D342D9E5952C6 /* IZANOApp.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		358F4AF77EC0EF75CABA0338 /* Kanji */ = {
+			isa = PBXGroup;
+			children = (
+				E05AC2BB1578A16738025530 /* KanjiDetailView.swift */,
+				66DA935B8ED03191CD7BEA39 /* KanjiGridView.swift */,
+			);
+			name = Kanji;
+			sourceTree = "<group>";
+		};
+		4B1DF92D57F4907CBFA751AF /* Seeding */ = {
+			isa = PBXGroup;
+			children = (
+				A859A562F89BCFB3DF1B399E /* FirstLaunchSeeder.swift */,
+				A534E605D44D49F2199669BF /* SeedModels.swift */,
+			);
+			name = Seeding;
+			sourceTree = "<group>";
+		};
+		4D343D642F79DC5E00B007A8 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				STUDY00JF6D2E8A5B7C9D /* FocusView.swift */,
+				START002F6D2E8A5B7C9D /* StartView.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		51178A20A40C82563B7BD369 /* Progress */ = {
+			isa = PBXGroup;
+children = (
+				A1B2C3D4E5F60718091A2B3C /* Assets.xcassets */,
+				03C44D98D91ABC46F716652E /* Resources */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		521AC5BFFF602B07578FA194 /* Flashcard */ = {
+			isa = PBXGroup;
+			children = (
+				47B7EE0057CA74419DA9DAAA /* FlashcardDeckView.swift */,
+				D18CA6EB94E9465873EF3E0C /* FlashcardView.swift */,
+			);
+			name = Flashcard;
+			sourceTree = "<group>";
+		};
+		576FED2674C6DA1F47020E0E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				6F5DD17A8F411A53BC50DA7C /* SettingsView.swift */,
+			);
+			name = Settings;
+			sourceTree = "<group>";
+		};
+		69999D43698D0BAB04DFC6F8 /* IZANOApp */ = {
+			isa = PBXGroup;
+			children = (
+				10438541CEF923B011FA157E /* App */,
+				96497FCDC46607DF2E7F0875 /* Core */,
+				B35C20968C77513C2ECA457F /* Data */,
+				7B2280A9B652440880E1C91B /* Domain */,
+				EFC0B4B32F022AC3E6DC506B /* Navigation */,
+				B2D3717E4EDC20BF3D5315DD /* Presentation */,
+				03C44D98D91ABC46F716652E /* Resources */,
+			);
+			name = IZANOApp;
+			sourceTree = "<group>";
+		};
+		74744A183CF20B984678B53A = {
+			isa = PBXGroup;
+			children = (
+				0D4001F50379570D58D676C8 /* Products */,
+				DC7151162F214EE3D407C8C0 /* Frameworks */,
+				69999D43698D0BAB04DFC6F8 /* IZANOApp */,
+				AAF8037CCC1BE81FA5721DFC /* IZANOAppTests */,
+				4D343D642F79DC5E00B007A8 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		76847D7AE8E132E7B8C56750 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				51BF00CCAAB0F57A9D89C129 /* KanjiEntry.swift */,
+				7C973DCD5DAA010E44ECBE69 /* Lesson.swift */,
+				05F248371C5B69DA0B9EB5E3 /* SRSCard.swift */,
+				E853B05776A4271829899351 /* UserProgress.swift */,
+				827ED71B3AF6BE74A702704E /* Vocabulary.swift */,
+				GAME002F6D2E8A5B7C9D /* Achievement.swift */,
+				GAME008F6D2E8A5B7C9D /* PomodoroSession.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		7B2280A9B652440880E1C91B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				76847D7AE8E132E7B8C56750 /* Models */,
+			);
+			name = Domain;
+			sourceTree = "<group>";
+		};
+		8F2F3174CCB1BF304D15EDD1 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				5A8BFABC57B1DE9AD0C6D144 /* IZANOStore.swift */,
+			);
+			name = Persistence;
+			sourceTree = "<group>";
+		};
+		942F62F95D99B3FD166F613E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				EA9684AA512990BE289FB4AF /* KanjiStrokeAssetLoader.swift */,
+				63DF23504FE5BCCB1B36AC1C /* NotificationScheduler.swift */,
+				27ACF9DD94A4689AEB95638A /* ProgressExporter.swift */,
+				6F71A79EF2B95A70B4CD9D61 /* SeedResourceLoader.swift */,
+				9F086CAC3610AFAB65491B76 /* StringArrayCodec.swift */,
+				GAME004F6D2E8A5B7C9D /* AchievementChecker.swift */,
+				GAME006F6D2E8A5B7C9D /* LocalizationManager.swift */,
+			);
+			name = Utilities;
+			sourceTree = "<group>";
+		};
+		96497FCDC46607DF2E7F0875 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A8B8E64FA38648D207FCDDED /* Algorithms */,
+				942F62F95D99B3FD166F613E /* Utilities */,
+				THEMEGRP001F6D2E8A5B7C9D /* Theme */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		A8B8E64FA38648D207FCDDED /* Algorithms */ = {
+			isa = PBXGroup;
+			children = (
+				EF8C47C82BD42C94A1D063C6 /* SRSAlgorithm.swift */,
+			);
+			name = Algorithms;
+			sourceTree = "<group>";
+		};
+		AAF8037CCC1BE81FA5721DFC /* IZANOAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				3C654F50D0D021AFDCCDC58C /* SRSAlgorithmTests.swift */,
+				20E00108254177D9210B1B55 /* SRSQueueTests.swift */,
+				2D9B1725D53EB1CC8FEDA387 /* SeedImportTests.swift */,
+			);
+			name = IZANOAppTests;
+			sourceTree = "<group>";
+		};
+		B2D3717E4EDC20BF3D5315DD /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				STUDYG000F6D2E8A5B7C9D /* Study */,
+				521AC5BFFF602B07578FA194 /* Flashcard */,
+				358F4AF77EC0EF75CABA0338 /* Kanji */,
+				D10AF014E1631B08339BAA0F /* Lesson */,
+				51178A20A40C82563B7BD369 /* Progress */,
+				ONBOAR003F6D2E8A5B7C9D /* Onboarding */,
+				576FED2674C6DA1F47020E0E /* Settings */,
+			);
+			name = Presentation;
+			sourceTree = "<group>";
+		};
+		B35C20968C77513C2ECA457F /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				8F2F3174CCB1BF304D15EDD1 /* Persistence */,
+				CC72EB4F957E12EFBAB77175 /* Repositories */,
+				4B1DF92D57F4907CBFA751AF /* Seeding */,
+			);
+			name = Data;
+			sourceTree = "<group>";
+		};
+		CC72EB4F957E12EFBAB77175 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				8D630BC37056809A3B4907A6 /* KanjiRepository.swift */,
+				7662E0230CB9975F5B58F6E5 /* LessonRepository.swift */,
+				070133686AAF6CCE33F31BC9 /* ProgressRepository.swift */,
+				B78F10B0874A787228DA6F22 /* SRSRepository.swift */,
+			);
+			name = Repositories;
+			sourceTree = "<group>";
+		};
+		D10AF014E1631B08339BAA0F /* Lesson */ = {
+			isa = PBXGroup;
+			children = (
+				BC729AFB683EF92E00B85A98 /* LessonDetailView.swift */,
+				19E643CF4C8824D95A2D2E02 /* LessonListView.swift */,
+			);
+			name = Lesson;
+			sourceTree = "<group>";
+		};
+		DC7151162F214EE3D407C8C0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DC7A9F035EA00AFA214058C1 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DC7A9F035EA00AFA214058C1 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				C35430EFD791EC421623BAFE /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		EFC0B4B32F022AC3E6DC506B /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				231EA209ABEB62CA6E7B17CA /* AppRouter.swift */,
+				BE1414468824795B6FCE2462 /* SidebarItem.swift */,
+				E1266EAB1D5FD1210CCE584F /* SidebarView.swift */,
+			);
+			name = Navigation;
+			sourceTree = "<group>";
+		};
+		ONBOAR003F6D2E8A5B7C9D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				ONBOAR002F6D2E8A5B7C9D /* OnboardingView.swift */,
+			);
+			name = Onboarding;
+			sourceTree = "<group>";
+		};
+		STUDYG000F6D2E8A5B7C9D /* Study */ = {
+			isa = PBXGroup;
+			children = (
+				STUDY002F6D2E8A5B7C9D /* StudyDashboardView.swift */,
+				STUDY004F6D2E8A5B7C9D /* LessonStudyView.swift */,
+				STUDY006F6D2E8A5B7C9D /* ReadingStudyView.swift */,
+				STUDY008F6D2E8A5B7C9D /* ListeningStudyView.swift */,
+				STUDY00AF6D2E8A5B7C9D /* SpeakingStudyView.swift */,
+				STUDY00CF6D2E8A5B7C9D /* HandwritingStudyView.swift */,
+				STUDY00EF6D2E8A5B7C9D /* FlashcardStudyView.swift */,
+				STUDY00GF6D2E8A5B7C9D /* PomodoroView.swift */,
+			);
+			name = Study;
+			sourceTree = "<group>";
+		};
+		THEMEGRP001F6D2E8A5B7C9D /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				THEME001F6D2E8A5B7C9D /* StudyTheme.swift */,
+			);
+			name = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		616829C07326A584D22A00FD /* IZANOAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C598E48A2F26C7F5E3FE8C0 /* Build configuration list for PBXNativeTarget "IZANOAppTests" */;
+			buildPhases = (
+				6BAB3E274730E112D1C881FE /* Sources */,
+				4FC03C48B52CC183B8163B7A /* Frameworks */,
+				1EA3465F30A2E6C5275433FD /* Resources */,
+				4D343D6A2F79DC9600B007A8 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE62D6BB6434572CF1A02428 /* PBXTargetDependency */,
+			);
+			name = IZANOAppTests;
+			productName = IZANOAppTests;
+			productReference = DC487AE0397F11DAD89C2D19 /* IZANOAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		84AB2EA3155301E894220599 /* IZANOApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 499CD17626E8F6E4EB213D7A /* Build configuration list for PBXNativeTarget "IZANOApp" */;
+			buildPhases = (
+				0B426799C5AC3D634358EEED /* Sources */,
+				19E3B9F6EA07C759E884085D /* Frameworks */,
+				21EE3A4DA18977AA52205ED2 /* Resources */,
+				4D343D672F79DC9000B007A8 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IZANOApp;
+			productName = IZANOApp;
+			productReference = A286552291B905D7286B7D88 /* IZANOApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		40650557C29A39A932574210 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					616829C07326A584D22A00FD = {
+						ProvisioningStyle = Automatic;
+					};
+					84AB2EA3155301E894220599 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3DE8F3175985E0BEE3B41F32 /* Build configuration list for PBXProject "IZANOApp" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 74744A183CF20B984678B53A;
+			productRefGroup = 0D4001F50379570D58D676C8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				84AB2EA3155301E894220599 /* IZANOApp */,
+				616829C07326A584D22A00FD /* IZANOAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1EA3465F30A2E6C5275433FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718091A2B3D /* Assets.xcassets in Resources */,
+				4DED11D60FC8D257EB6EC34B /* Resources in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		21EE3A4DA18977AA52205ED2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DA6A0223E982D97118FA9AD /* Resources in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0B426799C5AC3D634358EEED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				003CEE8CD6071341FD51189E /* AppCommands.swift in Sources */,
+				00FAD7741250F7836EDCEE62 /* ContentView.swift in Sources */,
+				06EAB8B33029347CDB8AC0DD /* IZANOApp.swift in Sources */,
+				DA2DB344EC82D303BAAF1D13 /* SRSAlgorithm.swift in Sources */,
+				EC10CF2913E9FD674CBCCCCF /* KanjiStrokeAssetLoader.swift in Sources */,
+				50DCCF5A768E50910D789FDF /* NotificationScheduler.swift in Sources */,
+				2F90D168FBE3D6F64B4DA63F /* ProgressExporter.swift in Sources */,
+				508D1C966E482C121023A285 /* SeedResourceLoader.swift in Sources */,
+				C0D33C78EF182574345A388B /* StringArrayCodec.swift in Sources */,
+				100EE3A7D5A308CBA39346E8 /* IZANOStore.swift in Sources */,
+				D6C581F0B16F05BCBB294FA9 /* KanjiRepository.swift in Sources */,
+				F6868A092FC1D0FB326FB475 /* LessonRepository.swift in Sources */,
+				7FC738EC63B5A2A679FCEDD4 /* ProgressRepository.swift in Sources */,
+				D3AE4EAF6E887692998F31F1 /* SRSRepository.swift in Sources */,
+				6F3262A9D7BAC9BBD7449B30 /* FirstLaunchSeeder.swift in Sources */,
+				58F5957280666DC839F7122C /* SeedModels.swift in Sources */,
+				498052A88908EA937618DD14 /* KanjiEntry.swift in Sources */,
+				41E303A434EB2EFF494421FD /* Lesson.swift in Sources */,
+				7E59E722F684003966FBECCE /* SRSCard.swift in Sources */,
+				6764F8E43CF72812AF85F9C3 /* UserProgress.swift in Sources */,
+				949BEC5C19F17817B4490BD7 /* Vocabulary.swift in Sources */,
+				71CA1F504E480BBD562ABB7D /* AppRouter.swift in Sources */,
+				C7C95CDD7DE19B281857FC74 /* SidebarItem.swift in Sources */,
+				E80D3680E881D6DAA9975641 /* SidebarView.swift in Sources */,
+				B80D5B649B732E94F05B91FF /* FlashcardDeckView.swift in Sources */,
+				518F22510ECDD908FACA00E3 /* FlashcardView.swift in Sources */,
+				8D9492BAF298FB4B35E6DDAC /* KanjiDetailView.swift in Sources */,
+				76C1F9299C3C2512BDA34784 /* KanjiGridView.swift in Sources */,
+				3D3086F0D2F406E43329C005 /* LessonDetailView.swift in Sources */,
+				2095A8530A1FE0F5D91BE9CB /* LessonListView.swift in Sources */,
+				3A1EF22F69BC319B1CC3726F /* ProgressDashboardView.swift in Sources */,
+				5B9B0B5B67A857B51A8BE186 /* SettingsView.swift in Sources */,
+				STUDY001F6D2E8A5B7C9D /* StudyDashboardView.swift in Sources */,
+				START001F6D2E8A5B7C9D /* StartView.swift in Sources */,
+				STUDY003F6D2E8A5B7C9D /* LessonStudyView.swift in Sources */,
+				STUDY005F6D2E8A5B7C9D /* ReadingStudyView.swift in Sources */,
+				STUDY007F6D2E8A5B7C9D /* ListeningStudyView.swift in Sources */,
+				STUDY009F6D2E8A5B7C9D /* SpeakingStudyView.swift in Sources */,
+				STUDY00BF6D2E8A5B7C9D /* HandwritingStudyView.swift in Sources */,
+				STUDY00DF6D2E8A5B7C9D /* FlashcardStudyView.swift in Sources */,
+				STUDY00HF6D2E8A5B7C9D /* PomodoroView.swift in Sources */,
+				STUDY00KF6D2E8A5B7C9D /* FocusView.swift in Sources */,
+				ONBOAR001F6D2E8A5B7C9D /* OnboardingView.swift in Sources */,
+				THEME002F6D2E8A5B7C9D /* StudyTheme.swift in Sources */,
+				GAME001F6D2E8A5B7C9D /* Achievement.swift in Sources */,
+				GAME003F6D2E8A5B7C9D /* AchievementChecker.swift in Sources */,
+				GAME005F6D2E8A5B7C9D /* LocalizationManager.swift in Sources */,
+				GAME007F6D2E8A5B7C9D /* PomodoroSession.swift in Sources */,
+				GAME009F6D2E8A5B7C9D /* AchievementsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BAB3E274730E112D1C881FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FC049502BC4FE15F39FFF9D /* SRSAlgorithmTests.swift in Sources */,
+				FC7CDC0D551358977418ECED /* SRSQueueTests.swift in Sources */,
+				19967C4F1344369FF51A87DE /* SeedImportTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DE62D6BB6434572CF1A02428 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IZANOApp;
+			target = 84AB2EA3155301E894220599 /* IZANOApp */;
+			targetProxy = 41FB166E24797C8021ECBDED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05E7F5F63A4B477B219C34E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.izano.IZANOAppTests;
+				PRODUCT_NAME = IZANOAppTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IZANOApp.app/Contents/MacOS/IZANOApp";
+				TEST_TARGET_NAME = IZANOApp;
+			};
+			name = Release;
+		};
+		29FAFDA6565230729283EC6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = IZANOApp/IZANOApp.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IZANO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Metodo IZANO";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.izano.IZANOApp;
+				PRODUCT_NAME = IZANOApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BEC0923B847251CAA5A51B45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = IZANOApp/IZANOApp.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IZANO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Metodo IZANO";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.izano.IZANOApp;
+				PRODUCT_NAME = IZANOApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		CAC8CED84AD9101FF680B45A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.izano.IZANOAppTests;
+				PRODUCT_NAME = IZANOAppTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IZANOApp.app/Contents/MacOS/IZANOApp";
+				TEST_TARGET_NAME = IZANOApp;
+			};
+			name = Debug;
+		};
+		CFDB2D555B99901B575B4436 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LP9WRQ66P8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DADB4454A5605C1BB35BADF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LP9WRQ66P8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3DE8F3175985E0BEE3B41F32 /* Build configuration list for PBXProject "IZANOApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFDB2D555B99901B575B4436 /* Debug */,
+				DADB4454A5605C1BB35BADF8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		499CD17626E8F6E4EB213D7A /* Build configuration list for PBXNativeTarget "IZANOApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEC0923B847251CAA5A51B45 /* Release */,
+				29FAFDA6565230729283EC6F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5C598E48A2F26C7F5E3FE8C0 /* Build configuration list for PBXNativeTarget "IZANOAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05E7F5F63A4B477B219C34E4 /* Release */,
+				CAC8CED84AD9101FF680B45A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 40650557C29A39A932574210 /* Project object */;
+}

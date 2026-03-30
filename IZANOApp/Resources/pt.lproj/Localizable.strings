@@ -1,0 +1,93 @@
+/* General */
+"app.name" = "IZANO";
+
+/* Navigation */
+"nav.start" = "Início";
+"nav.study" = "Estudar";
+"nav.lessons" = "Lições";
+"nav.flashcards" = "Flashcards";
+"nav.kanji" = "Kanji";
+"nav.progress" = "Progresso";
+"nav.focus" = "Foco";
+"nav.settings" = "Configurações";
+
+/* Study */
+"study.dashboard.title" = "Painel";
+"study.dashboard.streak" = "Dias Seguidos";
+"study.dashboard.dueCards" = "Cartões Pendentes";
+"study.dashboard.xp" = "XP";
+"study.dashboard.level" = "Nível";
+
+/* Achievements */
+"achievement.title" = "Conquistas";
+"achievement.earned" = "Conquistadas";
+"achievement.locked" = "Bloqueadas";
+"achievement.progress" = "Progresso";
+
+"achievement.firstLesson.title" = "Primeiros Passos";
+"achievement.firstLesson.desc" = "Complete sua primeira lição";
+
+"achievement.cards10.title" = "Colecionador";
+"achievement.cards10.desc" = "Revise 10 cartões";
+"achievement.cards100.title" = "Colecionador";
+"achievement.cards100.desc" = "Revise 100 cartões";
+"achievement.cards500.title" = "Colecionador";
+"achievement.cards500.desc" = "Revise 500 cartões";
+"achievement.cards1000.title" = "Mestre Colecionador";
+"achievement.cards1000.desc" = "Revise 1000 cartões";
+
+"achievement.streak7.title" = "Iniciante";
+"achievement.streak7.desc" = "Mantenha uma sequência de 7 dias";
+"achievement.streak30.title" = "Comprometido";
+"achievement.streak30.desc" = "Mantenha uma sequência de 30 dias";
+"achievement.streak100.title" = "Dedicado";
+"achievement.streak100.desc" = "Mantenha uma sequência de 100 dias";
+"achievement.streak365.title" = "Campeão do Ano";
+"achievement.streak365.desc" = "Mantenha uma sequência de 365 dias";
+
+"achievement.lessons5.title" = "Estudante";
+"achievement.lessons5.desc" = "Complete 5 lições";
+"achievement.lessons15.title" = "Erudito";
+"achievement.lessons15.desc" = "Complete 15 lições";
+"achievement.lessonsAll.title" = "Mestre do Curso";
+"achievement.lessonsAll.desc" = "Complete todas as lições";
+
+"achievement.kanji50.title" = "Iniciante em Kanji";
+"achievement.kanji50.desc" = "Domine 50 kanji";
+"achievement.kanji200.title" = "Aprendiz de Kanji";
+"achievement.kanji200.desc" = "Domine 200 kanji";
+"achievement.kanji500.title" = "Especialista em Kanji";
+"achievement.kanji500.desc" = "Domine 500 kanji";
+"achievement.kanjiAll.title" = "Mestre de Kanji";
+"achievement.kanjiAll.desc" = "Domine todos os kanji (JLPT N5-N1)";
+
+"achievement.perfect10.title" = "Perfeccionista";
+"achievement.perfect10.desc" = "Obtenha 10 revisões perfeitas";
+"achievement.perfect50.title" = "Perfeccionista";
+"achievement.perfect50.desc" = "Obtenha 50 revisões perfeitas";
+"achievement.perfect200.title" = "Imaculado";
+"achievement.perfect200.desc" = "Obtenha 200 revisões perfeitas";
+
+"achievement.xp500.title" = "Astro Emergente";
+"achievement.xp500.desc" = "Ganhe 500 XP";
+"achievement.xp2000.title" = "Caçador de XP";
+"achievement.xp2000.desc" = "Ganhe 2000 XP";
+"achievement.xp10000.title" = "Lenda do XP";
+"achievement.xp10000.desc" = "Ganhe 10000 XP";
+
+"achievement.block1.title" = "Campeão do Bloco";
+"achievement.block1.desc" = "Complete o Bloco 1";
+"achievement.blockAll.title" = "Mestre dos Blocos";
+"achievement.blockAll.desc" = "Complete todos os 6 blocos";
+
+/* Settings */
+"settings.language" = "Idioma";
+"settings.notifications" = "Notificações";
+"settings.cloudSync" = "Sincronização na Nuvem";
+"settings.exportProgress" = "Exportar Progresso";
+"settings.about" = "Sobre";
+
+/* Languages */
+"language.portuguese" = "Português";
+"language.japanese" = "Japonês";
+"language.korean" = "Coreano";
