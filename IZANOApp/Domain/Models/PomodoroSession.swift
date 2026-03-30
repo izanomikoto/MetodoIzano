@@ -10,6 +10,9 @@ final class PomodoroSession {
     var sessionType: String = "focus"
     var completed: Bool = false
     
+    @Relationship(deleteRule: .nullify, inverse: \UserProfile.pomodoroSessions)
+    var profile: UserProfile?
+    
     init(
         id: String = UUID().uuidString,
         startTime: Date = Foundation.Date.now,

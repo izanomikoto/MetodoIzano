@@ -4,17 +4,16 @@ import SwiftData
 struct SidebarView: View {
     @Environment(AppRouter.self) private var router
     @Binding var selection: SidebarItem
-    @Query(sort: \SRSCard.scheduledReview) private var allCards: [SRSCard]
-    @Query private var progressItems: [UserProgress]
     @State private var hoveredItem: SidebarItem?
     
     private var dueCardsCount: Int {
+        guard let cards = ProfileManager.shared.currentProfile?.srsCards else { return 0 }
         let now = Date()
-        return allCards.filter { $0.scheduledReview <= now }.count
+        return cards.filter { $0.scheduledReview <= now }.count
     }
     
     private var currentProgress: UserProgress? {
-        progressItems.first
+        ProfileManager.shared.currentProfile?.progress
     }
     
     var body: some View {
@@ -80,6 +79,35 @@ struct SidebarView: View {
         .background(Color(hex: "1C1C1E"))
     }
     
+    func profileRow(profile: UserProfile) -> some View {
+        Button {
+            switchToProfileSelector()
+        } label: {
+            HStack(spacing: 8) {
+                Text(profile.avatar)
+                    .font(.system(size: 20))
+                Text(profile.name)
+                    .font(.system(size: 13, weight: .medium))
+                    .foregroundStyle(.white)
+                    .lineLimit(1)
+                Spacer()
+                Image(systemName: "person.crop.circle.badgechevron.down")
+                    .font(.system(size: 12))
+                    .foregroundStyle(.gray)
+            }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 8)
+            .background(Color.white.opacity(0.08))
+            .clipShape(RoundedRectangle(cornerRadius: 8))
+        }
+        .buttonStyle(.plain)
+        .padding(.horizontal, 16)
+    }
+    
+    private func switchToProfileSelector() {
+        NotificationCenter.default.post(name: .showProfileSelector, object: nil)
+    }
+    
     var headerSection: some View {
         VStack(spacing: 12) {
             HStack(spacing: 10) {
@@ -105,6 +133,10 @@ struct SidebarView: View {
             }
             .padding(.horizontal, 16)
             .padding(.top, 16)
+            
+            if let profile = ProfileManager.shared.currentProfile {
+                profileRow(profile: profile)
+            }
             
             if let progress = currentProgress {
                 VStack(spacing: 4) {

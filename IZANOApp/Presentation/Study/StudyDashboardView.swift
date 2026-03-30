@@ -6,13 +6,19 @@ struct StudyDashboardView: View {
     @Query(sort: \Lesson.number) private var lessons: [Lesson]
     @Query private var vocabulary: [Vocabulary]
     @Query private var kanjiEntries: [KanjiEntry]
-    @Query private var srsCards: [SRSCard]
-    @Query private var progressItems: [UserProgress]
     
     @State private var selectedSkill: StudySkill = .lesson
     @State private var currentLesson: Lesson?
     @State private var hoveredSkill: StudySkill?
     @State private var selectedCard: Int? = nil
+    
+    private var srsCards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
+    
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
     
     var currentLessonData: Lesson? {
         lessons.first { !$0.isCompleted } ?? lessons.first
@@ -24,7 +30,7 @@ struct StudyDashboardView: View {
     }
     
     private var currentProgress: UserProgress? {
-        progressItems.first
+        progress
     }
     
     private var currentBlock: Int {

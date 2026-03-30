@@ -4,14 +4,23 @@ import SwiftUI
 struct ProgressDashboardView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: \Lesson.number) private var lessons: [Lesson]
-    @Query(sort: \SRSCard.scheduledReview) private var cards: [SRSCard]
     @Query(sort: \KanjiEntry.reviewRank) private var kanji: [KanjiEntry]
     @Query private var vocabulary: [Vocabulary]
-    @Query private var progressItems: [UserProgress]
     @Query private var achievements: [Achievement]
-    @Query private var userAchievements: [UserAchievement]
     
     @State private var showingAchievements = false
+
+    private var cards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
+    
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
+    
+    private var userAchievements: [UserAchievement] {
+        ProfileManager.shared.currentProfile?.achievements ?? []
+    }
 
     private let darkBackground = Color(red: 0.11, green: 0.11, blue: 0.12)
     private let cardBackground = Color(red: 0.23, green: 0.23, blue: 0.24)
@@ -35,11 +44,7 @@ struct ProgressDashboardView: View {
             AchievementsView()
         }
     }
-
-    private var progress: UserProgress? {
-        progressItems.first
-    }
-
+    
     private var header: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Painel")

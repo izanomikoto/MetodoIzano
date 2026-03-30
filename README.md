@@ -11,6 +11,7 @@ A macOS application for Japanese language learning, featuring a Spaced Repetitio
 - **Multi-language Support** - Interface available in English, Portuguese, Japanese, and Korean
 - **Dark Theme** - Modern dark mode UI for comfortable learning
 - **Pomodoro Sessions** - Focus timer for productive study sessions
+- **Multi-Profile Support** - Create multiple profiles with PIN protection, each with isolated progress, SRS cards, and achievements
 
 ## Requirements
 

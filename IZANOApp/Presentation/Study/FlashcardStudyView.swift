@@ -3,7 +3,10 @@ import SwiftData
 
 struct FlashcardStudyView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(sort: \SRSCard.scheduledReview) private var allCards: [SRSCard]
+    
+    private var allCards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
     
     private var dueCards: [SRSCard] {
         let now = Date()
@@ -336,6 +339,10 @@ struct FlashcardStudyView: View {
             sourceType: "manual",
             sourceID: UUID().uuidString
         )
+        
+        if let profile = ProfileManager.shared.currentProfile {
+            card.profile = profile
+        }
         
         modelContext.insert(card)
         do {

@@ -3,8 +3,6 @@ import SwiftData
 
 struct PomodoroView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query private var progressItems: [UserProgress]
-    @Query(sort: \PomodoroSession.startTime, order: .reverse) private var sessions: [PomodoroSession]
     
     @State private var isRunning = false
     @State private var timeRemaining: Int = 25 * 60
@@ -16,7 +14,11 @@ struct PomodoroView: View {
     @State private var showSettings = false
     
     private var progress: UserProgress? {
-        progressItems.first
+        ProfileManager.shared.currentProfile?.progress
+    }
+    
+    private var sessions: [PomodoroSession] {
+        ProfileManager.shared.currentProfile?.pomodoroSessions ?? []
     }
     
     private let phases: [PomodoroPhase] = [.focus, .shortBreak, .focus, .shortBreak, .focus, .longBreak]

@@ -4,17 +4,28 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.openURL) private var openURL
-    @Query private var progressItems: [UserProgress]
     @Query private var lessons: [Lesson]
     @Query private var vocabulary: [Vocabulary]
     @Query private var kanjiEntries: [KanjiEntry]
-    @Query private var srsCards: [SRSCard]
 
     @State private var statusMessage = "Configure suas preferências."
     @State private var showResetConfirmation = false
     @State private var showAbout = false
 
-    private var progress: UserProgress? { progressItems.first }
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
+    
+    private var srsCards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
+    
+    private var progressItems: [UserProgress] {
+        if let p = ProfileManager.shared.currentProfile?.progress {
+            return [p]
+        }
+        return []
+    }
 
     private let darkBackground = Color(red: 0.11, green: 0.11, blue: 0.12)
     private let cardBackground = Color(red: 0.23, green: 0.23, blue: 0.24)

@@ -16,6 +16,9 @@ final class SRSCard {
     var createdAt: Date = Foundation.Date(timeIntervalSinceReferenceDate: 0)
     var lastReviewedAt: Date?
 
+    @Relationship(deleteRule: .nullify, inverse: \UserProfile.srsCards)
+    var profile: UserProfile?
+
     init(
         id: String,
         front: String,

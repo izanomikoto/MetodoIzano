@@ -4,11 +4,12 @@ import SwiftUI
 struct KanjiGridView: View {
     @Environment(AppRouter.self) private var router
     @Query(sort: \KanjiEntry.reviewRank) private var kanjiEntries: [KanjiEntry]
-    @Query private var progressItems: [UserProgress]
 
     @State private var searchText = ""
     
-    private var progress: UserProgress? { progressItems.first }
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
 
     private let columns = [
         GridItem(.adaptive(minimum: 74, maximum: 88), spacing: 12),

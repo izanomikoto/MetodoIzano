@@ -4,11 +4,10 @@ import SwiftUI
 struct LessonListView: View {
     @Environment(AppRouter.self) private var router
     @Query(sort: \Lesson.number) private var lessons: [Lesson]
-    @Query private var progressItems: [UserProgress]
     @State private var selectedBlock: Int? = nil
     
     private var currentProgress: UserProgress? {
-        progressItems.first
+        ProfileManager.shared.currentProfile?.progress
     }
     
     private var blocks: [Int] {

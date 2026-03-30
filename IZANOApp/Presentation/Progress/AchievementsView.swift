@@ -5,15 +5,17 @@ struct AchievementsView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
     @Query private var achievements: [Achievement]
-    @Query private var userAchievements: [UserAchievement]
-    @Query private var progressItems: [UserProgress]
+    
+    private var userAchievements: [UserAchievement] {
+        ProfileManager.shared.currentProfile?.achievements ?? []
+    }
     
     private var earnedIDs: Set<String> {
         Set(userAchievements.map { $0.achievementID })
     }
     
     private var progress: UserProgress? {
-        progressItems.first
+        ProfileManager.shared.currentProfile?.progress
     }
     
     var body: some View {

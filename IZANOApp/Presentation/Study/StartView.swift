@@ -7,13 +7,17 @@ struct StartView: View {
     @Query(sort: \Lesson.number) private var lessons: [Lesson]
     @Query private var vocabulary: [Vocabulary]
     @Query private var kanjiEntries: [KanjiEntry]
-    @Query private var srsCards: [SRSCard]
-    @Query private var progressItems: [UserProgress]
     
     @State private var errorMessage: String?
     @State private var showError = false
     
-    private var progress: UserProgress? { progressItems.first }
+    private var srsCards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
+    
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
     
     private var currentLesson: Lesson? {
         lessons.first { !$0.isCompleted } ?? lessons.first

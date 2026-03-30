@@ -20,6 +20,9 @@ final class UserProgress {
     var blocksCompletedRaw: String = "[]"
     var preferredLanguage: String = "pt"
 
+    @Relationship(deleteRule: .cascade, inverse: \UserProfile.progress)
+    var profile: UserProfile?
+
     init(
         id: String = "user-progress",
         totalCardsReviewed: Int = 0,

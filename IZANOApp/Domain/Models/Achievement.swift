@@ -74,6 +74,9 @@ final class UserAchievement {
     var achievementID: String = ""
     var earnedAt: Date = Foundation.Date.now
     
+    @Relationship(deleteRule: .nullify, inverse: \UserProfile.achievements)
+    var profile: UserProfile?
+    
     init(id: String = UUID().uuidString, achievementID: String, earnedAt: Date = Foundation.Date.now) {
         self.id = id
         self.achievementID = achievementID

@@ -10,6 +10,9 @@
 		A1B2C3D4E5F60718091A2B3D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718091A2B3C /* Assets.xcassets */; };
 		003CEE8CD6071341FD51189E /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08E6FC6AEAC04D0890A23A6F /* AppCommands.swift */; };
 		00FAD7741250F7836EDCEE62 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA3D0E12315D1452EA51E56 /* ContentView.swift */; };
+		2208AA5222FD492189B5F84D /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C68FE10E714A8091A6B2A2 /* UserProfile.swift */; };
+		4836364662ED4826A4664CEF /* ProfileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D9593DDE474759A523A2C1 /* ProfileManager.swift */; };
+		D538DAC3CA3C4359A21D0BEF /* ProfileSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 559E1E805A08418CAF2B6BDB /* ProfileSelectorView.swift */; };
 		06EAB8B33029347CDB8AC0DD /* IZANOApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DF64E8A88D342D9E5952C6 /* IZANOApp.swift */; };
 		0FC049502BC4FE15F39FFF9D /* SRSAlgorithmTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C654F50D0D021AFDCCDC58C /* SRSAlgorithmTests.swift */; };
 		100EE3A7D5A308CBA39346E8 /* IZANOStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A8BFABC57B1DE9AD0C6D144 /* IZANOStore.swift */; };
@@ -157,6 +160,9 @@
 		GAME006F6D2E8A5B7C9D /* LocalizationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalizationManager.swift; path = IZANOApp/Core/Utilities/LocalizationManager.swift; sourceTree = "<group>"; };
 		GAME008F6D2E8A5B7C9D /* PomodoroSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PomodoroSession.swift; path = IZANOApp/Domain/Models/PomodoroSession.swift; sourceTree = "<group>"; };
 		GAME00AF6D2E8A5B7C9D /* AchievementsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AchievementsView.swift; path = IZANOApp/Presentation/Progress/AchievementsView.swift; sourceTree = "<group>"; };
+		A1C68FE10E714A8091A6B2A2 /* UserProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UserProfile.swift; path = IZANOApp/Domain/Models/UserProfile.swift; sourceTree = "<group>"; };
+		55D9593DDE474759A523A2C1 /* ProfileManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileManager.swift; path = IZANOApp/Core/Utilities/ProfileManager.swift; sourceTree = "<group>"; };
+		559E1E805A08418CAF2B6BDB /* ProfileSelectorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileSelectorView.swift; path = IZANOApp/Presentation/Settings/ProfileSelectorView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -247,6 +253,7 @@ children = (
 			isa = PBXGroup;
 			children = (
 				6F5DD17A8F411A53BC50DA7C /* SettingsView.swift */,
+				559E1E805A08418CAF2B6BDB /* ProfileSelectorView.swift */,
 			);
 			name = Settings;
 			sourceTree = "<group>";
@@ -283,6 +290,7 @@ children = (
 				7C973DCD5DAA010E44ECBE69 /* Lesson.swift */,
 				05F248371C5B69DA0B9EB5E3 /* SRSCard.swift */,
 				E853B05776A4271829899351 /* UserProgress.swift */,
+				A1C68FE10E714A8091A6B2A2 /* UserProfile.swift */,
 				827ED71B3AF6BE74A702704E /* Vocabulary.swift */,
 				GAME002F6D2E8A5B7C9D /* Achievement.swift */,
 				GAME008F6D2E8A5B7C9D /* PomodoroSession.swift */,
@@ -316,6 +324,7 @@ children = (
 				9F086CAC3610AFAB65491B76 /* StringArrayCodec.swift */,
 				GAME004F6D2E8A5B7C9D /* AchievementChecker.swift */,
 				GAME006F6D2E8A5B7C9D /* LocalizationManager.swift */,
+				55D9593DDE474759A523A2C1 /* ProfileManager.swift */,
 			);
 			name = Utilities;
 			sourceTree = "<group>";
@@ -571,6 +580,8 @@ children = (
 				41E303A434EB2EFF494421FD /* Lesson.swift in Sources */,
 				7E59E722F684003966FBECCE /* SRSCard.swift in Sources */,
 				6764F8E43CF72812AF85F9C3 /* UserProgress.swift in Sources */,
+				2208AA5222FD492189B5F84D /* UserProfile.swift in Sources */,
+				4836364662ED4826A4664CEF /* ProfileManager.swift in Sources */,
 				949BEC5C19F17817B4490BD7 /* Vocabulary.swift in Sources */,
 				71CA1F504E480BBD562ABB7D /* AppRouter.swift in Sources */,
 				C7C95CDD7DE19B281857FC74 /* SidebarItem.swift in Sources */,
@@ -583,6 +594,7 @@ children = (
 				2095A8530A1FE0F5D91BE9CB /* LessonListView.swift in Sources */,
 				3A1EF22F69BC319B1CC3726F /* ProgressDashboardView.swift in Sources */,
 				5B9B0B5B67A857B51A8BE186 /* SettingsView.swift in Sources */,
+				D538DAC3CA3C4359A21D0BEF /* ProfileSelectorView.swift in Sources */,
 				STUDY001F6D2E8A5B7C9D /* StudyDashboardView.swift in Sources */,
 				START001F6D2E8A5B7C9D /* StartView.swift in Sources */,
 				STUDY003F6D2E8A5B7C9D /* LessonStudyView.swift in Sources */,

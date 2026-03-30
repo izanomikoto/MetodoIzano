@@ -34,6 +34,7 @@ final class IZANOStore {
             Achievement.self,
             UserAchievement.self,
             PomodoroSession.self,
+            UserProfile.self,
         ])
 
         let configuration = ModelConfiguration(
@@ -61,6 +62,7 @@ final class IZANOStore {
             Achievement.self,
             UserAchievement.self,
             PomodoroSession.self,
+            UserProfile.self,
         ])
 
         let configuration = ModelConfiguration(

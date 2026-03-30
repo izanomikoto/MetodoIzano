@@ -3,14 +3,18 @@ import SwiftUI
 
 struct FlashcardDeckView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(sort: \SRSCard.scheduledReview) private var allCards: [SRSCard]
-    @Query private var progressItems: [UserProgress]
 
     @FocusState private var isDeckFocused: Bool
     @State private var showingBack = false
     @State private var feedbackText = "Pressione ESPAÇO para revelar a resposta."
     
-    private var progress: UserProgress? { progressItems.first }
+    private var allCards: [SRSCard] {
+        ProfileManager.shared.currentProfile?.srsCards ?? []
+    }
+    
+    private var progress: UserProgress? {
+        ProfileManager.shared.currentProfile?.progress
+    }
     
     private var dueCards: [SRSCard] {
         let now = Date()

@@ -6,14 +6,13 @@ struct LessonStudyView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var vocabulary: [Vocabulary]
     @Query private var kanjiEntries: [KanjiEntry]
-    @Query private var progressItems: [UserProgress]
     @Query(sort: \Lesson.number) private var allLessons: [Lesson]
     
     @State private var currentSection: LessonSection = .narrative
     @State private var showAnswer = false
     
     private var currentProgress: UserProgress? {
-        progressItems.first
+        ProfileManager.shared.currentProfile?.progress
     }
     
     private var lessonsInCurrentBlock: [Lesson] {
