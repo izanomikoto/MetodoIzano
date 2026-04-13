@@ -31,6 +31,9 @@ final class Lesson {
     var isCompleted: Bool = false
     var completedAt: Date?
 
+    @Relationship(deleteRule: .nullify, inverse: \UserProfile.lessons)
+    var profile: UserProfile?
+
     init(
         id: String,
         block: Int,

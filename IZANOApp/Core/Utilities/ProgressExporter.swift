@@ -3,15 +3,15 @@ import SwiftData
 
 enum ProgressExporter {
     @MainActor
-    static func exportJSON(in context: ModelContext) throws {
-        let snapshot = try ProgressRepository(context: context).snapshot()
+    static func exportJSON(in context: ModelContext, profileID: String) throws {
+        let snapshot = try ProgressRepository(context: context).snapshot(for: profileID)
         let data = try JSONEncoder().encode(snapshot)
         try writeExport(data: data, defaultName: "izano-progress.json")
     }
 
     @MainActor
-    static func exportCSV(in context: ModelContext) throws {
-        let snapshot = try ProgressRepository(context: context).snapshot()
+    static func exportCSV(in context: ModelContext, profileID: String) throws {
+        let snapshot = try ProgressRepository(context: context).snapshot(for: profileID)
         let csv = snapshot.csvRepresentation
         guard let data = csv.data(using: .utf8) else { return }
         try writeExport(data: data, defaultName: "izano-progress.csv")

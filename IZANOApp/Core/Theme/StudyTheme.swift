@@ -57,14 +57,14 @@ extension Color {
     static let studyBackground = Color(nsColor: .windowBackgroundColor)
     static let studyCard = Color(nsColor: .controlBackgroundColor)
     static let studyElevated = Color(nsColor: .textBackgroundColor)
-    
+
     static let studyLesson = Color.blue
     static let studyReading = Color.green
     static let studyListening = Color.purple
     static let studySpeaking = Color.orange
     static let studyHandwriting = Color.red
     static let studyFlashcards = Color.pink
-    
+
     static let studySuccess = Color.green
     static let studyWarning = Color.orange
     static let studyError = Color.red

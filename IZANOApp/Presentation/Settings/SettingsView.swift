@@ -230,10 +230,11 @@ struct SettingsView: View {
         )
     }
 
-    private func ensureProgressExists() {
+private func ensureProgressExists() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         if progress == nil {
             do {
-                _ = try ProgressRepository(context: modelContext).currentProgress()
+                _ = try ProgressRepository(context: modelContext).currentProgress(for: profileID)
             } catch {
                 statusMessage = "Falha ao criar o perfil local."
             }
@@ -244,7 +245,7 @@ struct SettingsView: View {
         Task {
             do {
                 try await NotificationScheduler.requestAuthorization()
-                statusMessage = "Permissão de notificações solicitada."
+                statusMessage = "Permissão de notificações была solicitada."
             } catch {
                 statusMessage = "Não foi possível solicitar notificações."
             }
@@ -252,8 +253,9 @@ struct SettingsView: View {
     }
 
     private func exportJSON() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try ProgressExporter.exportJSON(in: modelContext)
+            try ProgressExporter.exportJSON(in: modelContext, profileID: profileID)
             saveStatus("Exportação JSON concluída.")
         } catch {
             statusMessage = "Falha ao exportar JSON: \(error.localizedDescription)"
@@ -261,8 +263,9 @@ struct SettingsView: View {
     }
 
     private func exportCSV() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try ProgressExporter.exportCSV(in: modelContext)
+            try ProgressExporter.exportCSV(in: modelContext, profileID: profileID)
             saveStatus("Exportação CSV concluída.")
         } catch {
             statusMessage = "Falha ao exportar CSV: \(error.localizedDescription)"
@@ -270,8 +273,9 @@ struct SettingsView: View {
     }
     
     private func reimportSeedData() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try FirstLaunchSeeder.seedIfNeeded(in: modelContext)
+            try FirstLaunchSeeder.seedIfNeeded(in: modelContext, profileID: profileID)
             saveStatus("Dados reimportados com sucesso.")
         } catch {
             statusMessage = "Falha ao reimportar: \(error.localizedDescription)"
@@ -289,9 +293,11 @@ struct SettingsView: View {
             
             try modelContext.save()
             
-            _ = try ProgressRepository(context: modelContext).currentProgress()
+            if let profileID = ProfileManager.shared.currentProfile?.id {
+                _ = try ProgressRepository(context: modelContext).currentProgress(for: profileID)
+            }
             
-            statusMessage = "Progresso zerado. Dados das lições mantidos."
+statusMessage = "Progresso zerado. Dados das lições mantidos."
         } catch {
             statusMessage = "Falha ao zerar dados: \(error.localizedDescription)"
         }

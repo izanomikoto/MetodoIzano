@@ -3,10 +3,19 @@ import SwiftData
 
 enum FirstLaunchSeeder {
     @MainActor
-    static func seedIfNeeded(in context: ModelContext, bundle: Bundle = .main) throws {
-        let existingLessons = try context.fetch(FetchDescriptor<Lesson>())
+    static func seedIfNeeded(in context: ModelContext, profileID: String, bundle: Bundle = .main) throws {
+        let profileDescriptor = FetchDescriptor<UserProfile>(
+            predicate: #Predicate { $0.id == profileID }
+        )
+        guard let profile = try context.fetch(profileDescriptor).first else {
+            throw RepositoryError.profileNotFound
+        }
+
+        let lessonDescriptor = FetchDescriptor<Lesson>(
+            predicate: #Predicate { $0.profile?.id == profileID }
+        )
+        let existingLessons = try context.fetch(lessonDescriptor)
         guard existingLessons.isEmpty else {
-            try ensureProgressExists(in: context)
             return
         }
 
@@ -34,6 +43,7 @@ enum FirstLaunchSeeder {
                 masteryChecks: seed.masteryChecks,
                 isCompleted: seed.isCompleted
             )
+            lesson.profile = profile
             
             if let dialogue = seed.dialogueScript {
                 let items = dialogue.enumerated().map { index, item in
@@ -65,45 +75,46 @@ enum FirstLaunchSeeder {
         }
 
         for seed in kanji {
-            context.insert(
-                KanjiEntry(
-                    id: seed.id,
-                    character: seed.character,
-                    jlptLevel: seed.jlptLevel,
-                    meanings: seed.meanings,
-                    onyomi: seed.onyomi,
-                    kunyomi: seed.kunyomi,
-                    lessonIDs: seed.lessonIDs,
-                    strokeAssetID: seed.strokeAssetID,
-                    reviewRank: seed.reviewRank
-                )
+            let entry = KanjiEntry(
+                id: seed.id,
+                character: seed.character,
+                jlptLevel: seed.jlptLevel,
+                meanings: seed.meanings,
+                onyomi: seed.onyomi,
+                kunyomi: seed.kunyomi,
+                lessonIDs: seed.lessonIDs,
+                strokeAssetID: seed.strokeAssetID,
+                reviewRank: seed.reviewRank
             )
+            entry.profile = profile
+            context.insert(entry)
         }
 
         for seed in cards {
-            context.insert(
-                SRSCard(
-                    id: seed.id,
-                    front: seed.front,
-                    back: seed.back,
-                    reading: seed.reading,
-                    sourceType: seed.sourceType,
-                    sourceID: seed.sourceID
-                )
+            let card = SRSCard(
+                id: seed.id,
+                front: seed.front,
+                back: seed.back,
+                reading: seed.reading,
+                sourceType: seed.sourceType,
+                sourceID: seed.sourceID
             )
+            card.profile = profile
+            context.insert(card)
         }
 
-        try ensureProgressExists(in: context)
         try seedAchievements(in: context)
         try context.save()
     }
 
     @MainActor
-    private static func ensureProgressExists(in context: ModelContext) throws {
-        let progress = try context.fetch(FetchDescriptor<UserProgress>())
-        guard progress.isEmpty else { return }
-        context.insert(UserProgress())
-        try context.save()
+    private static func ensureProgressExists(in context: ModelContext, profile: UserProfile) throws {
+        guard let progress = profile.progress else {
+            let newProgress = UserProgress()
+            profile.progress = newProgress
+            context.insert(newProgress)
+            return
+        }
     }
     
     @MainActor

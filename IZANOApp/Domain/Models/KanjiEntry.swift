@@ -13,6 +13,9 @@ final class KanjiEntry {
     var strokeAssetID: String = ""
     var reviewRank: Int = 0
 
+    @Relationship(deleteRule: .nullify, inverse: \UserProfile.kanjiEntries)
+    var profile: UserProfile?
+
     init(
         id: String,
         character: String,

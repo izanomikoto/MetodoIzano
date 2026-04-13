@@ -3,10 +3,14 @@ import SwiftData
 
 enum AchievementChecker {
     @MainActor
-    static func checkAndAward(in context: ModelContext) throws {
-        let progress = try ProgressRepository(context: context).currentProgress()
+    static func checkAndAward(in context: ModelContext, profileID: String) throws {
+        let progress = try ProgressRepository(context: context).currentProgress(for: profileID)
         let achievements = try context.fetch(FetchDescriptor<Achievement>())
-        let earnedIDs = try context.fetch(FetchDescriptor<UserAchievement>()).map { $0.achievementID }
+        
+        let userAchDescriptor = FetchDescriptor<UserAchievement>(
+            predicate: #Predicate { $0.profile?.id == profileID }
+        )
+        let earnedIDs = try context.fetch(userAchDescriptor).map { $0.achievementID }
         
         for achievement in achievements {
             guard !earnedIDs.contains(achievement.id) else { continue }

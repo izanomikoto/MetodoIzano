@@ -9,9 +9,9 @@ enum NotificationScheduler {
     }
 
     @MainActor
-    static func refreshReviewReminder(in context: ModelContext) throws {
-        let dueCount = try SRSRepository(context: context).dueCount()
-        let progress = try ProgressRepository(context: context).currentProgress()
+    static func refreshReviewReminder(in context: ModelContext, profileID: String) throws {
+        let dueCount = try SRSRepository(context: context).dueCount(for: profileID)
+        let progress = try ProgressRepository(context: context).currentProgress(for: profileID)
         guard progress.prefersNotifications else { return }
 
         let center = UNUserNotificationCenter.current()

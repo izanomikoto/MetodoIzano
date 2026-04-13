@@ -195,7 +195,9 @@ struct PomodoroView: View {
             modelContext.insert(session)
             
             progress?.addXP(25)
-            try? AchievementChecker.checkAndAward(in: modelContext)
+            if let profileID = ProfileManager.shared.currentProfile?.id {
+                try? AchievementChecker.checkAndAward(in: modelContext, profileID: profileID)
+            }
             try? modelContext.save()
         }
         

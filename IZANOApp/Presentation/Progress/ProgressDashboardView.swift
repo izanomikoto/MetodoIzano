@@ -204,8 +204,9 @@ struct ProgressDashboardView: View {
     }
 
     private func exportJSON() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try ProgressExporter.exportJSON(in: modelContext)
+            try ProgressExporter.exportJSON(in: modelContext, profileID: profileID)
             progress?.lastExportedAt = .now
             try modelContext.save()
         } catch {
@@ -214,8 +215,9 @@ struct ProgressDashboardView: View {
     }
 
     private func exportCSV() {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try ProgressExporter.exportCSV(in: modelContext)
+            try ProgressExporter.exportCSV(in: modelContext, profileID: profileID)
             progress?.lastExportedAt = .now
             try modelContext.save()
         } catch {

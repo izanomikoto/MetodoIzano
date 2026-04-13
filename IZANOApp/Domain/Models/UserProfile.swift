@@ -22,6 +22,12 @@ final class UserProfile {
     @Relationship(deleteRule: .cascade)
     var achievements: [UserAchievement]?
 
+    @Relationship(deleteRule: .cascade)
+    var lessons: [Lesson]?
+
+    @Relationship(deleteRule: .cascade)
+    var kanjiEntries: [KanjiEntry]?
+
     init(name: String = "", avatar: String = "🎓", isActive: Bool = false, pinHash: String? = nil) {
         self.name = name
         self.avatar = avatar

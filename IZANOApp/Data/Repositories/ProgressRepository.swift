@@ -5,23 +5,35 @@ struct ProgressRepository {
     let context: ModelContext
 
     @MainActor
-    func currentProgress() throws -> UserProgress {
-        if let current = try context.fetch(FetchDescriptor<UserProgress>()).first {
+    func currentProgress(for profileID: String) throws -> UserProgress {
+        let descriptor = FetchDescriptor<UserProgress>(
+            predicate: #Predicate { $0.profile?.id == profileID }
+        )
+        if let current = try context.fetch(descriptor).first {
             return current
         }
-
-        let progress = UserProgress()
-        context.insert(progress)
-        try context.save()
-        return progress
+        throw RepositoryError.progressNotFound
     }
 
     @MainActor
-    func snapshot() throws -> ProgressSnapshot {
-        let lessons = try context.fetch(FetchDescriptor<Lesson>(sortBy: [SortDescriptor(\.number)]))
-        let kanji = try context.fetch(FetchDescriptor<KanjiEntry>(sortBy: [SortDescriptor(\.reviewRank)]))
-        let cards = try context.fetch(FetchDescriptor<SRSCard>(sortBy: [SortDescriptor(\.scheduledReview)]))
-        let progress = try currentProgress()
+    func snapshot(for profileID: String) throws -> ProgressSnapshot {
+        let lessonDescriptor = FetchDescriptor<Lesson>(
+            predicate: #Predicate { $0.profile?.id == profileID },
+            sortBy: [SortDescriptor(\.number)]
+        )
+        let kanjiDescriptor = FetchDescriptor<KanjiEntry>(
+            predicate: #Predicate { $0.profile?.id == profileID },
+            sortBy: [SortDescriptor(\.reviewRank)]
+        )
+        let cardDescriptor = FetchDescriptor<SRSCard>(
+            predicate: #Predicate { $0.profile?.id == profileID },
+            sortBy: [SortDescriptor(\.scheduledReview)]
+        )
+        
+        let lessons = try context.fetch(lessonDescriptor)
+        let kanji = try context.fetch(kanjiDescriptor)
+        let cards = try context.fetch(cardDescriptor)
+        let progress = try currentProgress(for: profileID)
 
         return ProgressSnapshot(
             exportedAt: .now,

@@ -206,6 +206,10 @@ struct FlashcardDeckView: View {
     }
 
     private func registerQuality(_ quality: Int, for card: SRSCard) {
+        guard let profileID = ProfileManager.shared.currentProfile?.id else {
+            feedbackText = "Nenhum perfil ativo."
+            return
+        }
         do {
             try SRSRepository(context: modelContext).review(card, quality: quality)
             feedbackText = "Resposta \(quality) registrada. \(dueCards.count - 1) cartões restantes."

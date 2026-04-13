@@ -9,6 +9,10 @@ final class SRSQueueTests: XCTestCase {
         let context = ModelContext(container)
         let now = Date(timeIntervalSince1970: 20_000)
 
+        let profile = UserProfile(name: "Test")
+        profile.id = "test-profile"
+        context.insert(profile)
+        
         let first = SRSCard(
             id: "one",
             front: "一",
@@ -18,6 +22,8 @@ final class SRSQueueTests: XCTestCase {
             scheduledReview: now.addingTimeInterval(-300),
             createdAt: now.addingTimeInterval(-200)
         )
+        first.profile = profile
+        
         let second = SRSCard(
             id: "two",
             front: "二",
@@ -27,6 +33,8 @@ final class SRSQueueTests: XCTestCase {
             scheduledReview: now.addingTimeInterval(-300),
             createdAt: now.addingTimeInterval(-100)
         )
+        second.profile = profile
+        
         let future = SRSCard(
             id: "three",
             front: "三",
@@ -36,13 +44,14 @@ final class SRSQueueTests: XCTestCase {
             scheduledReview: now.addingTimeInterval(600),
             createdAt: now
         )
+        future.profile = profile
 
         context.insert(second)
         context.insert(future)
         context.insert(first)
         try context.save()
 
-        let queue = try SRSRepository(context: context).dueCards(now: now)
+        let queue = try SRSRepository(context: context).dueCards(for: "test-profile", now: now)
         XCTAssertEqual(queue.map(\.id), ["one", "two"])
     }
 }

@@ -331,7 +331,9 @@ struct LessonStudyView: View {
             }
         }
         
-        try? AchievementChecker.checkAndAward(in: modelContext)
+        if let profileID = ProfileManager.shared.currentProfile?.id {
+            try? AchievementChecker.checkAndAward(in: modelContext, profileID: profileID)
+        }
         try? modelContext.save()
     }
 }

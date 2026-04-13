@@ -105,9 +105,10 @@ struct ContentView: View {
     @MainActor
     private func bootstrapIfNeeded() async {
         guard !hasBootstrapped else { return }
+        guard let profileID = ProfileManager.shared.currentProfile?.id else { return }
         do {
-            try FirstLaunchSeeder.seedIfNeeded(in: modelContext)
-            try NotificationScheduler.refreshReviewReminder(in: modelContext)
+            try FirstLaunchSeeder.seedIfNeeded(in: modelContext, profileID: profileID)
+            try NotificationScheduler.refreshReviewReminder(in: modelContext, profileID: profileID)
             hasBootstrapped = true
         } catch {
             bootstrapError = "Falha ao inicializar os dados locais."
